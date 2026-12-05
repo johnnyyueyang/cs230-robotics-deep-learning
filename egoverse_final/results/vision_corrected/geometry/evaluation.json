@@ -1,0 +1,100 @@
+{
+  "evaluated_utc": "2026-12-05T07:28:40.428454+00:00",
+  "scene_seed": 2026120412,
+  "independent_scenes": 60,
+  "selected_ratio": 0.8,
+  "selection_sha256": "99f51765806ea958a6972de690aaadedbcaa07f11d43c2fe83aa3e1d2805b629",
+  "neural_selection_sha256": "7ffd56ed791bdb2e471726b17f24b2253f91024a032dbe2535b8f6764328b00a",
+  "fresh_manifest_sha256": "e64f55340be14a3303b2c26f947458f6800511e9fbd497a4c1a393209f3bf657",
+  "metrics": {
+    "neutral": {
+      "mean_mm": 26.232951454138266,
+      "median_mm": 23.914121000692873,
+      "p90_mm": 48.27500727445798,
+      "max_mm": 76.09831030238036,
+      "components_found": 60
+    },
+    "warm_dim": {
+      "mean_mm": 95.61913034071087,
+      "median_mm": 83.42785544297985,
+      "p90_mm": 163.87635964430288,
+      "max_mm": 185.68538640717466,
+      "components_found": 60
+    },
+    "hue_shift": {
+      "mean_mm": 26.232951454138266,
+      "median_mm": 23.914121000692873,
+      "p90_mm": 48.27500727445798,
+      "max_mm": 76.09831030238036,
+      "components_found": 60
+    },
+    "desaturated": {
+      "mean_mm": 25.628145981988936,
+      "median_mm": 22.572352573481055,
+      "p90_mm": 48.469663733037244,
+      "max_mm": 75.44660355071674,
+      "components_found": 60
+    }
+  },
+  "contrasts": {
+    "corrected4800_mild__neutral": {
+      "neural_minus_geometry_mean_mm": -22.597228613457727,
+      "paired_scene_ci95_mm": [
+        -27.130037005133232,
+        -18.240840499400566
+      ]
+    },
+    "corrected4800_broad__neutral": {
+      "neural_minus_geometry_mean_mm": -22.128940338137802,
+      "paired_scene_ci95_mm": [
+        -26.37972637185505,
+        -18.0230461586991
+      ]
+    },
+    "corrected4800_mild__warm_dim": {
+      "neural_minus_geometry_mean_mm": -69.26046897163886,
+      "paired_scene_ci95_mm": [
+        -81.69293346480708,
+        -56.986705212140194
+      ]
+    },
+    "corrected4800_broad__warm_dim": {
+      "neural_minus_geometry_mean_mm": -89.87858698402036,
+      "paired_scene_ci95_mm": [
+        -102.48633157326817,
+        -77.62139672000549
+      ]
+    },
+    "corrected4800_mild__hue_shift": {
+      "neural_minus_geometry_mean_mm": 1962.3013535406326,
+      "paired_scene_ci95_mm": [
+        1933.3048111834912,
+        1989.0025342103297
+      ]
+    },
+    "corrected4800_broad__hue_shift": {
+      "neural_minus_geometry_mean_mm": -22.123115145353164,
+      "paired_scene_ci95_mm": [
+        -26.382402675235635,
+        -18.010097427195003
+      ]
+    },
+    "corrected4800_mild__desaturated": {
+      "neural_minus_geometry_mean_mm": 420.8288670685726,
+      "paired_scene_ci95_mm": [
+        406.7935795348389,
+        434.6165075912723
+      ]
+    },
+    "corrected4800_broad__desaturated": {
+      "neural_minus_geometry_mean_mm": -20.64570857526328,
+      "paired_scene_ci95_mm": [
+        -24.949514529694284,
+        -16.52069852726098
+      ]
+    }
+  },
+  "bootstrap_seed": 2026120418,
+  "bootstrap_draws": 10000,
+  "scope": "Image localization only. Neural errors averaged within scene across three seeds; scene-paired intervals. All failures retained."
+}

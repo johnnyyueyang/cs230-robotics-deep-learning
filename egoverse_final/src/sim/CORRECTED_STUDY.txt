@@ -1,0 +1,67 @@
+CORRECTED VISION DATA AND FRESH PHYSICS STUDY
+
+The archived original data/vision and all earlier physics results remain intact.
+The original camera collector requested different joint angles but did not step
+physics after those updates. Its rendered arm remained nearly stationary while
+the held cube moved. collect_corrected.py advances two controlled physics steps,
+then twelve zero-time renders, and stores requested and actual joint angles.
+The calibration cube/bin use visual-only versions of identical geometry so prior
+sample positions cannot generate contacts during pose propagation. This is an
+image collector, not a contact-manipulation experiment. In the actual robot
+benchmark the cube is dynamic, bin collisions enabled, and grasps are physical.
+
+The4800training and960validation images use random seeds398001/398002 and
+disjoint original milestone robot-trajectory groups0-39/40-49. The first1200/240
+draws exactly match the original data's bin locations and requested pose IDs.
+The held-cube position follows the source trace; orientation is identity because
+source CSVs did not save object orientation. No orientation-transfer claim is
+made. Source SHA, sample metadata, pose-propagation error and camera calibration
+are stored in data/vision_corrected. audit_corrected_data.py verifies them and
+compares current/lagged projected labels and visible arm variation. Repeated
+source-pose draws vary the independent bin location; validation has ten held-out
+pose groups, not960new robot identities.
+
+NEW ROBOT EVALUATION
+results/sim/inputs_corrected/test.npz freezes60fresh scenes atseed2026120412.
+Original endpointBC seed0, controller, physics, robot and camera are unchanged.
+run_dynamic_corrected.py differs from run_dynamic_final.py in exactly two path
+locations; the saved unified diff makes that claim reviewable. No old test scene
+or image selects a corrected model. Model architecture, update budgets and
+validation-only checkpoint rules are in the separate corrected learning study.
+
+The original eight-condition plan used the same60scenes:
+  oracle/frozen: original path despite moved bin
+  oracle/smooth_correction: smooth correction with true updated goal
+  static_mild_clean: static-image mild-color model, clean sensor image
+  corrected4800_mild_clean: corrected-data mild-color model, clean image
+  static_broad_clean: static-image broad-HSV model, clean image
+  corrected4800_broad_clean: corrected-data broad-HSV model, clean image
+  static_broad_hue: static-image broad-HSV model, hue-shifted sensor image
+  corrected4800_broad_hue: corrected-data broad-HSV model, hue-shifted image
+Before vision execution, a new hard20minute user deadline reduced execution to
+the two controls and four clean-vision conditions (360fresh rollouts). The two
+fresh hue-physics conditions below were not executed; their offline image
+predictions and the earlier120hue-physics results remain separately reported.
+The completed common1520update training sweep supplies all deployed checkpoints;
+the partially started extended3040update sweep was stopped and is excluded.
+See inputs_corrected/deadline_amendment.json, which supersedes the earlier
+deployment-budget addendum without changing any scenes or controllers.
+All vision conditions use exactly the same smooth controller. Hue is a
+globalHSV+1/3sensor transform; actual bin appearance/geometry do not change.
+Seed0 is fixed for execution; all model selection uses held-pose validation.
+No model predictions are clipped or projected into the reachable workspace.
+
+RUNNING FROM THE FINAL ARTIFACT FOLDER
+Use the configured Isaac Python to run src/vision/collect_corrected.py; it refuses
+an existing output folder. The local launcher environment is documented in
+src/sim/README.txt. prepare_corrected_eval.py generates the frozen scenes and
+path-only adapters, refusing existing input output. Existing stored inputs are
+the authoritative data for exact reproduction.
+  python src/sim/run_experiment_corrected.py --split test --workers 1 --methods smooth_correction frozen --capture-shift --output results/sim/corrected_reproduced/oracle
+  python src/sim/run_corrected_vision_cohorts.py --predictions-manifest PATH --workers 3 --conditions corrected4800_broad_clean static_broad_clean static_mild_clean corrected4800_mild_clean --output results/sim/corrected_reproduced
+The manifest maps the six condition names to their frozen goal NPZ paths. Keep
+the supplied goal hashes/checkpoint export metadata with the experiment.
+compare_corrected_physics.py --clean-only recomputes all outcomes and checks all481causal
+samples, pre-event physics and targets across the six executed conditions.
+Selected scene0 video repeats are separately verified and excluded from360trial
+statistics. They replay fixed image predictions and are not live inference.

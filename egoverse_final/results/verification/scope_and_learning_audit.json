@@ -1,0 +1,146 @@
+{
+  "official_index": "https://cs230.stanford.edu/past-projects/",
+  "source_selection": "Three relevant official-hosted reports, descriptive comparison rather than a representative sample or grading rubric.",
+  "project_comparisons": [
+    {
+      "title": "GPU-Accelerated Deep Reinforcement Learning Simulation for Vision-Based Robotic Manipulation",
+      "authors": "Kihiro Bando, Victor Zhang, Kingway Liang",
+      "course_term": "Winter2019",
+      "url": "https://cs230.stanford.edu/projects_winter_2019/reports/15811656.pdf",
+      "primary_evidence": "Pages1-5 visually inspected. Single GTX1080; PPO reaching with and without RGBD; scaling study with16,64,256,1024 agents. Vision learning curve spans about11hours. Separate PyBullet grasping study reports78% after randomizing objects and addressing excessive optimization relative to collected episodes.",
+      "comparison": "This is more extensive policy learning and GPU simulator scaling than our scripted grasp plus learned transport. Our course-scale contribution is instead paired control/perception ablations, data-pipeline diagnosis, and grouped human-motion forecasting. Their success percentage is not a comparable benchmark."
+    },
+    {
+      "title": "Human Trajectory Prediction in Socially Interacting Crowds",
+      "authors": "Haruki Nishimura and Bilan Yang",
+      "course_term": "Fall2018",
+      "url": "https://cs230.stanford.edu/projects_fall_2018/reports/12450132.pdf",
+      "primary_evidence": "Pages1-5 visually inspected. Uses37 crowd-scene trajectory files, no camera images for fitting. Eight settings vary input/output horizons5/5 versus8/12, individual versus multi-person representation, and mixing versus scene-held-out splits. Reports training/error curves and failure cases. Formal comparison with external methods remained unfinished due implementation/preprocessing difficulties.",
+      "comparison": "Our coordinate-based motion model is an appropriate narrow course project type. We add simple equal-information baselines and paired recording uncertainty, but our1039trainingsegments and five source operators provide limited effective diversity; expanded image counts do not increase human-operator coverage."
+    },
+    {
+      "title": "Learning Distributions of Dynamics to Improve Sim-to-Real Transfer",
+      "authors": "Gabrael T. Levine",
+      "course_term": "Fall2021",
+      "url": "https://cs230.stanford.edu/projects_fall_2021/reports/103176472.pdf",
+      "primary_evidence": "Official PDF text pages1-5 inspected. Synthetic actuator data cover32 actuators for10000timesteps each, informed by a small real sample. A latent dynamics network is inserted into a PyBullet/ARS locomotion pipeline and deployed on a real Pupper. Simulation fidelity is poor while real behavior improves qualitatively; domain mismatch and limited real data remain limitations.",
+      "comparison": "Our simulator-only contact experiments cannot claim this real-hardware transfer scope. The report demonstrates that mixed outcomes and a bounded data/model hypothesis can form a substantive course project when failures and limitations are analyzed honestly."
+    }
+  ],
+  "scope_assessment": "The current project has substantive applied-CS230 scope: real human-motion preprocessing/audits, two neural forecast models and simple baselines, grouped laboratory/operator splits, visual model training, controlled data-size/appearance interventions, and actual contact-physics evaluation. It does not establish state-of-the-art robotics, algorithmic novelty, multi-task learning, or real-hardware transfer. More images and rollouts do not remove the one-task/five-human-operator limits. No grade can be inferred from these example projects.",
+  "human_curves": [
+    {
+      "method": "prefix_mlp",
+      "seed": 0,
+      "selected_step": 700,
+      "last_step": 2500,
+      "selected_training_cm": 2.5532084266016577,
+      "selected_validation_cm": 3.7997845411685702,
+      "last_training_cm": 2.2924013703079273,
+      "last_validation_cm": 4.184708782161797,
+      "validation_increase_after_selected_pct": 10.130159666233318,
+      "training_decrease_after_selected_pct": 10.214875275218594
+    },
+    {
+      "method": "prefix_mlp",
+      "seed": 1,
+      "selected_step": 600,
+      "last_step": 2500,
+      "selected_training_cm": 2.6004157520980957,
+      "selected_validation_cm": 3.711846045904879,
+      "last_training_cm": 2.264108535699723,
+      "last_validation_cm": 4.0683969353101705,
+      "validation_increase_after_selected_pct": 9.60575640788386,
+      "training_decrease_after_selected_pct": 12.932824919516417
+    },
+    {
+      "method": "prefix_mlp",
+      "seed": 2,
+      "selected_step": 500,
+      "last_step": 2500,
+      "selected_training_cm": 2.666606326739138,
+      "selected_validation_cm": 3.641395159432153,
+      "last_training_cm": 2.2820913003773353,
+      "last_validation_cm": 4.197589702440783,
+      "validation_increase_after_selected_pct": 15.274215476668118,
+      "training_decrease_after_selected_pct": 14.419639768574587
+    },
+    {
+      "method": "prefix_gru",
+      "seed": 0,
+      "selected_step": 700,
+      "last_step": 2500,
+      "selected_training_cm": 2.654683978545428,
+      "selected_validation_cm": 3.6983839193724823,
+      "last_training_cm": 2.37588508639962,
+      "last_validation_cm": 3.9440844059659144,
+      "validation_increase_after_selected_pct": 6.643455410522137,
+      "training_decrease_after_selected_pct": 10.502149950766238
+    },
+    {
+      "method": "prefix_gru",
+      "seed": 1,
+      "selected_step": 1100,
+      "last_step": 2500,
+      "selected_training_cm": 2.6343850784615217,
+      "selected_validation_cm": 3.778735520814317,
+      "last_training_cm": 2.296185145776998,
+      "last_validation_cm": 3.8866253463026754,
+      "validation_increase_after_selected_pct": 2.8551832985947545,
+      "training_decrease_after_selected_pct": 12.837907997946607
+    },
+    {
+      "method": "prefix_gru",
+      "seed": 2,
+      "selected_step": 1200,
+      "last_step": 2500,
+      "selected_training_cm": 2.597997717355741,
+      "selected_validation_cm": 3.7713074946398812,
+      "last_training_cm": 2.267980065770883,
+      "last_validation_cm": 3.967260507360327,
+      "validation_increase_after_selected_pct": 5.1958906294157,
+      "training_decrease_after_selected_pct": 12.702769112543788
+    }
+  ],
+  "human_curve_interpretation": "For all six primary neural runs, full training error falls while held-lab validation error rises after its selected minimum. This is evidence of late overfitting in this fixed split. Validation-selected early checkpoints already address it. Longer training is not justified as a remedy for these motion models. Lab/operator distribution differences prevent interpreting the gap as pure IID variance.",
+  "original_vision_selected_errors": {
+    "original_standard_seed0": {
+      "selected_epoch": 40,
+      "train_mean_mm": 2.7054805767892547,
+      "validation_mean_mm": 2.516728869309317
+    },
+    "original_standard_seed1": {
+      "selected_epoch": 39,
+      "train_mean_mm": 2.383538477385733,
+      "validation_mean_mm": 2.2334596134076947
+    },
+    "original_standard_seed2": {
+      "selected_epoch": 39,
+      "train_mean_mm": 1.9014821400540556,
+      "validation_mean_mm": 1.8450913387214414
+    },
+    "original_broad_seed0": {
+      "selected_epoch": 34,
+      "train_mean_mm": 5.550523140553989,
+      "validation_mean_mm": 5.380848683398199
+    },
+    "original_broad_seed1": {
+      "selected_epoch": 39,
+      "train_mean_mm": 5.0832237084669805,
+      "validation_mean_mm": 4.8531444126076435
+    },
+    "original_broad_seed2": {
+      "selected_epoch": 38,
+      "train_mean_mm": 4.478123915594283,
+      "validation_mean_mm": 4.4816438293970915
+    }
+  },
+  "vision_curve_interpretation": "Original standard and broad CNNs have small, similar clean training/validation errors within the static-arm collection. Their deployment gaps do not by themselves diagnose ordinary training-set overfitting or insufficient capacity. The visually static calibration defect and paired articulation intervention motivate correcting data coverage, followed by a fresh test.",
+  "direct_coordinate_model_failed_seed": {
+    "seed": 1,
+    "train_mean_mm": 121.2621078491211,
+    "validation_mean_mm": 118.595549767349,
+    "interpretation": "Both errors are high while other seeds train better: optimization failure/underfitting of this run, not classic low-training/high-validation overfit. Retain rather than discard the seed."
+  },
+  "corrected_experiment_status": "Protocol frozen before new data completed:3dataarms x2augmentationconditions x3seeds, matched1520updates, full comparable clean train/validation curves, fresh60scenes unopened until selection freezes. See results/vision_corrected for actual completion and results; no outcome presumed here."
+}

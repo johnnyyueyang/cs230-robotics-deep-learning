@@ -1,0 +1,12 @@
+{
+  "amended_utc": "2026-12-05T07:27:57.213794+00:00",
+  "reason": "New explicit user deadline: finish within20additionalminutes. Longer-budget run stopped before fresh-test access.",
+  "primary_budget_updates": 1520,
+  "all18_primary_fits_complete": true,
+  "extension_gate_triggered": true,
+  "extension_completed": false,
+  "partial_extension_excluded_from_analysis_and_deployment": true,
+  "deployment": "All six fixed primary1520seed0goal exports; no mixed budgets.",
+  "interpretation": "Two broad4800seeds were still improving by the prespecified criterion. This is a bounded-budget study, not evidence of full optimization convergence.",
+  "fresh_test_opened_before_amendment": false
+}

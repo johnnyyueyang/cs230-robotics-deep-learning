@@ -1,0 +1,27 @@
+{
+  "frozen_utc": "2026-12-05T07:26:11.115295+00:00",
+  "all18fits_complete": true,
+  "checkpoint_selection": "minimum corrected-clean-validation meanXYerror",
+  "test_not_used": true,
+  "physical_seed": 0,
+  "physical_arms": {
+    "static1200_mild": {
+      "checkpoint": "results/vision_corrected/checkpoints/static1200_mild_seed0.pt",
+      "sha256": "a86cb513dd1bf8ed899b8282dfe74875f19ea4d7665624d8e79dcfc61b9b3d25"
+    },
+    "static1200_broad": {
+      "checkpoint": "results/vision_corrected/checkpoints/static1200_broad_seed0.pt",
+      "sha256": "8d23fb067c8bc434079c8363f11e725e64b486966412c765ba6dff40293daca5"
+    },
+    "corrected4800_mild": {
+      "checkpoint": "results/vision_corrected/checkpoints/corrected4800_mild_seed0.pt",
+      "sha256": "d2e9c00840840b3223394bee837549f112fd047becabf380a62bfb79f3cb104d"
+    },
+    "corrected4800_broad": {
+      "checkpoint": "results/vision_corrected/checkpoints/corrected4800_broad_seed0.pt",
+      "sha256": "791b91ceedae4f52b8fff6fa9e636278df498ddc22e098c673298afec391b966"
+    }
+  },
+  "runs_sha256": "241574d3284469eecbe69c07a231b7f6b79b6e1380e065ce73e5df10aae0bcfa",
+  "protocol_sha256": "436a11cce76cf824948bc7bdc27dc4babf33d85367a3029adae616b617bac875"
+}

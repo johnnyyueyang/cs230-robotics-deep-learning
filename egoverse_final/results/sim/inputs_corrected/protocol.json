@@ -1,0 +1,23 @@
+{
+  "scene_seed": 2026120412,
+  "independent_scenes": 60,
+  "input_sha256": "c40a433a047b9dfbf071843549186cb94c6611b0875bf582d41fdaa5491b5e55",
+  "source_endpoint_checkpoint_sha256": "928ad446132d23246817a83a9ebc7aa811a0d13634265ce501ba0cba0b2a4412",
+  "conditions": [
+    "frozen",
+    "oracle_smooth",
+    "static_mild_clean",
+    "corrected4800_mild_clean",
+    "static_broad_clean",
+    "corrected4800_broad_clean",
+    "static_broad_hue",
+    "corrected4800_broad_hue"
+  ],
+  "total_rollouts": 480,
+  "selection": "Vision model fits/checkpoint epochs selected using corrected held-pose validation only; fresh test scenes/images excluded. Seed0 fixed for physical deployment. Same update budget and architecture for static/corrected comparisons.",
+  "controller": "All vision conditions use identical smooth_correction controller; only goal estimate changes. Original endpoint path and all physics parameters remain frozen.",
+  "source_preservation": "Original frozen runner and datasets unchanged; new runner adapts input/output locations only.",
+  "camera_transform": "Hue conditions apply global HSV hue+1/3 to sensor image; physical objects do not change.",
+  "physical_scope": "Actual collision grasp/release with no cube state writes after episode boundary; external bin shift at2s transport.",
+  "scene0_video_preselection": 0
+}

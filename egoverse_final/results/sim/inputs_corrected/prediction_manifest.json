@@ -1,0 +1,8 @@
+{
+  "static_mild_clean": "C:\\Users\\RAD 206\\Documents\\Codex\\2026-11-11\\bel\\outputs\\egoverse_final\\results\\vision_corrected\\clean_static_mild_goals.npz",
+  "corrected4800_mild_clean": "C:\\Users\\RAD 206\\Documents\\Codex\\2026-11-11\\bel\\outputs\\egoverse_final\\results\\vision_corrected\\clean_corrected4800_mild_goals.npz",
+  "static_broad_clean": "C:\\Users\\RAD 206\\Documents\\Codex\\2026-11-11\\bel\\outputs\\egoverse_final\\results\\vision_corrected\\clean_static_broad_goals.npz",
+  "corrected4800_broad_clean": "C:\\Users\\RAD 206\\Documents\\Codex\\2026-11-11\\bel\\outputs\\egoverse_final\\results\\vision_corrected\\clean_corrected4800_broad_goals.npz",
+  "static_broad_hue": "C:\\Users\\RAD 206\\Documents\\Codex\\2026-11-11\\bel\\outputs\\egoverse_final\\results\\vision_corrected\\hue_static_broad_goals.npz",
+  "corrected4800_broad_hue": "C:\\Users\\RAD 206\\Documents\\Codex\\2026-11-11\\bel\\outputs\\egoverse_final\\results\\vision_corrected\\hue_corrected4800_broad_goals.npz"
+}

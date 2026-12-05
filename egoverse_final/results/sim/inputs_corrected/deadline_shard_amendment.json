@@ -1,0 +1,24 @@
+{
+  "recorded_at_local": "2026-12-04T23:32:44.2733305-08:00",
+  "reason": "User hard deadline; load-balance queued final clean cohort across three disjoint20-scene apps after all earlier apps exit.",
+  "condition": "corrected4800_mild_clean",
+  "trial_ranges": [
+    [
+      0,
+      19
+    ],
+    [
+      20,
+      39
+    ],
+    [
+      40,
+      59
+    ]
+  ],
+  "frozen_simulator_unchanged": true,
+  "exactly60_unique_retained_trials": true,
+  "paired_prefix_audit_required": true,
+  "initial_adapter_hash_preserved_in_prior_manifest": true,
+  "wrapper_current_sha256": "f16b6b127428f9e6d4784773d2e0305fe8b8fdde371706087719900079a4c3f1"
+}

@@ -1,0 +1,302 @@
+[
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_000_postshift.png",
+    "archive": "camera_corrected_0.zip",
+    "sha256": "d4144a8dc3e766dfc62873309d5b232b4ab23bee71215e3a973ff02ef7089b75"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_001_postshift.png",
+    "archive": "camera_corrected_0.zip",
+    "sha256": "08434f43aa1cb00f2106ae70301236874d463e460fd4b4240f2044cff525d4ad"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_002_postshift.png",
+    "archive": "camera_corrected_0.zip",
+    "sha256": "d61e5f1cc0fa92bba9ac8ec84d793f3b2987015533c3f4d4955b286c2cf6f9b5"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_003_postshift.png",
+    "archive": "camera_corrected_0.zip",
+    "sha256": "65913fe0b5dbdabae530db86e25c8c84ec1f725bf7272a128a9f18c11f2dc74e"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_004_postshift.png",
+    "archive": "camera_corrected_0.zip",
+    "sha256": "20832f5bef40f53e92ecb149ae7959abf50c92cc66e801db30453747f7adbab8"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_005_postshift.png",
+    "archive": "camera_corrected_0.zip",
+    "sha256": "0649f60e8ab6fb2511b56b13788873f8bc025077f925b9d0cb63e5190bc06a59"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_006_postshift.png",
+    "archive": "camera_corrected_0.zip",
+    "sha256": "64190fe78fabcebd8f46e8574eb1ee4ad6a195726ff160270e651bd8fea6137f"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_007_postshift.png",
+    "archive": "camera_corrected_0.zip",
+    "sha256": "02a2a73da9ca782653be6937078fd690a3378faf0b1ad28d9b6cc1359b12cb29"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_008_postshift.png",
+    "archive": "camera_corrected_0.zip",
+    "sha256": "534e19cd8597e6e1fef37ee15b71bd75185e8e1c3712acb462921d39cc469517"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_009_postshift.png",
+    "archive": "camera_corrected_0.zip",
+    "sha256": "7f3ddc988781e205cb46c4ab20fcdf3ca5f26d1331bdc18230bae26f431947d0"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_010_postshift.png",
+    "archive": "camera_corrected_0.zip",
+    "sha256": "986c09c3cf23a17de849850c5ef22695adba97641d62a9edf2afd1ac1de32805"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_011_postshift.png",
+    "archive": "camera_corrected_0.zip",
+    "sha256": "ed44b0c7797dddf349b4f38269d6f907ffc2ddd599b8fb459557570e9f1861e9"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_012_postshift.png",
+    "archive": "camera_corrected_0.zip",
+    "sha256": "a133a69e086ed66bceeb0a36a1f5891a23eb4d85b345716e77662f02d6476f1e"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_013_postshift.png",
+    "archive": "camera_corrected_0.zip",
+    "sha256": "bdbeddea0129f6297b94927ee1c64aff074e1c3e4133cafc8715d905d0b40874"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_014_postshift.png",
+    "archive": "camera_corrected_0.zip",
+    "sha256": "3518f8d5fff5432cd5849290cbceefd2e6f09615c504a4629a6a1e158038e4d2"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_015_postshift.png",
+    "archive": "camera_corrected_0.zip",
+    "sha256": "448402431c666804581af50c705f667eec636dede3d14c2515123093297938e8"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_016_postshift.png",
+    "archive": "camera_corrected_0.zip",
+    "sha256": "d3f8eadeddd6aea275bd48dbe9fca6982896abd4f284732eaeda84b9258a2a7c"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_017_postshift.png",
+    "archive": "camera_corrected_0.zip",
+    "sha256": "d2234c41272529372cea404ffa56c06491e1d026b68451999773ff99990645b4"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_018_postshift.png",
+    "archive": "camera_corrected_0.zip",
+    "sha256": "abe969253f4566b176354a8b11d5499a4ead05b2c1903f8183935e04787588dd"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_019_postshift.png",
+    "archive": "camera_corrected_0.zip",
+    "sha256": "0b7f3765f5beb1e3c77d519a532e7855b1f38bf1f754e0b59c8b85c9c5c14968"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_020_postshift.png",
+    "archive": "camera_corrected_0.zip",
+    "sha256": "59ae16b49a3b89ba8694052acaa25847f0017742355fc9eeb5d65ef4e6e1f3fb"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_021_postshift.png",
+    "archive": "camera_corrected_0.zip",
+    "sha256": "6f421cf8d09250efe9960fa8dc2a105ea78bfefd50291016b0c91e921defa8de"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_022_postshift.png",
+    "archive": "camera_corrected_0.zip",
+    "sha256": "ed3582f5c397da3d224b20abf36902f6a2305f11489750e78546bdbcc32a941f"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_023_postshift.png",
+    "archive": "camera_corrected_0.zip",
+    "sha256": "d07fae0df1f72dba98be794ad1d499e954b76cb31049a17a25ce3a8f99c2d570"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_024_postshift.png",
+    "archive": "camera_corrected_0.zip",
+    "sha256": "32e2c8aff4c07c7083553c4d3dccae39457f748eb89416fdf72f2f8e70f2653a"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_025_postshift.png",
+    "archive": "camera_corrected_0.zip",
+    "sha256": "ba5abc032393d4d0efa932dd8612de58db756a0295ee46ac80910bbe4b3fbb7a"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_026_postshift.png",
+    "archive": "camera_corrected_0.zip",
+    "sha256": "6990a8c4cb4715d9a2ecabb391adc46ba8a9d7894f7f48a5fe063c6788cff1ea"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_027_postshift.png",
+    "archive": "camera_corrected_0.zip",
+    "sha256": "922b972677431e903588072cf47c6fe67dc4dbb6dd7266691369c3a0cc16db8d"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_028_postshift.png",
+    "archive": "camera_corrected_0.zip",
+    "sha256": "3f5e4da8b4e2eb7e750d02c3f1a55beadb060073db059ab4f45cef788277ca6d"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_029_postshift.png",
+    "archive": "camera_corrected_0.zip",
+    "sha256": "e916b3d1b573615f1eae9ba24e15ac453113289d04b281c440033a79bfcdff11"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_030_postshift.png",
+    "archive": "camera_corrected_1.zip",
+    "sha256": "2fb6b6e1c45772debc1573647176a5d333b8459d8222c2e9857ea39599e494e7"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_031_postshift.png",
+    "archive": "camera_corrected_1.zip",
+    "sha256": "55537639480d4e1ffd3b399bc134dbf5f1fc1cd7777121c23e27aa4fb21868c4"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_032_postshift.png",
+    "archive": "camera_corrected_1.zip",
+    "sha256": "42a308c1e6fa9955c6869fa9920f398435492cf72c52f070d094e15ed954830e"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_033_postshift.png",
+    "archive": "camera_corrected_1.zip",
+    "sha256": "4d23e7cb17d093a97c6d0f7d433502c6003337435a67eb3cec45569d78f44552"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_034_postshift.png",
+    "archive": "camera_corrected_1.zip",
+    "sha256": "f8aea751e247fc5f4bfd2076354b8f75c62c525814ef87f2e402b919f56ae6dc"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_035_postshift.png",
+    "archive": "camera_corrected_1.zip",
+    "sha256": "324f58dc75c0abd98ae25a5b663b4158b10098ecd2a69a1696a3f173d364da04"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_036_postshift.png",
+    "archive": "camera_corrected_1.zip",
+    "sha256": "1be6700a470c097a99f1e5ea973daeb7b0f9652e31649a9e6b3cc643589a908e"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_037_postshift.png",
+    "archive": "camera_corrected_1.zip",
+    "sha256": "e92f9afd5dd2dc15b864165060d54e44a123d8d6189e45f1107740b1d50da06e"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_038_postshift.png",
+    "archive": "camera_corrected_1.zip",
+    "sha256": "b6c5833512c7b649c267aa74504fd83ff93b5cf832d81400b4ac4eb58687bc1c"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_039_postshift.png",
+    "archive": "camera_corrected_1.zip",
+    "sha256": "4f89fe14ee9441acd8bd5686cfc61708fba89b8c52a38314d8f8332100734e0f"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_040_postshift.png",
+    "archive": "camera_corrected_1.zip",
+    "sha256": "6f870dc7d664d3e78f392013694fa04d6114fad8cb77c2477a19ddba60e06ba0"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_041_postshift.png",
+    "archive": "camera_corrected_1.zip",
+    "sha256": "9a0ee1fc8ebfb395fab140283edc45def5229fcb2b90688ad25b06f2f4fff191"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_042_postshift.png",
+    "archive": "camera_corrected_1.zip",
+    "sha256": "72e2be2480b37b7a1c6073fa83e648afa7fe421065c69026277f03fd0e3d6811"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_043_postshift.png",
+    "archive": "camera_corrected_1.zip",
+    "sha256": "fc5a1a4026f42c908a92767de0b5554849e8f91d768cf7088b116ad31b0647d8"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_044_postshift.png",
+    "archive": "camera_corrected_1.zip",
+    "sha256": "110bfe600dfda2ef8fbfaebf8e82e8430d50dacfd9f859217fb8368129715531"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_045_postshift.png",
+    "archive": "camera_corrected_1.zip",
+    "sha256": "6bf4c3a88ac3da28f6e39dbd8be8e8d90a98c7f6e0a0f9fc463d9a9d6aa0e7dd"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_046_postshift.png",
+    "archive": "camera_corrected_1.zip",
+    "sha256": "7b4f9d420852e28b7bbfd9a38c85fa421352fad1320a08059074cde6c821e2ec"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_047_postshift.png",
+    "archive": "camera_corrected_1.zip",
+    "sha256": "84995fbb6717436a2cb4385d9a7d72ccaada7649d2fb132bec8aa75af6205936"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_048_postshift.png",
+    "archive": "camera_corrected_1.zip",
+    "sha256": "3e49c6d114c3125db594768b1a9368d13bf3a3fa601932b89653affda9c258fb"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_049_postshift.png",
+    "archive": "camera_corrected_1.zip",
+    "sha256": "8d7923b71838a8acb995f27363dff6a7dcc9177266c577c2b560ace37c760e72"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_050_postshift.png",
+    "archive": "camera_corrected_1.zip",
+    "sha256": "d774823fda8a2dd6ff835a28dbc6e8dfb611a7d8c2a23b48a94d33afa32f66b3"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_051_postshift.png",
+    "archive": "camera_corrected_1.zip",
+    "sha256": "561417531369262f07d23a56654576ab23e72b0fcedcf73cf7cfa0955652c8f3"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_052_postshift.png",
+    "archive": "camera_corrected_1.zip",
+    "sha256": "323aef064ce68bfda377fc143708cb34a0647bea3c1a3ee910835e8fad17c4cc"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_053_postshift.png",
+    "archive": "camera_corrected_1.zip",
+    "sha256": "810de2f9bc602fcab10648e1721fe799ad1074e95c0742e917df41186fad3f03"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_054_postshift.png",
+    "archive": "camera_corrected_1.zip",
+    "sha256": "cd0b9c1347a8a2fc98a48b7b166d1cc3ae29b252655a43e59dded2bfb0683b6c"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_055_postshift.png",
+    "archive": "camera_corrected_1.zip",
+    "sha256": "391c698566849a25e0402992d86ea0e58fd872737584935bb9a847bf8ac2f3a5"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_056_postshift.png",
+    "archive": "camera_corrected_1.zip",
+    "sha256": "54ab1d9a9eb4026f0b738f037026b936ecc7979fd65911c60487c8a339682d50"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_057_postshift.png",
+    "archive": "camera_corrected_1.zip",
+    "sha256": "1380d5bb5c70d90376a11cdf660d2e06e46cdae9407fa6113f83ab0a25f9f252"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_058_postshift.png",
+    "archive": "camera_corrected_1.zip",
+    "sha256": "e4ad8f34a10ce1466eb25bc67f0b30e8f4560a8c4e365b8b2b8f334c4361721d"
+  },
+  {
+    "path": "egoverse_final/results/sim/corrected_test/oracle/smooth_correction/trial_059_postshift.png",
+    "archive": "camera_corrected_1.zip",
+    "sha256": "3837e21775c955406491dba017bab881429f754f994c82c1a388ffb26269b3e3"
+  }
+]

@@ -1,0 +1,309 @@
+{
+  "status": "PASS_WITH_EXPLICIT_OPTIMIZATION_LIMIT",
+  "study": "Completed18-fit common1520-update factorial; fresh60scenes; no extended results analyzed",
+  "primary_training_compute": {
+    "seconds_including_input_audit_all18fits_fullmetrics": 470.1914554000832,
+    "sum_fit_seconds": 464.8844752998557,
+    "device": "cuda",
+    "torch_peak_allocated_bytes": 73865728,
+    "note": "Includes full clean training/validation forward passes at41checkpoints per fit; context/renderer memory excluded."
+  },
+  "training_gate": {
+    "triggered": true,
+    "criterion": "atleast2/3seeds in either corrected4800augmentation improvecleanvalidation>10% from1140to1520 andselectedstep>=1368",
+    "details": {
+      "mild": {
+        "seeds": [
+          {
+            "seed": 0,
+            "last_quarter_validation_improvement_percent": -5.985323095473993,
+            "selected_step": 1444,
+            "triggers": false
+          },
+          {
+            "seed": 1,
+            "last_quarter_validation_improvement_percent": 0.27726137298387243,
+            "selected_step": 1444,
+            "triggers": false
+          },
+          {
+            "seed": 2,
+            "last_quarter_validation_improvement_percent": 5.534880457467883,
+            "selected_step": 1520,
+            "triggers": false
+          }
+        ],
+        "trigger_count": 0
+      },
+      "broad": {
+        "seeds": [
+          {
+            "seed": 0,
+            "last_quarter_validation_improvement_percent": -9.69401291691845,
+            "selected_step": 1140,
+            "triggers": false
+          },
+          {
+            "seed": 1,
+            "last_quarter_validation_improvement_percent": 13.267944877909343,
+            "selected_step": 1406,
+            "triggers": true
+          },
+          {
+            "seed": 2,
+            "last_quarter_validation_improvement_percent": 12.29275633279726,
+            "selected_step": 1520,
+            "triggers": true
+          }
+        ],
+        "trigger_count": 2
+      }
+    },
+    "decision_utc": "2026-12-05T07:27:03.354730+00:00",
+    "before_fresh_test_access": true,
+    "primary_runs_sha256": "241574d3284469eecbe69c07a231b7f6b79b6e1380e065ce73e5df10aae0bcfa",
+    "driver_sha256": "c07475dddc503e7dcc49911ebf42e17e369d6b96949ec562419a107b59e9cb57"
+  },
+  "deadline_amendment": {
+    "amended_utc": "2026-12-05T07:27:57.213794+00:00",
+    "reason": "New explicit user deadline: finish within20additionalminutes. Longer-budget run stopped before fresh-test access.",
+    "primary_budget_updates": 1520,
+    "all18_primary_fits_complete": true,
+    "extension_gate_triggered": true,
+    "extension_completed": false,
+    "partial_extension_excluded_from_analysis_and_deployment": true,
+    "deployment": "All six fixed primary1520seed0goal exports; no mixed budgets.",
+    "interpretation": "Two broad4800seeds were still improving by the prespecified criterion. This is a bounded-budget study, not evidence of full optimization convergence.",
+    "fresh_test_opened_before_amendment": false
+  },
+  "partial_extension_archive_outside_deliverable": "work\\final_learning\\deadline_cancelled_corrected_extended",
+  "data_pipeline_intervention": {
+    "equal_size": "1200 identical targets and scheduled pose draws; actual articulation propagation corrected with visual-only calibration props",
+    "increased_size": "4800 images at same1520 optimizer updates, not matched epochs",
+    "n_train_pose_groups": 40,
+    "n_validation_pose_groups": 10,
+    "new_human_operators_added": 0
+  },
+  "diagnosis": {
+    "human_motion": "Late validation deterioration with falling training error; existing early-selected checkpoints retained. Longer training is not the remedy established by these curves.",
+    "historical_vision": "Near-static rendered context despite requested robot poses made old validation deceptively easy. This is primarily a coverage/renderer issue, not evidence of adequate deployment generalization.",
+    "static_refit": "Clean training errors2.61mm mild/6.94mm broad versus corrected validation12.04/93.84mm show a coverage gap.",
+    "corrected_mild": "Clean train2.37mm/validation2.17mm and no late-gate trigger; little remaining size benefit on fresh clean scenes.",
+    "corrected_broad": "Clean train6.19mm/validation5.63mm; no classical train-validation divergence, but2of3seeds still materially improving. Budget is adequate to demonstrate correction effect, not proof of convergence.",
+    "negative_stress": "Mild models remain sensitive to fixed hue/desaturation even after pose correction. Retain all seeds/failures and do not call increased data universally beneficial."
+  },
+  "primary_paired_clean_contrasts": {
+    "coverage_correction_mild": {
+      "mean_difference_mm": -5.971245245277256,
+      "paired_scene95_mm": [
+        -6.95302554935786,
+        -4.993688787363541
+      ]
+    },
+    "size_increase_mild": {
+      "mean_difference_mm": -0.13522607385368896,
+      "paired_scene95_mm": [
+        -0.3515634129566179,
+        0.0766370430937251
+      ]
+    },
+    "full_correction_mild": {
+      "mean_difference_mm": -6.106471319130945,
+      "paired_scene95_mm": [
+        -7.050310112829011,
+        -5.178188834040494
+      ]
+    },
+    "historical_to_corrected_mild": {
+      "mean_difference_mm": -3.713149477539539,
+      "paired_scene95_mm": [
+        -4.4651352834040186,
+        -2.992900554572099
+      ]
+    },
+    "coverage_correction_broad": {
+      "mean_difference_mm": -82.67599722973246,
+      "paired_scene95_mm": [
+        -95.29995629534885,
+        -69.8694656702566
+      ]
+    },
+    "size_increase_broad": {
+      "mean_difference_mm": -0.9747163670784358,
+      "paired_scene95_mm": [
+        -1.4310365431907897,
+        -0.5278974435670568
+      ]
+    },
+    "full_correction_broad": {
+      "mean_difference_mm": -83.65071359681089,
+      "paired_scene95_mm": [
+        -96.35314027424317,
+        -70.7866383854164
+      ]
+    },
+    "historical_to_corrected_broad": {
+      "mean_difference_mm": -68.1179335008824,
+      "paired_scene95_mm": [
+        -78.12360035322105,
+        -57.95501664952522
+      ]
+    },
+    "coverage_by_augmentation_interaction": {
+      "mean_difference_mm": -76.70475198445519,
+      "paired_scene95_mm": [
+        -89.1588082618257,
+        -64.17293848997984
+      ]
+    },
+    "size_by_augmentation_interaction": {
+      "mean_difference_mm": -0.8394902932247469,
+      "paired_scene95_mm": [
+        -1.3778447517987948,
+        -0.3172996221510192
+      ]
+    }
+  },
+  "scope_limits": [
+    "One fixed calibrated camera; synthetic offline pixel transformations; no viewpoint robustness claim.",
+    "60 independent generated scene configurations conditional on fixed three training seeds; bootstrap does not estimate training-population variation.",
+    "Calibration validation uses10heldout pose-trial groups, not960independent people.",
+    "Robot goal perception is simulator-trained; human motion learning remains a separate EgoVerse module with scripted grasp, inverse kinematics, and release.",
+    "No SOTA or broad real-world robot-generalization claim.",
+    "Fresh hue physics was cancelled before outcomes; offline hue results remain valid."
+  ],
+  "verification": {
+    "status": "PASS",
+    "checks": {
+      "frozen_sources_unchanged": true,
+      "training_data_unchanged": true,
+      "training_and_validation_pose_groups_disjoint": true,
+      "equal_size_targets_matched_exactly": true,
+      "all18_fits_and_fixed_dose": true,
+      "every_checkpoint_clean_validation_selected_and_hash_matched": true,
+      "selection_manifest_matches_completed_runs": true,
+      "rendered_arm_variation_materially_increased": true,
+      "selection_frozen_before_test_scoring": true,
+      "fresh_seed_and60_images": true,
+      "all_test_image_hashes_match": true,
+      "all_test_predictions_finite_and_paired": true,
+      "six_seed0_goal_exports_exact_no_clipping": true,
+      "all_mean_errors_recomputed": true,
+      "paired_scene_comparisons_recomputed": true
+    },
+    "upper_arm_pixel_sd_0_to255": {
+      "static1200": 0.8590288644344911,
+      "corrected1200": 15.16699121050555
+    },
+    "scope": "Fresh60scene predictions and six unchanged physical-goal exports audited; this is not an audit of subsequent physical outcomes.",
+    "source_sha256": "62c5b5921c52a7ccbc9f534997e135bd59c434e9348707a9bfa7449c7457b3b9"
+  },
+  "reproduction": [
+    "python src/vision/reproduce_corrected.py freeze --output-dir results/vision_corrected_reproduced",
+    "python src/vision/reproduce_corrected.py fit --output-dir results/vision_corrected_reproduced",
+    "python src/vision/reproduce_corrected.py evaluate --output-dir results/vision_corrected_reproduced --scenes results/sim/inputs_corrected/test.npz",
+    "python src/vision/analyze_corrected.py --output-dir results/vision_corrected_reproduced",
+    "python src/vision/verify_corrected.py --output-dir results/vision_corrected_reproduced"
+  ],
+  "reproduction_working_directory": "outputs/egoverse_final",
+  "geometry_control": {
+    "evaluated_utc": "2026-12-05T07:28:40.428454+00:00",
+    "scene_seed": 2026120412,
+    "independent_scenes": 60,
+    "selected_ratio": 0.8,
+    "selection_sha256": "99f51765806ea958a6972de690aaadedbcaa07f11d43c2fe83aa3e1d2805b629",
+    "neural_selection_sha256": "7ffd56ed791bdb2e471726b17f24b2253f91024a032dbe2535b8f6764328b00a",
+    "fresh_manifest_sha256": "e64f55340be14a3303b2c26f947458f6800511e9fbd497a4c1a393209f3bf657",
+    "metrics": {
+      "neutral": {
+        "mean_mm": 26.232951454138266,
+        "median_mm": 23.914121000692873,
+        "p90_mm": 48.27500727445798,
+        "max_mm": 76.09831030238036,
+        "components_found": 60
+      },
+      "warm_dim": {
+        "mean_mm": 95.61913034071087,
+        "median_mm": 83.42785544297985,
+        "p90_mm": 163.87635964430288,
+        "max_mm": 185.68538640717466,
+        "components_found": 60
+      },
+      "hue_shift": {
+        "mean_mm": 26.232951454138266,
+        "median_mm": 23.914121000692873,
+        "p90_mm": 48.27500727445798,
+        "max_mm": 76.09831030238036,
+        "components_found": 60
+      },
+      "desaturated": {
+        "mean_mm": 25.628145981988936,
+        "median_mm": 22.572352573481055,
+        "p90_mm": 48.469663733037244,
+        "max_mm": 75.44660355071674,
+        "components_found": 60
+      }
+    },
+    "contrasts": {
+      "corrected4800_mild__neutral": {
+        "neural_minus_geometry_mean_mm": -22.597228613457727,
+        "paired_scene_ci95_mm": [
+          -27.130037005133232,
+          -18.240840499400566
+        ]
+      },
+      "corrected4800_broad__neutral": {
+        "neural_minus_geometry_mean_mm": -22.128940338137802,
+        "paired_scene_ci95_mm": [
+          -26.37972637185505,
+          -18.0230461586991
+        ]
+      },
+      "corrected4800_mild__warm_dim": {
+        "neural_minus_geometry_mean_mm": -69.26046897163886,
+        "paired_scene_ci95_mm": [
+          -81.69293346480708,
+          -56.986705212140194
+        ]
+      },
+      "corrected4800_broad__warm_dim": {
+        "neural_minus_geometry_mean_mm": -89.87858698402036,
+        "paired_scene_ci95_mm": [
+          -102.48633157326817,
+          -77.62139672000549
+        ]
+      },
+      "corrected4800_mild__hue_shift": {
+        "neural_minus_geometry_mean_mm": 1962.3013535406326,
+        "paired_scene_ci95_mm": [
+          1933.3048111834912,
+          1989.0025342103297
+        ]
+      },
+      "corrected4800_broad__hue_shift": {
+        "neural_minus_geometry_mean_mm": -22.123115145353164,
+        "paired_scene_ci95_mm": [
+          -26.382402675235635,
+          -18.010097427195003
+        ]
+      },
+      "corrected4800_mild__desaturated": {
+        "neural_minus_geometry_mean_mm": 420.8288670685726,
+        "paired_scene_ci95_mm": [
+          406.7935795348389,
+          434.6165075912723
+        ]
+      },
+      "corrected4800_broad__desaturated": {
+        "neural_minus_geometry_mean_mm": -20.64570857526328,
+        "paired_scene_ci95_mm": [
+          -24.949514529694284,
+          -16.52069852726098
+        ]
+      }
+    },
+    "bootstrap_seed": 2026120418,
+    "bootstrap_draws": 10000,
+    "scope": "Image localization only. Neural errors averaged within scene across three seeds; scene-paired intervals. All failures retained."
+  }
+}

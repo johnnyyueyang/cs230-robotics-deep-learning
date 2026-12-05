@@ -1,0 +1,7 @@
+{
+  "seconds_including_input_audit_all18fits_fullmetrics": 470.1914554000832,
+  "sum_fit_seconds": 464.8844752998557,
+  "device": "cuda",
+  "torch_peak_allocated_bytes": 73865728,
+  "note": "Includes full clean training/validation forward passes at41checkpoints per fit; context/renderer memory excluded."
+}

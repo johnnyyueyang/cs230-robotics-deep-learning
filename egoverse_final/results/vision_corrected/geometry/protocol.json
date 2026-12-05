@@ -1,0 +1,15 @@
+{
+  "frozen_utc": "2026-12-05T07:18:19.581331+00:00",
+  "source_sha256": "ca8bb6e548174d00dbb80932cb6a0fe296065b9df2534b5445ed999673c9610d",
+  "feature_source_sha256": "0a33fd0f8cba3097278dcbdd20934ec6fa32100a23edcf4510fdec175f0666b4",
+  "threshold_grid": [
+    0.6,
+    0.7,
+    0.8,
+    0.9
+  ],
+  "algorithm": "Exact prior saturation geometry: largest nonborder component of 8..800 pixels above ratio times per-image99.9th percentile saturation, V>.05. Fixed fallback normalized pixel(.5,.75). Quadratic centroid features fit XY by least squares.",
+  "fit_data": "corrected4800 training images; ratio minimizes corrected960 clean validation mean Euclidean error",
+  "test": "Same60 fresh scenes and four frozen appearance conditions; only open after neural selection is frozen. No physical execution of this additional control.",
+  "reason": "Previous appearance study had a competitive non-neural hue-invariant baseline; retain it in the new comparison."
+}

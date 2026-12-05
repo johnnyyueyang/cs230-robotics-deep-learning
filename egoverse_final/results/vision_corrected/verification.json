@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "checks": {
+    "frozen_sources_unchanged": true,
+    "training_data_unchanged": true,
+    "training_and_validation_pose_groups_disjoint": true,
+    "equal_size_targets_matched_exactly": true,
+    "all18_fits_and_fixed_dose": true,
+    "every_checkpoint_clean_validation_selected_and_hash_matched": true,
+    "selection_manifest_matches_completed_runs": true,
+    "rendered_arm_variation_materially_increased": true,
+    "selection_frozen_before_test_scoring": true,
+    "fresh_seed_and60_images": true,
+    "all_test_image_hashes_match": true,
+    "all_test_predictions_finite_and_paired": true,
+    "six_seed0_goal_exports_exact_no_clipping": true,
+    "all_mean_errors_recomputed": true,
+    "paired_scene_comparisons_recomputed": true
+  },
+  "upper_arm_pixel_sd_0_to255": {
+    "static1200": 0.8590288644344911,
+    "corrected1200": 15.16699121050555
+  },
+  "scope": "Fresh60scene predictions and six unchanged physical-goal exports audited; this is not an audit of subsequent physical outcomes.",
+  "source_sha256": "62c5b5921c52a7ccbc9f534997e135bd59c434e9348707a9bfa7449c7457b3b9"
+}

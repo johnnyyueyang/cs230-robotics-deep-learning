@@ -1,0 +1,12 @@
+{
+  "recorded_at_local": "2026-12-04T23:27:09.8550917-08:00",
+  "deployment_updates": 3040,
+  "all_training_arms_same_budget": true,
+  "physical_checkpoint_seed": 0,
+  "deployment_results_root": "results/vision_corrected_extended",
+  "primary_1520_preserved": true,
+  "fresh_test_images_not_scored_before_decision": true,
+  "gate_decision_sha256": "26345802d8ddce099a2d7eb8b8139626a024ac7c4feb13b9521a5db3fa98f9b7",
+  "gate_protocol_sha256": "d90355b392eedae27cdf4f5f28834e91e2b05123d0baa83f5554ec13a460b710",
+  "reason": "Prespecified validation-only undertraining rule triggered on corrected4800 broad seeds1 and2. All six training conditions and all three seeds receive the same extended budget. Physics scenes, controllers and eight comparison conditions remain unchanged."
+}

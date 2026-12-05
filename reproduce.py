@@ -39,6 +39,17 @@ def unpack(repo, output):
                         shutil.copyfileobj(shard,output_file)
             if digest(archive_path) != checksums['archives'][split]:
                 raise ValueError(f'Camera archive hash does not match original for {split}')
+        for entry in checksums.get('additional_archives', []):
+            archive_path = temp / entry['path']
+            if not archive_path.resolve().is_relative_to(temp.resolve()):
+                raise ValueError('Unsafe camera archive path')
+            archive_path.parent.mkdir(parents=True, exist_ok=True)
+            with archive_path.open('wb') as output_file:
+                for name in entry['shards']:
+                    with (repo / name).open('rb') as shard:
+                        shutil.copyfileobj(shard, output_file)
+            if digest(archive_path) != entry['sha256']:
+                raise ValueError(f'Camera archive hash mismatch: {entry["path"]}')
         # Large post-move PNGs are browsable files in the Git tree and are kept
         # outside the smaller source archive. Copy and check every one before
         # publishing an extracted evaluation checkout.
@@ -62,6 +73,17 @@ def unpack(repo, output):
                     raise FileNotFoundError(f'Missing held-out camera image {relative.name} and {test_archive.name}')
                 if digest(target) != expected_hash:
                     raise ValueError(f'Held-out camera input hash differs: {relative.name}')
+        fresh_manifest = repo / 'corrected_image_manifest.json'
+        if fresh_manifest.is_file():
+            for entry in json.loads(fresh_manifest.read_text()):
+                target = temp / entry['path']
+                if not target.resolve().is_relative_to(temp.resolve()):
+                    raise ValueError('Unsafe corrected image path')
+                target.parent.mkdir(parents=True,exist_ok=True)
+                with ZipFile(repo/entry['archive']) as archive:
+                    target.write_bytes(archive.read(entry['path']))
+                if digest(target) != entry['sha256']:
+                    raise ValueError(f'Corrected test image hash mismatch: {entry["path"]}')
         verify(temp)
         for target in targets:
             shutil.move(str(temp / target.name), target)
@@ -84,7 +106,15 @@ def verify(root):
         with np.load(final / f'data/vision/{split}.npz', allow_pickle=False) as batch:
             if batch['rgb'].shape != (count,120,160,3) or batch['xy_m'].shape != (count,2):
                 raise ValueError(f'Camera split has unexpected shape: {split}')
-    print('Verified human data, deployed checkpoints, and 1,440 calibration images.')
+    corrected_count = 0
+    for split, count in [('train', 4800), ('val', 960)]:
+        path = final / f'data/vision_corrected/{split}.npz'
+        if path.is_file():
+            with np.load(path, allow_pickle=False) as batch:
+                if batch['rgb'].shape != (count,120,160,3) or batch['xy_m'].shape != (count,2):
+                    raise ValueError(f'Corrected camera split has unexpected shape: {split}')
+            corrected_count += count
+    print(f'Verified human data, deployed checkpoints, 1,440 original and {corrected_count:,} corrected calibration images.')
 
 
 if __name__ == '__main__':

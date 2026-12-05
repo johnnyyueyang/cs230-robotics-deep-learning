@@ -1,0 +1,20 @@
+--- run_dynamic_final.py
++++ run_dynamic_corrected.py
+@@ -33,7 +33,7 @@
+     parser.add_argument('--vision-predictions',type=Path)
+     args=parser.parse_args()
+     args.method=args.methods[0]
+-    inp_path=BASE/'results/sim/inputs'/f'{args.split}.npz'
++    inp_path=BASE/'results/sim/inputs_corrected'/f'{args.split}.npz'
+     import numpy as np
+     inp=np.load(inp_path,allow_pickle=False)
+     if args.trials is None:args.trials=list(range(len(inp['trial_ids'])))
+@@ -53,7 +53,7 @@
+         vision=np.load(args.vision_predictions,allow_pickle=False)
+     mean_path=BASE/'results/sim/inputs/source_checkpoints/mean_residual.npz'
+     mean_residual=np.load(mean_path)['residual']
+-    batch_root=args.output or BASE/'results/sim'/args.split
++    batch_root=args.output or BASE/'results/sim/corrected_reproduced'/args.split
+     out=batch_root
+     out.mkdir(parents=True,exist_ok=True)
+     os.environ['OMNI_KIT_ACCEPT_EULA']='YES'

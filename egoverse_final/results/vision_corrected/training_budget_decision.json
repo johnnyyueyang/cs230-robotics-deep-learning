@@ -1,0 +1,56 @@
+{
+  "triggered": true,
+  "criterion": "atleast2/3seeds in either corrected4800augmentation improvecleanvalidation>10% from1140to1520 andselectedstep>=1368",
+  "details": {
+    "mild": {
+      "seeds": [
+        {
+          "seed": 0,
+          "last_quarter_validation_improvement_percent": -5.985323095473993,
+          "selected_step": 1444,
+          "triggers": false
+        },
+        {
+          "seed": 1,
+          "last_quarter_validation_improvement_percent": 0.27726137298387243,
+          "selected_step": 1444,
+          "triggers": false
+        },
+        {
+          "seed": 2,
+          "last_quarter_validation_improvement_percent": 5.534880457467883,
+          "selected_step": 1520,
+          "triggers": false
+        }
+      ],
+      "trigger_count": 0
+    },
+    "broad": {
+      "seeds": [
+        {
+          "seed": 0,
+          "last_quarter_validation_improvement_percent": -9.69401291691845,
+          "selected_step": 1140,
+          "triggers": false
+        },
+        {
+          "seed": 1,
+          "last_quarter_validation_improvement_percent": 13.267944877909343,
+          "selected_step": 1406,
+          "triggers": true
+        },
+        {
+          "seed": 2,
+          "last_quarter_validation_improvement_percent": 12.29275633279726,
+          "selected_step": 1520,
+          "triggers": true
+        }
+      ],
+      "trigger_count": 2
+    }
+  },
+  "decision_utc": "2026-12-05T07:27:03.354730+00:00",
+  "before_fresh_test_access": true,
+  "primary_runs_sha256": "241574d3284469eecbe69c07a231b7f6b79b6e1380e065ce73e5df10aae0bcfa",
+  "driver_sha256": "c07475dddc503e7dcc49911ebf42e17e369d6b96949ec562419a107b59e9cb57"
+}

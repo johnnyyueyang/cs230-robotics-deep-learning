@@ -1,0 +1,7 @@
+{
+  "prespecified_utc": "2026-12-05T07:16:44.789934+00:00",
+  "rule": "Before fresh-test scoring, if at least2of3seeds for either corrected4800augmentation have >10percent validation improvement fromupdate1140to1520 AND selectedstep>=1368, run separate matched3040update study acrossall6arms/3seeds. Keep1520primary artifacts.",
+  "selection_metric": "corrected clean-validation mean EuclideanXYerror",
+  "source_sha256": "c07475dddc503e7dcc49911ebf42e17e369d6b96949ec562419a107b59e9cb57",
+  "no_fresh_test_access": true
+}

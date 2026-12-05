@@ -1,0 +1,20 @@
+[
+  {
+    "original": "run_dynamic_final.py",
+    "original_sha256": "7dbe8fb50152b09bee3610dac661773bc06fdf8e68818def6ed6e2002460253c",
+    "adapted": "run_dynamic_corrected.py",
+    "adapted_sha256": "f45ec1ac3cee44c0fe121f26e089c0fa651ca66d2ee4c21d7e02d68325e9a895"
+  },
+  {
+    "original": "run_experiment.py",
+    "original_sha256": "a0bd5e0cdd00805ce7f59ebf455d39a132c61a358e7ec7733f50aaaaa00d4ca6",
+    "adapted": "run_experiment_corrected.py",
+    "adapted_sha256": "c1a7d4cbe0bda5a8d4c7e36c9933ff511d7d086cd1b1b20b790265d26e101792"
+  },
+  {
+    "original": "analyze_dynamic.py",
+    "original_sha256": "ec1ab11a88fbe2121c081f31db685838da051407c378c7466da47743938ede88",
+    "adapted": "analyze_corrected.py",
+    "adapted_sha256": "ed4db7b37019e5a149d6a05ef6a70ece4a5546cf74cb45eb1170df7f9e1c89e2"
+  }
+]

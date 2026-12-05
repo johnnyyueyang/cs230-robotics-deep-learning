@@ -1,0 +1,113 @@
+{
+  "passed": true,
+  "checks": {
+    "train": {
+      "finite": true,
+      "exact_archived_nested_draws": true,
+      "source_joint_and_cube_positions_exact": true,
+      "requested_and_realized_joint_metadata_match": true,
+      "rendered_upper_arm_varies": true,
+      "current_labels_better_than_lagged": true
+    },
+    "val": {
+      "finite": true,
+      "exact_archived_nested_draws": true,
+      "source_joint_and_cube_positions_exact": true,
+      "requested_and_realized_joint_metadata_match": true,
+      "rendered_upper_arm_varies": true,
+      "current_labels_better_than_lagged": true
+    }
+  },
+  "statistics": {
+    "train": {
+      "count": 4800,
+      "old_count": 1200,
+      "pose_group_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "unique_pose_pairs": 2419,
+      "matched_draws": 1200,
+      "old_upper_arm_pixel_std": 0.8590288644344911,
+      "corrected_upper_arm_pixel_std_same_draws": 15.16699121050555,
+      "median_paired_crop_pixel_difference": 28.32018272425249,
+      "max_actual_requested_joint_delta_rad": 0.0004538364051819288,
+      "current_vs_lagged_color_center_error_pixels": {
+        "0": 0.526308655772258,
+        "1": 15.668623449023837,
+        "2": 15.95207201191041
+      },
+      "sha256": "60c55ff1d8ad2d17ce5f56eb8c9beb9a66ed14cc26dbbf12b71f06ce91ab657b"
+    },
+    "val": {
+      "count": 960,
+      "old_count": 240,
+      "pose_group_ids": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "unique_pose_pairs": 553,
+      "matched_draws": 240,
+      "old_upper_arm_pixel_std": 0.7966188654436405,
+      "corrected_upper_arm_pixel_std_same_draws": 15.16596615799263,
+      "median_paired_crop_pixel_difference": 28.51674972314507,
+      "max_actual_requested_joint_delta_rad": 0.00044085761032108817,
+      "current_vs_lagged_color_center_error_pixels": {
+        "0": 0.5244412033176338,
+        "1": 16.168681257392347,
+        "2": 15.196541758615336
+      },
+      "sha256": "d75ddbfbcb32972ed9737a84dbc65469df1351b7fa7d514f2cc9aab3deb9d9ce"
+    }
+  },
+  "disjoint_train_val_pose_groups": true,
+  "renderer_physics_time_delta_max": 0.0,
+  "collection_source_sha256": "930c85f1346ebb61991dbbd98cc524a0c1731ccf3dcad663b159714bec9817d6",
+  "scope": "Calibration frames use visual-only held cube/bin with recorded source poses; robot task evaluation uses actual contacts. Repeated pose draws vary bin centers; independent validation pose groups are10, not960independent robot identities. Fresh physical test is excluded from this audit/selection."
+}

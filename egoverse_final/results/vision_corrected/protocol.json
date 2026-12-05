@@ -1,0 +1,116 @@
+{
+  "frozen_utc": "2026-12-05T07:04:21.088943+00:00",
+  "source_sha256": {
+    "corrected_study.py": "8ad3cd02e9d7259a9aba3ba455e3090899f2ca7d5010ba5260a920be4a87e824",
+    "learn_heatmap.py": "3681c9ea8d5eef5a7b17a92b479cbad1dcbfa23d44595ef3b7abbf6157944bf9",
+    "learn_goal.py": "0f67203f9dbf1eef4e288327b6efffbb745617374e606d6ef34aa31eb469450d",
+    "appearance_study.py": "0a33fd0f8cba3097278dcbdd20934ec6fa32100a23edcf4510fdec175f0666b4"
+  },
+  "arms": [
+    "static1200_mild",
+    "static1200_broad",
+    "corrected1200_mild",
+    "corrected1200_broad",
+    "corrected4800_mild",
+    "corrected4800_broad"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "data": {
+    "static": "data/vision/train.npz, first1200",
+    "corrected": "data/vision_corrected/train.npz, first1200 or all4800",
+    "validation": "same corrected960images for every arm",
+    "intended_pairing": "Old and corrected first1200trainXY and scheduledpose IDs/rows match exactly via old seeds398001/398002; verify after collection",
+    "independence": "Scheduled training pose trajectories0..39; validation40..49; fresh physical60scenes seed2026120412 not read during fitting/selection"
+  },
+  "architecture": {
+    "class": "learn_heatmap.Heatmap",
+    "parameters": 27849,
+    "input": [
+      3,
+      120,
+      160
+    ],
+    "output": "30x40 spatial heatmap, softmaxexpectedpixel, calibrated plane unprojection at z=.03m"
+  },
+  "training": {
+    "updates": 1520,
+    "batch_size": 32,
+    "image_presentations": 48640,
+    "sampling": "independent uniform image sampling with replacement; same seed gives identical indices for equal-size arms",
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "lr_drop_update": 988,
+    "lr_factor": 0.25,
+    "loss": "cross entropy to Gaussian3pixel heatmap",
+    "evaluation_updates": "step1 and every38updates through1520",
+    "metric": "full clean training and full corrected-validation mean Euclidean XY error in mm, same metric on both; augmented minibatchCE stored separately"
+  },
+  "augmentation": {
+    "mild": "independent per-image channel gains uniform[.95,1.05], identical to original standard",
+    "broad": "EXACT original appearance_study.augment: hue[-.5,.5]turns,saturation[.35,1.25],value[.5,1.15],channelgains[.8,1.2],clip[0,1]"
+  },
+  "selection": "Per arm and seed, minimum corrected-clean-validation mean XY error. No test selection. Report all18fits. Physical comparisons fix static1200 vs corrected4800 and mild/broad variants, seed0, before test; no choice of dataset size from test.",
+  "validation_stress": "At selected checkpoints, measure four already-fixed appearance conditions for diagnosis only; these do not select checkpoints.",
+  "test": {
+    "images": "results/sim/corrected_test/oracle/smooth_correction/trial_*_postshift.png",
+    "scene_input": "hardware-supplied fresh60scene NPZ",
+    "conditions": {
+      "neutral": {
+        "hue_turns": 0.0,
+        "saturation_factor": 1.0,
+        "rgb_gains": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "warm_dim": {
+        "hue_turns": 0.0,
+        "saturation_factor": 1.0,
+        "rgb_gains": [
+          0.75,
+          0.6,
+          0.45
+        ]
+      },
+      "hue_shift": {
+        "hue_turns": 0.3333333333333333,
+        "saturation_factor": 1.0,
+        "rgb_gains": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "desaturated": {
+        "hue_turns": 0.0,
+        "saturation_factor": 0.25,
+        "rgb_gains": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "read_gate": "all18 selected checkpoints and selection_frozen.json exist before opening fresh RGB/targets",
+    "statistics": "average per-seed error within physical scene; paired scene bootstrap10000draws seed20261208; all60 scenes retained"
+  },
+  "physical_exports": [
+    "clean_static_mild",
+    "clean_corrected4800_mild",
+    "clean_static_broad",
+    "clean_corrected4800_broad",
+    "hue_static_broad",
+    "hue_corrected4800_broad"
+  ],
+  "limits": [
+    "Matched budget isolates unique-data count, not optimal convergence at every size:1200has~40.53expectedpasses,4800~10.13.",
+    "Calibration correction includes visible articulation propagation and removing calibration-only collision effects; equal-size effect is data-pipeline correction, not more images.",
+    "Fixed camera/object/task. Broadhue transform is synthetic and within its augmentation support.",
+    "This is a follow-up intervention after discovering previous errors; only the new60physical scenes are newly held out."
+  ]
+}
