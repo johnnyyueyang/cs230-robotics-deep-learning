@@ -1,0 +1,20 @@
+[
+  {
+    "s3_uri": "s3://rldb/processed_v3/aria/2025-11-26-01-22-23-656000.mp4",
+    "path": "human_audit_previews/rl2_2025-11-26-01-22-23-656000.mp4",
+    "bytes": 12853258,
+    "sha256": "9b22ff2a91713156e20025d8953943f353856fb4a69f09e2cb310ff4c5145432",
+    "license": "CC BY-SA 4.0",
+    "episode_hash": "2025-11-26-01-22-23-656000",
+    "lab": "rl2"
+  },
+  {
+    "s3_uri": "s3://rldb/processed_v3/aria/2025-12-17-19-51-57-805000.mp4",
+    "path": "human_audit_previews/eth_2025-12-17-19-51-57-805000.mp4",
+    "bytes": 19765626,
+    "sha256": "69ff6502a46eb5759b080cf3ddbb17a005b769800afbf300850eac39f4bc53d1",
+    "license": "CC BY-SA 4.0",
+    "episode_hash": "2025-12-17-19-51-57-805000",
+    "lab": "eth"
+  }
+]

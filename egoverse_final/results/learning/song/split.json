@@ -1,0 +1,27 @@
+{
+  "train": {
+    "labs": [
+      "eth",
+      "rl2"
+    ],
+    "segments": 1039,
+    "recordings": 49,
+    "operators": 3
+  },
+  "validation": {
+    "labs": [
+      "wang"
+    ],
+    "segments": 93,
+    "recordings": 15,
+    "operators": 1
+  },
+  "test": {
+    "labs": [
+      "song"
+    ],
+    "segments": 82,
+    "recordings": 16,
+    "operators": 1
+  }
+}

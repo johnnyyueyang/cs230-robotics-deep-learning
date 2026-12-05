@@ -1,0 +1,64 @@
+{
+  "configuration": {
+    "close_m": 0.065,
+    "open_m": 0.075,
+    "max_gap_s": 0.1,
+    "min_duration_s": 0.3,
+    "max_duration_s": 6.0,
+    "min_distance_m": 0.08,
+    "max_distance_m": 0.6,
+    "max_endpoint_height_m": 0.12,
+    "min_lift_m": 0.015,
+    "max_lift_m": 0.4,
+    "max_path_ratio": 3.0,
+    "max_orientation_excursion_rad": 1.05,
+    "phase_samples": 101
+  },
+  "source_recordings": 103,
+  "source_frames": 723928,
+  "gaps_over_100ms": 1253,
+  "model_source_recordings": 99,
+  "model_source_frames": 688924,
+  "model_source_gaps_over_100ms": 1236,
+  "calibration_excluded_recordings": 4,
+  "calibration_excluded_frames": 35004,
+  "calibration_excluded_ids": [
+    "2025-11-24-21-31-56-394000",
+    "2025-12-17-19-18-58-962000",
+    "2025-12-17-20-05-52-345000",
+    "2025-12-17-20-14-09-499000"
+  ],
+  "source_recordings_by_split": {
+    "train": 53,
+    "val": 23,
+    "test": 23
+  },
+  "accepted_segments_by_split": {
+    "train": 1039,
+    "val": 82,
+    "test": 93
+  },
+  "accepted_recordings_by_split": {
+    "train": 49,
+    "val": 16,
+    "test": 15
+  },
+  "rejection_counts": {
+    "endpoint_height": 411,
+    "distance": 1239,
+    "duration": 888,
+    "orientation_dump_reset": 1503,
+    "quality": 2370,
+    "lift": 713
+  },
+  "seconds": 3.649343200000203,
+  "processed_sha256": "e6b599d961968a1a59c9adb3e4c9ac942eea32b5457fdea87eb29496c1126363",
+  "limitations": [
+    "Weak pinch-based segmentation; no verified contact or object tracks.",
+    "Four calibration recordings across the four labs informed segmentation and are excluded from every model split.",
+    "Preprocessing has seen calibration examples from test-lab operators; model weights have not.",
+    "Lift/quality filtering selects transport-like arcs and excludes many valid behaviors.",
+    "Endpoints are given conditioning inputs; future endpoint extraction is not online perception.",
+    "Canonical retargeting preserves relative shape; fixed downward robot orientation is engineered."
+  ]
+}

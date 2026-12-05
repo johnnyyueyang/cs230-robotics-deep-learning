@@ -1,0 +1,695 @@
+[
+  {
+    "episode": "2025-11-24-21-32-13-144000",
+    "lab": "rl2",
+    "split": "train",
+    "operator": "liMUt-8vcABzgMW2",
+    "frames": 6448
+  },
+  {
+    "episode": "2025-11-24-21-32-29-442000",
+    "lab": "rl2",
+    "split": "train",
+    "operator": "liMUt-8vcABzgMW2",
+    "frames": 6163
+  },
+  {
+    "episode": "2025-11-24-21-32-46-277000",
+    "lab": "rl2",
+    "split": "train",
+    "operator": "liMUt-8vcABzgMW2",
+    "frames": 6235
+  },
+  {
+    "episode": "2025-11-24-21-33-05-570000",
+    "lab": "rl2",
+    "split": "train",
+    "operator": "liMUt-8vcABzgMW2",
+    "frames": 7379
+  },
+  {
+    "episode": "2025-11-24-21-33-22-052000",
+    "lab": "rl2",
+    "split": "train",
+    "operator": "liMUt-8vcABzgMW2",
+    "frames": 6587
+  },
+  {
+    "episode": "2025-11-24-21-33-38-185000",
+    "lab": "rl2",
+    "split": "train",
+    "operator": "liMUt-8vcABzgMW2",
+    "frames": 5891
+  },
+  {
+    "episode": "2025-11-24-21-33-54-167000",
+    "lab": "rl2",
+    "split": "train",
+    "operator": "liMUt-8vcABzgMW2",
+    "frames": 5864
+  },
+  {
+    "episode": "2025-11-24-21-34-16-586000",
+    "lab": "rl2",
+    "split": "train",
+    "operator": "liMUt-8vcABzgMW2",
+    "frames": 7931
+  },
+  {
+    "episode": "2025-11-24-21-34-32-731000",
+    "lab": "rl2",
+    "split": "train",
+    "operator": "liMUt-8vcABzgMW2",
+    "frames": 6317
+  },
+  {
+    "episode": "2025-11-24-21-34-49-439000",
+    "lab": "rl2",
+    "split": "train",
+    "operator": "liMUt-8vcABzgMW2",
+    "frames": 6492
+  },
+  {
+    "episode": "2025-11-24-21-35-05-972000",
+    "lab": "rl2",
+    "split": "train",
+    "operator": "liMUt-8vcABzgMW2",
+    "frames": 6175
+  },
+  {
+    "episode": "2025-11-24-23-24-37-307000",
+    "lab": "rl2",
+    "split": "train",
+    "operator": "liMUt-8vcABzgMW2",
+    "frames": 6217
+  },
+  {
+    "episode": "2025-11-24-23-24-52-634000",
+    "lab": "rl2",
+    "split": "train",
+    "operator": "liMUt-8vcABzgMW2",
+    "frames": 6038
+  },
+  {
+    "episode": "2025-11-24-23-25-27-177000",
+    "lab": "rl2",
+    "split": "train",
+    "operator": "liMUt-8vcABzgMW2",
+    "frames": 5970
+  },
+  {
+    "episode": "2025-11-24-23-25-43-208000",
+    "lab": "rl2",
+    "split": "train",
+    "operator": "liMUt-8vcABzgMW2",
+    "frames": 6071
+  },
+  {
+    "episode": "2025-11-24-23-25-56-742000",
+    "lab": "rl2",
+    "split": "train",
+    "operator": "liMUt-8vcABzgMW2",
+    "frames": 5543
+  },
+  {
+    "episode": "2025-11-26-01-20-19-216000",
+    "lab": "rl2",
+    "split": "train",
+    "operator": "liMUt-8vcABzgMW2",
+    "frames": 6500
+  },
+  {
+    "episode": "2025-11-26-01-20-33-932000",
+    "lab": "rl2",
+    "split": "train",
+    "operator": "liMUt-8vcABzgMW2",
+    "frames": 6845
+  },
+  {
+    "episode": "2025-11-26-01-20-49-131000",
+    "lab": "rl2",
+    "split": "train",
+    "operator": "liMUt-8vcABzgMW2",
+    "frames": 6728
+  },
+  {
+    "episode": "2025-11-26-01-21-03-303000",
+    "lab": "rl2",
+    "split": "train",
+    "operator": "liMUt-8vcABzgMW2",
+    "frames": 6603
+  },
+  {
+    "episode": "2025-11-26-01-21-16-837000",
+    "lab": "rl2",
+    "split": "train",
+    "operator": "liMUt-8vcABzgMW2",
+    "frames": 6032
+  },
+  {
+    "episode": "2025-11-26-01-21-31-251000",
+    "lab": "rl2",
+    "split": "train",
+    "operator": "liMUt-8vcABzgMW2",
+    "frames": 6767
+  },
+  {
+    "episode": "2025-11-26-01-21-45-632000",
+    "lab": "rl2",
+    "split": "train",
+    "operator": "liMUt-8vcABzgMW2",
+    "frames": 6204
+  },
+  {
+    "episode": "2025-11-26-01-21-55-345000",
+    "lab": "rl2",
+    "split": "train",
+    "operator": "liMUt-8vcABzgMW2",
+    "frames": 4338
+  },
+  {
+    "episode": "2025-11-26-01-22-08-990000",
+    "lab": "rl2",
+    "split": "train",
+    "operator": "liMUt-8vcABzgMW2",
+    "frames": 6321
+  },
+  {
+    "episode": "2025-11-26-01-22-23-656000",
+    "lab": "rl2",
+    "split": "train",
+    "operator": "liMUt-8vcABzgMW2",
+    "frames": 6130
+  },
+  {
+    "episode": "2025-11-26-01-22-38-436000",
+    "lab": "rl2",
+    "split": "train",
+    "operator": "liMUt-8vcABzgMW2",
+    "frames": 6645
+  },
+  {
+    "episode": "2025-11-26-01-22-52-539000",
+    "lab": "rl2",
+    "split": "train",
+    "operator": "liMUt-8vcABzgMW2",
+    "frames": 6585
+  },
+  {
+    "episode": "2025-11-26-01-23-05-318000",
+    "lab": "rl2",
+    "split": "train",
+    "operator": "liMUt-8vcABzgMW2",
+    "frames": 5915
+  },
+  {
+    "episode": "2025-11-26-01-23-18-913000",
+    "lab": "rl2",
+    "split": "train",
+    "operator": "liMUt-8vcABzgMW2",
+    "frames": 6391
+  },
+  {
+    "episode": "2025-12-17-19-23-18-181000",
+    "lab": "eth",
+    "split": "train",
+    "operator": "ishxSoQCgN6NyjrQ",
+    "frames": 8982
+  },
+  {
+    "episode": "2025-12-17-19-27-56-754000",
+    "lab": "eth",
+    "split": "train",
+    "operator": "ishxSoQCgN6NyjrQ",
+    "frames": 8772
+  },
+  {
+    "episode": "2025-12-17-19-33-29-510000",
+    "lab": "eth",
+    "split": "train",
+    "operator": "ishxSoQCgN6NyjrQ",
+    "frames": 8949
+  },
+  {
+    "episode": "2025-12-17-19-37-49-715000",
+    "lab": "eth",
+    "split": "train",
+    "operator": "ishxSoQCgN6NyjrQ",
+    "frames": 8242
+  },
+  {
+    "episode": "2025-12-17-19-42-45-660000",
+    "lab": "eth",
+    "split": "train",
+    "operator": "ishxSoQCgN6NyjrQ",
+    "frames": 8597
+  },
+  {
+    "episode": "2025-12-17-19-46-46-382000",
+    "lab": "eth",
+    "split": "train",
+    "operator": "ishxSoQCgN6NyjrQ",
+    "frames": 8437
+  },
+  {
+    "episode": "2025-12-17-19-51-37-851000",
+    "lab": "eth",
+    "split": "train",
+    "operator": "ishxSoQCgN6NyjrQ",
+    "frames": 9152
+  },
+  {
+    "episode": "2026-01-06-21-15-59-277000",
+    "lab": "eth",
+    "split": "train",
+    "operator": "PXCEaWVL6EKTW99V",
+    "frames": 6404
+  },
+  {
+    "episode": "2025-12-17-19-19-18-044000",
+    "lab": "eth",
+    "split": "train",
+    "operator": "ishxSoQCgN6NyjrQ",
+    "frames": 8970
+  },
+  {
+    "episode": "2025-12-17-19-23-36-745000",
+    "lab": "eth",
+    "split": "train",
+    "operator": "ishxSoQCgN6NyjrQ",
+    "frames": 9380
+  },
+  {
+    "episode": "2025-12-17-19-28-15-875000",
+    "lab": "eth",
+    "split": "train",
+    "operator": "ishxSoQCgN6NyjrQ",
+    "frames": 8893
+  },
+  {
+    "episode": "2025-12-17-19-33-52-558000",
+    "lab": "eth",
+    "split": "train",
+    "operator": "ishxSoQCgN6NyjrQ",
+    "frames": 8404
+  },
+  {
+    "episode": "2025-12-17-19-38-18-965000",
+    "lab": "eth",
+    "split": "train",
+    "operator": "ishxSoQCgN6NyjrQ",
+    "frames": 7816
+  },
+  {
+    "episode": "2025-12-17-19-43-01-676000",
+    "lab": "eth",
+    "split": "train",
+    "operator": "ishxSoQCgN6NyjrQ",
+    "frames": 8614
+  },
+  {
+    "episode": "2025-12-17-19-47-05-091000",
+    "lab": "eth",
+    "split": "train",
+    "operator": "ishxSoQCgN6NyjrQ",
+    "frames": 8519
+  },
+  {
+    "episode": "2025-12-17-19-51-57-805000",
+    "lab": "eth",
+    "split": "train",
+    "operator": "ishxSoQCgN6NyjrQ",
+    "frames": 9124
+  },
+  {
+    "episode": "2026-01-06-21-19-51-222000",
+    "lab": "eth",
+    "split": "train",
+    "operator": "PXCEaWVL6EKTW99V",
+    "frames": 6577
+  },
+  {
+    "episode": "2025-12-17-19-19-34-815000",
+    "lab": "eth",
+    "split": "train",
+    "operator": "ishxSoQCgN6NyjrQ",
+    "frames": 8729
+  },
+  {
+    "episode": "2025-12-17-19-23-54-822000",
+    "lab": "eth",
+    "split": "train",
+    "operator": "ishxSoQCgN6NyjrQ",
+    "frames": 9098
+  },
+  {
+    "episode": "2025-12-17-19-28-29-627000",
+    "lab": "eth",
+    "split": "train",
+    "operator": "ishxSoQCgN6NyjrQ",
+    "frames": 9159
+  },
+  {
+    "episode": "2025-12-17-19-34-14-369000",
+    "lab": "eth",
+    "split": "train",
+    "operator": "ishxSoQCgN6NyjrQ",
+    "frames": 9087
+  },
+  {
+    "episode": "2025-12-17-19-38-39-125000",
+    "lab": "eth",
+    "split": "train",
+    "operator": "ishxSoQCgN6NyjrQ",
+    "frames": 8507
+  },
+  {
+    "episode": "2025-12-17-19-43-17-844000",
+    "lab": "eth",
+    "split": "train",
+    "operator": "ishxSoQCgN6NyjrQ",
+    "frames": 8383
+  },
+  {
+    "episode": "2025-12-17-20-06-47-038000",
+    "lab": "song",
+    "split": "val",
+    "operator": "song",
+    "frames": 5613
+  },
+  {
+    "episode": "2025-12-17-20-07-53-217000",
+    "lab": "song",
+    "split": "val",
+    "operator": "song",
+    "frames": 6803
+  },
+  {
+    "episode": "2025-12-17-20-08-45-384000",
+    "lab": "song",
+    "split": "val",
+    "operator": "song",
+    "frames": 5648
+  },
+  {
+    "episode": "2025-12-17-20-09-41-922000",
+    "lab": "song",
+    "split": "val",
+    "operator": "song",
+    "frames": 7455
+  },
+  {
+    "episode": "2025-12-17-20-10-42-364000",
+    "lab": "song",
+    "split": "val",
+    "operator": "song",
+    "frames": 7489
+  },
+  {
+    "episode": "2025-12-17-20-11-48-964000",
+    "lab": "song",
+    "split": "val",
+    "operator": "song",
+    "frames": 6197
+  },
+  {
+    "episode": "2025-12-17-20-12-55-598000",
+    "lab": "song",
+    "split": "val",
+    "operator": "song",
+    "frames": 7272
+  },
+  {
+    "episode": "2025-12-17-20-06-08-277000",
+    "lab": "song",
+    "split": "val",
+    "operator": "song",
+    "frames": 8156
+  },
+  {
+    "episode": "2025-12-17-20-07-09-756000",
+    "lab": "song",
+    "split": "val",
+    "operator": "song",
+    "frames": 6196
+  },
+  {
+    "episode": "2025-12-17-20-08-11-227000",
+    "lab": "song",
+    "split": "val",
+    "operator": "song",
+    "frames": 5357
+  },
+  {
+    "episode": "2025-12-17-20-09-03-711000",
+    "lab": "song",
+    "split": "val",
+    "operator": "song",
+    "frames": 5707
+  },
+  {
+    "episode": "2025-12-17-20-10-01-468000",
+    "lab": "song",
+    "split": "val",
+    "operator": "song",
+    "frames": 7169
+  },
+  {
+    "episode": "2025-12-17-20-11-06-427000",
+    "lab": "song",
+    "split": "val",
+    "operator": "song",
+    "frames": 7604
+  },
+  {
+    "episode": "2025-12-17-20-12-09-065000",
+    "lab": "song",
+    "split": "val",
+    "operator": "song",
+    "frames": 6739
+  },
+  {
+    "episode": "2025-12-17-20-13-20-063000",
+    "lab": "song",
+    "split": "val",
+    "operator": "song",
+    "frames": 6802
+  },
+  {
+    "episode": "2025-12-17-20-06-24-234000",
+    "lab": "song",
+    "split": "val",
+    "operator": "song",
+    "frames": 6470
+  },
+  {
+    "episode": "2025-12-17-20-07-34-832000",
+    "lab": "song",
+    "split": "val",
+    "operator": "song",
+    "frames": 5978
+  },
+  {
+    "episode": "2025-12-17-20-08-29-172000",
+    "lab": "song",
+    "split": "val",
+    "operator": "song",
+    "frames": 6136
+  },
+  {
+    "episode": "2025-12-17-20-09-23-134000",
+    "lab": "song",
+    "split": "val",
+    "operator": "song",
+    "frames": 6859
+  },
+  {
+    "episode": "2025-12-17-20-10-19-750000",
+    "lab": "song",
+    "split": "val",
+    "operator": "song",
+    "frames": 6396
+  },
+  {
+    "episode": "2025-12-17-20-11-25-548000",
+    "lab": "song",
+    "split": "val",
+    "operator": "song",
+    "frames": 6116
+  },
+  {
+    "episode": "2025-12-17-20-12-29-824000",
+    "lab": "song",
+    "split": "val",
+    "operator": "song",
+    "frames": 6393
+  },
+  {
+    "episode": "2025-12-17-20-13-39-735000",
+    "lab": "song",
+    "split": "val",
+    "operator": "song",
+    "frames": 6930
+  },
+  {
+    "episode": "2025-12-17-20-15-17-132000",
+    "lab": "wang",
+    "split": "test",
+    "operator": "wang",
+    "frames": 5639
+  },
+  {
+    "episode": "2025-12-17-20-16-01-447000",
+    "lab": "wang",
+    "split": "test",
+    "operator": "wang",
+    "frames": 6545
+  },
+  {
+    "episode": "2025-12-17-20-16-49-625000",
+    "lab": "wang",
+    "split": "test",
+    "operator": "wang",
+    "frames": 5921
+  },
+  {
+    "episode": "2025-12-17-20-17-39-225000",
+    "lab": "wang",
+    "split": "test",
+    "operator": "wang",
+    "frames": 7900
+  },
+  {
+    "episode": "2025-12-17-20-18-47-917000",
+    "lab": "wang",
+    "split": "test",
+    "operator": "wang",
+    "frames": 3672
+  },
+  {
+    "episode": "2025-12-17-20-19-46-056000",
+    "lab": "wang",
+    "split": "test",
+    "operator": "wang",
+    "frames": 6430
+  },
+  {
+    "episode": "2025-12-17-20-20-45-848000",
+    "lab": "wang",
+    "split": "test",
+    "operator": "wang",
+    "frames": 5207
+  },
+  {
+    "episode": "2025-12-17-20-14-31-151000",
+    "lab": "wang",
+    "split": "test",
+    "operator": "wang",
+    "frames": 8205
+  },
+  {
+    "episode": "2025-12-17-20-15-32-723000",
+    "lab": "wang",
+    "split": "test",
+    "operator": "wang",
+    "frames": 6315
+  },
+  {
+    "episode": "2025-12-17-20-16-18-809000",
+    "lab": "wang",
+    "split": "test",
+    "operator": "wang",
+    "frames": 7247
+  },
+  {
+    "episode": "2025-12-17-20-17-03-995000",
+    "lab": "wang",
+    "split": "test",
+    "operator": "wang",
+    "frames": 5255
+  },
+  {
+    "episode": "2025-12-17-20-18-00-750000",
+    "lab": "wang",
+    "split": "test",
+    "operator": "wang",
+    "frames": 10264
+  },
+  {
+    "episode": "2025-12-17-20-19-01-981000",
+    "lab": "wang",
+    "split": "test",
+    "operator": "wang",
+    "frames": 4846
+  },
+  {
+    "episode": "2025-12-17-20-20-05-662000",
+    "lab": "wang",
+    "split": "test",
+    "operator": "wang",
+    "frames": 4684
+  },
+  {
+    "episode": "2025-12-17-20-21-02-380000",
+    "lab": "wang",
+    "split": "test",
+    "operator": "wang",
+    "frames": 4989
+  },
+  {
+    "episode": "2025-12-17-20-15-04-396000",
+    "lab": "wang",
+    "split": "test",
+    "operator": "wang",
+    "frames": 12723
+  },
+  {
+    "episode": "2025-12-17-20-15-46-057000",
+    "lab": "wang",
+    "split": "test",
+    "operator": "wang",
+    "frames": 6068
+  },
+  {
+    "episode": "2025-12-17-20-16-33-398000",
+    "lab": "wang",
+    "split": "test",
+    "operator": "wang",
+    "frames": 6546
+  },
+  {
+    "episode": "2025-12-17-20-17-17-576000",
+    "lab": "wang",
+    "split": "test",
+    "operator": "wang",
+    "frames": 5301
+  },
+  {
+    "episode": "2025-12-17-20-18-34-075000",
+    "lab": "wang",
+    "split": "test",
+    "operator": "wang",
+    "frames": 11498
+  },
+  {
+    "episode": "2025-12-17-20-19-22-486000",
+    "lab": "wang",
+    "split": "test",
+    "operator": "wang",
+    "frames": 5168
+  },
+  {
+    "episode": "2025-12-17-20-20-30-272000",
+    "lab": "wang",
+    "split": "test",
+    "operator": "wang",
+    "frames": 6220
+  },
+  {
+    "episode": "2025-12-17-20-21-15-913000",
+    "lab": "wang",
+    "split": "test",
+    "operator": "wang",
+    "frames": 4676
+  }
+]

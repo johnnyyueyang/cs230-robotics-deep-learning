@@ -1,0 +1,67 @@
+EgoVerse-A object-in-container milestone subset
+
+SOURCE AND ATTRIBUTION
+EgoVerse consortium, Ryan Punamiya, Simar Kareer, Zeyi Liu, Josh Citron,
+Ri-Zhao Qiu, Xiongyi Cai, Alexey Gavryushin, Jiaqi Chen, and collaborators.
+EgoVerse: An Egocentric Human Dataset for Robot Learning from Around the World.
+https://arxiv.org/abs/2604.07607
+https://egoverse.ai/
+https://github.com/GaTech-RL2/EgoVerse
+
+All 103 selected source database rows declare license "CC BY-SA 4.0".
+The downloaded motion files and preview videos retain that license.
+The derived NPZ arrays and subsequent adaptations of these data are distributed
+under Creative Commons Attribution-ShareAlike 4.0 International:
+https://creativecommons.org/licenses/by-sa/4.0/
+Legal text: https://creativecommons.org/licenses/by-sa/4.0/legalcode.en
+Keep this attribution and license when sharing these data or adaptations.
+No endorsement by the original creators is implied.
+
+COLLECTION
+Downloaded read-only from the EgoVerse public R2 bucket through its documented
+public access workflow on 2026-11-11. The source recordings were collected by
+the original consortium, not newly recorded for this milestone.
+Source labs: rl2 (31 recordings), eth (24), song (24), wang (24).
+source_episodes.json preserves per-recording metadata, license, and source URI.
+download_manifest.json records original downloaded file paths, bytes and SHA256.
+human_previews/manifest.json records four original MP4 previews and SHA256.
+human_audit_previews/manifest.json records two additional training-only MP4
+previews used in a frozen-rule segmentation quality audit.
+episode_summary.json records derived NPZ checksums and basic data quality stats.
+
+FORMAT AND MODIFICATIONS
+raw_motion/ contains a selective motion-only copy of source Zarr v3 stores.
+RGB arrays and eye-gaze arrays are deliberately omitted to fit the local storage
+budget; zarr.json retains the original metadata, including references to omitted
+features. Do not treat these stores as full source episodes.
+episodes/ contains lossless compressed NPZ exports sliced to total_frames,
+discarding storage padding. pos: (N,3) source world coordinates in meters;
+quat: (N,4) quaternion in w,x,y,z order; keypoints: (N,21,3) canonical MANO;
+timestamps: int64 source nanoseconds; head and wrist: (N,7) xyz + wxyz;
+aria_keypoints: original Aria-layout (N,21,3); pinch: distance between canonical
+MANO thumb tip (index 4) and index tip (index 8); raw_pinch: corresponding
+raw Aria tip distance (indices 0 and 1). Pinch is an estimated geometric proxy,
+not a labeled robot gripper command or a verified grasp/contact label.
+
+QUALITY CAUTIONS
+This subset has per-recording task descriptions, not dense action annotations.
+Recordings contain repeated picks, placement, container tipping, and resets.
+Source preprocessing removed invalid tracking frames; timestamps contain gaps.
+Training windows must not cross large gaps. Frame arrays are nominally 30 Hz,
+but MP4 presentation duration differs from source timestamp elapsed duration.
+All segments from one recording must remain in one dataset partition.
+Different labs/operators should be held out to test cross-domain transfer.
+Four source recordings used to develop preprocessing are excluded from all
+model partitions; data/processed/calibration_exclusions.json identifies them.
+results/data_audit/segmentation_visual_audit.json preserves the limited visual
+audit: initial 1/10 transport samples, corrected calibration 10/10, and frozen
+rules 9/10 on two additional training-only recordings. These are assistant
+visual judgments on a small sample, not expert ground truth or held-out model
+evaluation. Associated contact-sheet images are CC BY-SA 4.0 adaptations.
+
+REPRODUCIBILITY
+Official repository commit inspected:
+9a4194b179836aab8653a1d922cdb24707e51cc5
+Data are living resources. The pinned source manifest and checksums specify the
+actual snapshot used, which may differ from future versions under the same URI.
+Official repository code is MIT-licensed; this is separate from data licensing.

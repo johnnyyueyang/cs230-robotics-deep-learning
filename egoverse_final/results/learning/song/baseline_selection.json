@@ -1,0 +1,414 @@
+{
+  "prefix_ridge_prefix0": {
+    "chosen_regularization": 0.0001,
+    "validation_grid": [
+      {
+        "regularization": 0.0001,
+        "validation_rmse_m": 0.06406105812476846
+      },
+      {
+        "regularization": 0.001,
+        "validation_rmse_m": 0.06406108203478884
+      },
+      {
+        "regularization": 0.01,
+        "validation_rmse_m": 0.06406132106795352
+      },
+      {
+        "regularization": 0.1,
+        "validation_rmse_m": 0.0640637047129088
+      },
+      {
+        "regularization": 1.0,
+        "validation_rmse_m": 0.06408688931439128
+      },
+      {
+        "regularization": 10.0,
+        "validation_rmse_m": 0.06426715450752608
+      },
+      {
+        "regularization": 100.0,
+        "validation_rmse_m": 0.06472675974265503
+      },
+      {
+        "regularization": 1000.0,
+        "validation_rmse_m": 0.06496171288552145
+      }
+    ]
+  },
+  "last_point_ridge_prefix0": {
+    "chosen_regularization": 0.0001,
+    "validation_grid": [
+      {
+        "regularization": 0.0001,
+        "validation_rmse_m": 0.06406105812476846
+      },
+      {
+        "regularization": 0.001,
+        "validation_rmse_m": 0.06406108203478884
+      },
+      {
+        "regularization": 0.01,
+        "validation_rmse_m": 0.06406132106795354
+      },
+      {
+        "regularization": 0.1,
+        "validation_rmse_m": 0.0640637047129088
+      },
+      {
+        "regularization": 1.0,
+        "validation_rmse_m": 0.0640868893143913
+      },
+      {
+        "regularization": 10.0,
+        "validation_rmse_m": 0.06426715450752608
+      },
+      {
+        "regularization": 100.0,
+        "validation_rmse_m": 0.06472675974265503
+      },
+      {
+        "regularization": 1000.0,
+        "validation_rmse_m": 0.06496171288552145
+      }
+    ]
+  },
+  "prefix_knn_prefix0": {
+    "chosen_k": 50,
+    "validation_grid": [
+      {
+        "k": 1,
+        "validation_rmse_m": 0.07965318714380859
+      },
+      {
+        "k": 3,
+        "validation_rmse_m": 0.07305612638962768
+      },
+      {
+        "k": 5,
+        "validation_rmse_m": 0.07044425921067604
+      },
+      {
+        "k": 10,
+        "validation_rmse_m": 0.06916557448149442
+      },
+      {
+        "k": 20,
+        "validation_rmse_m": 0.06806050743764044
+      },
+      {
+        "k": 50,
+        "validation_rmse_m": 0.06660566752235855
+      }
+    ]
+  },
+  "prefix_ridge_prefix0.1": {
+    "chosen_regularization": 1000.0,
+    "validation_grid": [
+      {
+        "regularization": 0.0001,
+        "validation_rmse_m": 0.14962927458145614
+      },
+      {
+        "regularization": 0.001,
+        "validation_rmse_m": 0.14581288789238647
+      },
+      {
+        "regularization": 0.01,
+        "validation_rmse_m": 0.12118665420856449
+      },
+      {
+        "regularization": 0.1,
+        "validation_rmse_m": 0.08479301163652778
+      },
+      {
+        "regularization": 1.0,
+        "validation_rmse_m": 0.07175887929953936
+      },
+      {
+        "regularization": 10.0,
+        "validation_rmse_m": 0.06551104850292389
+      },
+      {
+        "regularization": 100.0,
+        "validation_rmse_m": 0.06221828867441512
+      },
+      {
+        "regularization": 1000.0,
+        "validation_rmse_m": 0.06189337919034881
+      }
+    ]
+  },
+  "last_point_ridge_prefix0.1": {
+    "chosen_regularization": 0.0001,
+    "validation_grid": [
+      {
+        "regularization": 0.0001,
+        "validation_rmse_m": 0.05711739887718502
+      },
+      {
+        "regularization": 0.001,
+        "validation_rmse_m": 0.057117465567005386
+      },
+      {
+        "regularization": 0.01,
+        "validation_rmse_m": 0.05711813237280114
+      },
+      {
+        "regularization": 0.1,
+        "validation_rmse_m": 0.057124791196962316
+      },
+      {
+        "regularization": 1.0,
+        "validation_rmse_m": 0.05719046349353406
+      },
+      {
+        "regularization": 10.0,
+        "validation_rmse_m": 0.057764951668973025
+      },
+      {
+        "regularization": 100.0,
+        "validation_rmse_m": 0.060252379853915405
+      },
+      {
+        "regularization": 1000.0,
+        "validation_rmse_m": 0.06263125736003701
+      }
+    ]
+  },
+  "prefix_knn_prefix0.1": {
+    "chosen_k": 20,
+    "validation_grid": [
+      {
+        "k": 1,
+        "validation_rmse_m": 0.07309014488989464
+      },
+      {
+        "k": 3,
+        "validation_rmse_m": 0.06641022929589516
+      },
+      {
+        "k": 5,
+        "validation_rmse_m": 0.06368176074813527
+      },
+      {
+        "k": 10,
+        "validation_rmse_m": 0.06231275405841139
+      },
+      {
+        "k": 20,
+        "validation_rmse_m": 0.060911541605350554
+      },
+      {
+        "k": 50,
+        "validation_rmse_m": 0.061363055247248444
+      }
+    ]
+  },
+  "prefix_ridge_prefix0.25": {
+    "chosen_regularization": 1000.0,
+    "validation_grid": [
+      {
+        "regularization": 0.0001,
+        "validation_rmse_m": 0.10263043827934072
+      },
+      {
+        "regularization": 0.001,
+        "validation_rmse_m": 0.07166815016224828
+      },
+      {
+        "regularization": 0.01,
+        "validation_rmse_m": 0.06699348126757872
+      },
+      {
+        "regularization": 0.1,
+        "validation_rmse_m": 0.06375482860457536
+      },
+      {
+        "regularization": 1.0,
+        "validation_rmse_m": 0.06314270805401347
+      },
+      {
+        "regularization": 10.0,
+        "validation_rmse_m": 0.061584542237781884
+      },
+      {
+        "regularization": 100.0,
+        "validation_rmse_m": 0.05849147897526265
+      },
+      {
+        "regularization": 1000.0,
+        "validation_rmse_m": 0.05822820899503239
+      }
+    ]
+  },
+  "last_point_ridge_prefix0.25": {
+    "chosen_regularization": 0.0001,
+    "validation_grid": [
+      {
+        "regularization": 0.0001,
+        "validation_rmse_m": 0.05393516621480898
+      },
+      {
+        "regularization": 0.001,
+        "validation_rmse_m": 0.05393524886367681
+      },
+      {
+        "regularization": 0.01,
+        "validation_rmse_m": 0.053936075217433606
+      },
+      {
+        "regularization": 0.1,
+        "validation_rmse_m": 0.053944325277346904
+      },
+      {
+        "regularization": 1.0,
+        "validation_rmse_m": 0.054025492974283267
+      },
+      {
+        "regularization": 10.0,
+        "validation_rmse_m": 0.05471995605835141
+      },
+      {
+        "regularization": 100.0,
+        "validation_rmse_m": 0.05741129693368083
+      },
+      {
+        "regularization": 1000.0,
+        "validation_rmse_m": 0.05966853128287573
+      }
+    ]
+  },
+  "prefix_knn_prefix0.25": {
+    "chosen_k": 20,
+    "validation_grid": [
+      {
+        "k": 1,
+        "validation_rmse_m": 0.06393277975476844
+      },
+      {
+        "k": 3,
+        "validation_rmse_m": 0.062193260164629206
+      },
+      {
+        "k": 5,
+        "validation_rmse_m": 0.06198653373639919
+      },
+      {
+        "k": 10,
+        "validation_rmse_m": 0.0596021993777793
+      },
+      {
+        "k": 20,
+        "validation_rmse_m": 0.05859407375300121
+      },
+      {
+        "k": 50,
+        "validation_rmse_m": 0.058636559343804656
+      }
+    ]
+  },
+  "prefix_ridge_prefix0.5": {
+    "chosen_regularization": 10.0,
+    "validation_grid": [
+      {
+        "regularization": 0.0001,
+        "validation_rmse_m": 0.0483666909958446
+      },
+      {
+        "regularization": 0.001,
+        "validation_rmse_m": 0.048365691024937235
+      },
+      {
+        "regularization": 0.01,
+        "validation_rmse_m": 0.04835572692719746
+      },
+      {
+        "regularization": 0.1,
+        "validation_rmse_m": 0.048259839966836186
+      },
+      {
+        "regularization": 1.0,
+        "validation_rmse_m": 0.047602916842149255
+      },
+      {
+        "regularization": 10.0,
+        "validation_rmse_m": 0.046364162433137034
+      },
+      {
+        "regularization": 100.0,
+        "validation_rmse_m": 0.04646754412215166
+      },
+      {
+        "regularization": 1000.0,
+        "validation_rmse_m": 0.04681495667613232
+      }
+    ]
+  },
+  "last_point_ridge_prefix0.5": {
+    "chosen_regularization": 10.0,
+    "validation_grid": [
+      {
+        "regularization": 0.0001,
+        "validation_rmse_m": 0.046639506761443954
+      },
+      {
+        "regularization": 0.001,
+        "validation_rmse_m": 0.04663944846585616
+      },
+      {
+        "regularization": 0.01,
+        "validation_rmse_m": 0.046638866006758935
+      },
+      {
+        "regularization": 0.1,
+        "validation_rmse_m": 0.04663309075509432
+      },
+      {
+        "regularization": 1.0,
+        "validation_rmse_m": 0.04657995365363576
+      },
+      {
+        "regularization": 10.0,
+        "validation_rmse_m": 0.046317023068233265
+      },
+      {
+        "regularization": 100.0,
+        "validation_rmse_m": 0.04642450203009734
+      },
+      {
+        "regularization": 1000.0,
+        "validation_rmse_m": 0.04689067610033322
+      }
+    ]
+  },
+  "prefix_knn_prefix0.5": {
+    "chosen_k": 50,
+    "validation_grid": [
+      {
+        "k": 1,
+        "validation_rmse_m": 0.05002528047784657
+      },
+      {
+        "k": 3,
+        "validation_rmse_m": 0.04968671060176535
+      },
+      {
+        "k": 5,
+        "validation_rmse_m": 0.048485316555754124
+      },
+      {
+        "k": 10,
+        "validation_rmse_m": 0.04879595636824198
+      },
+      {
+        "k": 20,
+        "validation_rmse_m": 0.0482536928862846
+      },
+      {
+        "k": 50,
+        "validation_rmse_m": 0.047744715492089175
+      }
+    ]
+  }
+}

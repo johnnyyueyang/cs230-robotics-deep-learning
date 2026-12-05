@@ -1,0 +1,19 @@
+The human motion, human video excerpts, and derived human data are adaptations
+of EgoVerse, by Ryan Punamiya, Simar Kareer, Zeyi Liu, Josh Citron, Ri-Zhao Qiu,
+Xiongyi Cai, Alexey Gavryushin, Jiaqi Chen, and collaborators.
+Dataset and paper: https://egoverse.ai/ and https://arxiv.org/abs/2604.07607
+All 103 source records used by this project identify CC BY-SA 4.0.
+Human trajectory arrays, derived audit images, and human portions of the
+supplementary video retain attribution and the same license.
+https://creativecommons.org/licenses/by-sa/4.0/
+Changes include segment extraction, geometric normalization, selection of
+past-only observations, visual audit panels, and excerpting two recordings.
+See egoverse_milestone/data/DATA_LICENSE_AND_PROVENANCE.txt and the source
+manifests for the original records and corresponding hashes.
+
+The camera-calibration images and robot videos are renderings of new Isaac
+Sim scenes created for this project. They are distinct from EgoVerse human
+recordings. Their outputs depict NVIDIA's Franka robot asset. NVIDIA provides
+the underlying simulation software and asset under its applicable terms.
+The repository does not redistribute the robot model or the simulator.
+The repository MIT license applies to project code.

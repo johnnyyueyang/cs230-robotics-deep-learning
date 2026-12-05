@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "scenes": [
+    {
+      "split": "development",
+      "scenes": 8,
+      "seed": 2026120401,
+      "sha256": "2d075a6b7e16e202d5874a6c1d70413a965ce45b302fc7af4f7d6a4fb2c1b631",
+      "minimum_path_z_m": 0.02500000037252903,
+      "maximum_path_z_m": 0.13674301485249263,
+      "final_goal_min_xyz": [
+        0.2701215147972107,
+        0.18320253491401672,
+        0.10000000149011612
+      ],
+      "final_goal_max_xyz": [
+        0.6149798631668091,
+        0.25888296961784363,
+        0.10000000149011612
+      ]
+    },
+    {
+      "split": "test",
+      "scenes": 60,
+      "seed": 2026120402,
+      "sha256": "0a77b8e06eea531f4dd85221846a76ed458cfb4159481bd8cb1ab005654b30b1",
+      "minimum_path_z_m": 0.02500000037252903,
+      "maximum_path_z_m": 0.1367628924680595,
+      "final_goal_min_xyz": [
+        0.28175684809684753,
+        0.14326706528663635,
+        0.10000000149011612
+      ],
+      "final_goal_max_xyz": [
+        0.6767839789390564,
+        0.30694064497947693,
+        0.10000000149011612
+      ]
+    }
+  ],
+  "source_endpoint_checkpoint_sha256": "928ad446132d23246817a83a9ebc7aa811a0d13634265ce501ba0cba0b2a4412",
+  "source_training_data_sha256": "e6b599d961968a1a59c9adb3e4c9ac942eea32b5457fdea87eb29496c1126363",
+  "source_mean_residual_sha256": "2d16d4c4c193d861b356f30deb879b33c12a29ed8d885cd4b602038a928a58c1",
+  "physics_dt": 0.004166666666666667,
+  "transport_duration_s": 4.0,
+  "shift_transport_time_s": 2.0,
+  "perturbation": "Instantaneous external repositioning of static bin at half transport. No cube state edits within episodes. Lateral shift with nonnegative forward component; three balanced test magnitudes8/12/16cm.",
+  "development_use": "Implementation, timing and contact-clearance checks only. Parameters frozen before test; no test-driven tuning.",
+  "controller_methods": [
+    "nominal_reference",
+    "frozen",
+    "abrupt_switch",
+    "smooth_correction",
+    "line_replan",
+    "mean_replan",
+    "prefix_replan",
+    "vision_smooth"
+  ],
+  "observation_scope": "Oracle initial start/goal and robot state. At event, oracle updated bin position except vision_smooth. Prefix model additionally receives causal measured TCP prefix. Scripted approach/grasp/release and IK shared.",
+  "success": "Lift max cube-center z>0.075m, final center within0.065m of actual bin goal on both axes, finalz in(0.022,0.065)m, speed<0.08m/s.",
+  "target_continuity": "First post-event command minus pre-event command and commanded velocity finite difference; physical peak speed/acceleration and tracking reported separately.",
+  "methods_not_new_training_seeds": "Original endpointBC seed0 is frozen throughout these experiments. New prefix-model validation selects its own model separately."
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "episode": "2025-11-24-21-31-56-394000",
+    "lab": "rl2",
+    "split": "calibration",
+    "operator": "liMUt-8vcABzgMW2",
+    "frames": 6326
+  },
+  {
+    "episode": "2025-12-17-19-18-58-962000",
+    "lab": "eth",
+    "split": "calibration",
+    "operator": "ishxSoQCgN6NyjrQ",
+    "frames": 9016
+  },
+  {
+    "episode": "2025-12-17-20-05-52-345000",
+    "lab": "song",
+    "split": "calibration",
+    "operator": "song",
+    "frames": 8319
+  },
+  {
+    "episode": "2025-12-17-20-14-09-499000",
+    "lab": "wang",
+    "split": "calibration",
+    "operator": "wang",
+    "frames": 11343
+  }
+]

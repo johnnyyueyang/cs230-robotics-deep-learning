@@ -1,0 +1,38 @@
+[
+  {
+    "s3_uri": "s3://rldb/processed_v3/aria/2025-11-24-21-31-56-394000.mp4",
+    "path": "human_previews/rl2_2025-11-24-21-31-56-394000.mp4",
+    "bytes": 16841249,
+    "sha256": "cf2cd853ebff3b510afc29ad48923e2204bae42fbf603c1376e74e796cc36cb8",
+    "license": "CC BY-SA 4.0",
+    "episode_hash": "2025-11-24-21-31-56-394000",
+    "lab": "rl2"
+  },
+  {
+    "s3_uri": "s3://rldb/processed_v3/aria/2025-12-17-19-18-58-962000.mp4",
+    "path": "human_previews/eth_2025-12-17-19-18-58-962000.mp4",
+    "bytes": 8447968,
+    "sha256": "6e7fc94f8acee9eb3fd6052042c65cb2c59e593ad2d5fc6b370b6b4478e57e0a",
+    "license": "CC BY-SA 4.0",
+    "episode_hash": "2025-12-17-19-18-58-962000",
+    "lab": "eth"
+  },
+  {
+    "s3_uri": "s3://rldb/processed_v3/aria/2025-12-17-20-05-52-345000.mp4",
+    "path": "human_previews/song_2025-12-17-20-05-52-345000.mp4",
+    "bytes": 10703102,
+    "sha256": "56ed16c97ea95b93a2de08c4835ec9a40aab3fc92eede249aaa8e22ce38be000",
+    "license": "CC BY-SA 4.0",
+    "episode_hash": "2025-12-17-20-05-52-345000",
+    "lab": "song"
+  },
+  {
+    "s3_uri": "s3://rldb/processed_v3/aria/2025-12-17-20-14-09-499000.mp4",
+    "path": "human_previews/wang_2025-12-17-20-14-09-499000.mp4",
+    "bytes": 25036908,
+    "sha256": "60fe85b052d363132d258fa3a63fe26286ca724d9f0545a01516745607415b34",
+    "license": "CC BY-SA 4.0",
+    "episode_hash": "2025-12-17-20-14-09-499000",
+    "lab": "wang"
+  }
+]

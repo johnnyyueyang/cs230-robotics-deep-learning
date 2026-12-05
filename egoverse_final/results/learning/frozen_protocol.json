@@ -1,0 +1,110 @@
+{
+  "folds": {
+    "wang": [
+      [
+        "rl2",
+        "eth"
+      ],
+      "song",
+      "wang"
+    ],
+    "song": [
+      [
+        "rl2",
+        "eth"
+      ],
+      "wang",
+      "song"
+    ],
+    "eth": [
+      [
+        "rl2",
+        "wang"
+      ],
+      "song",
+      "eth"
+    ],
+    "rl2": [
+      [
+        "eth",
+        "wang"
+      ],
+      "song",
+      "rl2"
+    ]
+  },
+  "steps": 2500,
+  "batch_segments": 128,
+  "future_queries_per_segment": 32,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "optimizer": "AdamW",
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "gradient_clip_norm": 1.0,
+  "selection": "minimum recording-macro validation future MSE at50% prefix, phases51-99; evaluated step1 and every100",
+  "loss": "segment-uniform physical squared position error; prefix fraction sampled uniformly from0/10/25/50%;32 future phases sampled uniformly after that prefix",
+  "training_source": "Real EgoVerse motion only; no robot or synthetic demonstration targets",
+  "dataset_sha256": "a5dca4f8ba5b09dd2a7920fc03e68561d984866a782ed1e2da14b9b41defefc4",
+  "common_evaluation_phases": [
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99
+  ],
+  "primary_prefix_fraction": 0.5,
+  "method_parameter_counts": {
+    "prefix_mlp": 13027,
+    "prefix_gru": 12819
+  },
+  "test_status": "Follow-up evaluation on milestone recordings; not a newly untouched test collection. No model weights or baseline hyperparameters fit held-out fold recordings.",
+  "scope": "Forecast within known spans, known normalized phase, and supplied start/goal; not visual control or online event detection."
+}

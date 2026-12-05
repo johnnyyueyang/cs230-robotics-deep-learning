@@ -1,0 +1,19 @@
+{
+  "selected_utc": "2026-12-05T05:56:43.100114+00:00",
+  "condition": "hue_shift",
+  "hue_turns": 0.3333333333333333,
+  "selection": "Requested by root before any heldout appearance prediction; no choice based on test error or robot outcomes",
+  "seed": 0,
+  "methods": [
+    "standard_heatmap",
+    "augmented_heatmap"
+  ],
+  "source_views": "Same 60 physical postshift RGB images, resized160x120 then globally hue-shifted offline",
+  "goal_schema": [
+    "trial_ids",
+    "predicted_goal_xy"
+  ],
+  "physics_scope": "Separate paired robot execution of predicted XY goals; synthetic offline color perturbation, not physical material/lighting/viewpoint changes",
+  "appearance_protocol_sha256": "5189c88e23c7b0cbf28e240787b4abddfc27d16a0bbc6bfd493626cbf1bcb136",
+  "export_source_sha256": "54bd8840485729f8e9b13ec6bfb797c1e292479b757fdf40a359f8e201a8bf77"
+}

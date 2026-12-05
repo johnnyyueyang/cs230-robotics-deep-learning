@@ -1,0 +1,1818 @@
+{
+  "scope": "Exploratory follow-up on fixed EgoVerse motion segments. Test labels never fit weights or select hyperparameters, but milestone results on these recordings were known.",
+  "bootstrap_unit": "recording within held-out lab; average seed-specific MSE inside each recording before resampling",
+  "bootstrap_resamples": 10000,
+  "bootstrap_seed": 20261204,
+  "common_future_phases": [
+    51,
+    99
+  ],
+  "prefix_fractions": [
+    0,
+    0.1,
+    0.25,
+    0.5
+  ],
+  "folds": {
+    "wang": {
+      "split": {
+        "train": {
+          "labs": [
+            "eth",
+            "rl2"
+          ],
+          "segments": 1039,
+          "recordings": 49,
+          "operators": 3
+        },
+        "validation": {
+          "labs": [
+            "song"
+          ],
+          "segments": 82,
+          "recordings": 16,
+          "operators": 1
+        },
+        "test": {
+          "labs": [
+            "wang"
+          ],
+          "segments": 93,
+          "recordings": 15,
+          "operators": 1
+        }
+      },
+      "methods": {
+        "connected_line": {
+          "0": {
+            "recording_macro_future_rmse_m": 0.061762944659931734,
+            "bootstrap95_m": [
+              0.04659058958365074,
+              0.075471221829002
+            ],
+            "recordings": 15,
+            "seed_count": 1
+          },
+          "0.1": {
+            "recording_macro_future_rmse_m": 0.060588543239581794,
+            "bootstrap95_m": [
+              0.04665016479575191,
+              0.07287863112000022
+            ],
+            "recordings": 15,
+            "seed_count": 1
+          },
+          "0.25": {
+            "recording_macro_future_rmse_m": 0.05679904934060412,
+            "bootstrap95_m": [
+              0.043826736647598716,
+              0.06866519708267008
+            ],
+            "recordings": 15,
+            "seed_count": 1
+          },
+          "0.5": {
+            "recording_macro_future_rmse_m": 0.043630560933635876,
+            "bootstrap95_m": [
+              0.029044568916044355,
+              0.05693256759226782
+            ],
+            "recordings": 15,
+            "seed_count": 1
+          }
+        },
+        "last_point_ridge": {
+          "0": {
+            "recording_macro_future_rmse_m": 0.06406105959576978,
+            "bootstrap95_m": [
+              0.04204992341044187,
+              0.0835262188004821
+            ],
+            "recordings": 15,
+            "seed_count": 1
+          },
+          "0.1": {
+            "recording_macro_future_rmse_m": 0.057117400953505953,
+            "bootstrap95_m": [
+              0.03853850812611144,
+              0.07387366777143403
+            ],
+            "recordings": 15,
+            "seed_count": 1
+          },
+          "0.25": {
+            "recording_macro_future_rmse_m": 0.05393516584302119,
+            "bootstrap95_m": [
+              0.03337868217239788,
+              0.0727249022998113
+            ],
+            "recordings": 15,
+            "seed_count": 1
+          },
+          "0.5": {
+            "recording_macro_future_rmse_m": 0.04663950690026557,
+            "bootstrap95_m": [
+              0.024563399757767602,
+              0.06517974916713448
+            ],
+            "recordings": 15,
+            "seed_count": 1
+          }
+        },
+        "milestone_direct_bc": {
+          "0": {
+            "recording_macro_future_rmse_m": 0.061416905436067586,
+            "bootstrap95_m": [
+              0.04072996302056673,
+              0.07951783582038205
+            ],
+            "recordings": 15,
+            "seed_count": 3
+          },
+          "0.1": {
+            "recording_macro_future_rmse_m": 0.061416905436067586,
+            "bootstrap95_m": [
+              0.04072996302056673,
+              0.07951783582038205
+            ],
+            "recordings": 15,
+            "seed_count": 3
+          },
+          "0.25": {
+            "recording_macro_future_rmse_m": 0.061416905436067586,
+            "bootstrap95_m": [
+              0.04072996302056673,
+              0.07951783582038205
+            ],
+            "recordings": 15,
+            "seed_count": 3
+          },
+          "0.5": {
+            "recording_macro_future_rmse_m": 0.061416905436067586,
+            "bootstrap95_m": [
+              0.04072996302056673,
+              0.07951783582038205
+            ],
+            "recordings": 15,
+            "seed_count": 3
+          }
+        },
+        "milestone_endpoint_bc": {
+          "0": {
+            "recording_macro_future_rmse_m": 0.0641844419430969,
+            "bootstrap95_m": [
+              0.04141166893805574,
+              0.0839785783894807
+            ],
+            "recordings": 15,
+            "seed_count": 3
+          },
+          "0.1": {
+            "recording_macro_future_rmse_m": 0.0641844419430969,
+            "bootstrap95_m": [
+              0.04141166893805574,
+              0.0839785783894807
+            ],
+            "recordings": 15,
+            "seed_count": 3
+          },
+          "0.25": {
+            "recording_macro_future_rmse_m": 0.0641844419430969,
+            "bootstrap95_m": [
+              0.04141166893805574,
+              0.0839785783894807
+            ],
+            "recordings": 15,
+            "seed_count": 3
+          },
+          "0.5": {
+            "recording_macro_future_rmse_m": 0.0641844419430969,
+            "bootstrap95_m": [
+              0.04141166893805574,
+              0.0839785783894807
+            ],
+            "recordings": 15,
+            "seed_count": 3
+          }
+        },
+        "prefix_gru": {
+          "0": {
+            "recording_macro_future_rmse_m": 0.06382336475985351,
+            "bootstrap95_m": [
+              0.041740059099686394,
+              0.08332012002341721
+            ],
+            "recordings": 15,
+            "seed_count": 3
+          },
+          "0.1": {
+            "recording_macro_future_rmse_m": 0.054518816098928814,
+            "bootstrap95_m": [
+              0.0378505275833843,
+              0.06905844582469592
+            ],
+            "recordings": 15,
+            "seed_count": 3
+          },
+          "0.25": {
+            "recording_macro_future_rmse_m": 0.05636620008889298,
+            "bootstrap95_m": [
+              0.035702668760311765,
+              0.07587350391754784
+            ],
+            "recordings": 15,
+            "seed_count": 3
+          },
+          "0.5": {
+            "recording_macro_future_rmse_m": 0.046053709808855564,
+            "bootstrap95_m": [
+              0.024242502665636545,
+              0.06416566198730778
+            ],
+            "recordings": 15,
+            "seed_count": 3
+          }
+        },
+        "prefix_knn": {
+          "0": {
+            "recording_macro_future_rmse_m": 0.06660566809782939,
+            "bootstrap95_m": [
+              0.041844303586539774,
+              0.08817476410657982
+            ],
+            "recordings": 15,
+            "seed_count": 1
+          },
+          "0.1": {
+            "recording_macro_future_rmse_m": 0.063681762374721,
+            "bootstrap95_m": [
+              0.03814888656480958,
+              0.08543108044570183
+            ],
+            "recordings": 15,
+            "seed_count": 1
+          },
+          "0.25": {
+            "recording_macro_future_rmse_m": 0.0621932582795353,
+            "bootstrap95_m": [
+              0.03460823406419157,
+              0.08571584825642253
+            ],
+            "recordings": 15,
+            "seed_count": 1
+          },
+          "0.5": {
+            "recording_macro_future_rmse_m": 0.047744714740074176,
+            "bootstrap95_m": [
+              0.025163705903882595,
+              0.06644010504511845
+            ],
+            "recordings": 15,
+            "seed_count": 1
+          }
+        },
+        "prefix_mean": {
+          "0": {
+            "recording_macro_future_rmse_m": 0.06433614150341921,
+            "bootstrap95_m": [
+              0.0421242405416191,
+              0.08418111344058003
+            ],
+            "recordings": 15,
+            "seed_count": 1
+          },
+          "0.1": {
+            "recording_macro_future_rmse_m": 0.06256976741232315,
+            "bootstrap95_m": [
+              0.04153324974725339,
+              0.0813870120556594
+            ],
+            "recordings": 15,
+            "seed_count": 1
+          },
+          "0.25": {
+            "recording_macro_future_rmse_m": 0.059665152027493895,
+            "bootstrap95_m": [
+              0.039181518682044614,
+              0.07842550231370593
+            ],
+            "recordings": 15,
+            "seed_count": 1
+          },
+          "0.5": {
+            "recording_macro_future_rmse_m": 0.046865001315125734,
+            "bootstrap95_m": [
+              0.02658102589929516,
+              0.06404421527062694
+            ],
+            "recordings": 15,
+            "seed_count": 1
+          }
+        },
+        "prefix_mlp": {
+          "0": {
+            "recording_macro_future_rmse_m": 0.06298600868309406,
+            "bootstrap95_m": [
+              0.041132141693617424,
+              0.08222621820135631
+            ],
+            "recordings": 15,
+            "seed_count": 3
+          },
+          "0.1": {
+            "recording_macro_future_rmse_m": 0.054846669623357505,
+            "bootstrap95_m": [
+              0.038362616400289616,
+              0.06919839337191917
+            ],
+            "recordings": 15,
+            "seed_count": 3
+          },
+          "0.25": {
+            "recording_macro_future_rmse_m": 0.058364411265704824,
+            "bootstrap95_m": [
+              0.03722151655619142,
+              0.07841011365688423
+            ],
+            "recordings": 15,
+            "seed_count": 3
+          },
+          "0.5": {
+            "recording_macro_future_rmse_m": 0.04526320979661671,
+            "bootstrap95_m": [
+              0.024393202352836207,
+              0.06258936108633321
+            ],
+            "recordings": 15,
+            "seed_count": 3
+          }
+        },
+        "prefix_ridge": {
+          "0": {
+            "recording_macro_future_rmse_m": 0.06406105959576978,
+            "bootstrap95_m": [
+              0.04204992341044187,
+              0.0835262188004821
+            ],
+            "recordings": 15,
+            "seed_count": 1
+          },
+          "0.1": {
+            "recording_macro_future_rmse_m": 0.06189337952093384,
+            "bootstrap95_m": [
+              0.04046069737175133,
+              0.08102388559000427
+            ],
+            "recordings": 15,
+            "seed_count": 1
+          },
+          "0.25": {
+            "recording_macro_future_rmse_m": 0.058228208280112485,
+            "bootstrap95_m": [
+              0.03691491630904598,
+              0.07771684735714365
+            ],
+            "recordings": 15,
+            "seed_count": 1
+          },
+          "0.5": {
+            "recording_macro_future_rmse_m": 0.04636416469646288,
+            "bootstrap95_m": [
+              0.024268939081203814,
+              0.06420199205975238
+            ],
+            "recordings": 15,
+            "seed_count": 1
+          }
+        }
+      },
+      "paired_comparisons": {
+        "prefix_gru@0.5_minus_prefix_mlp@0.5": {
+          "difference_m": 0.0007905000122388553,
+          "paired_recording_bootstrap95_m": [
+            -0.0008553679308990554,
+            0.002143761334649937
+          ]
+        },
+        "prefix_mlp@0.5_minus_prefix_ridge@0.5": {
+          "difference_m": -0.001100954899846171,
+          "paired_recording_bootstrap95_m": [
+            -0.0024241363532010425,
+            0.0004995050309875965
+          ]
+        },
+        "prefix_mlp@0.5_minus_last_point_ridge@0.5": {
+          "difference_m": -0.0013762971036488589,
+          "paired_recording_bootstrap95_m": [
+            -0.0035607805326664,
+            0.0008553426161409591
+          ]
+        },
+        "prefix_mlp@0.5_minus_prefix_knn@0.5": {
+          "difference_m": -0.0024815049434574674,
+          "paired_recording_bootstrap95_m": [
+            -0.004200040306100632,
+            0.0003763560122666556
+          ]
+        },
+        "prefix_mlp@0.5_minus_connected_line@0.5": {
+          "difference_m": 0.001632648862980833,
+          "paired_recording_bootstrap95_m": [
+            -0.0056551380207006535,
+            0.006001583494331079
+          ]
+        },
+        "prefix_mlp@0.5_minus_prefix_mlp@0": {
+          "difference_m": -0.017722798886477355,
+          "paired_recording_bootstrap95_m": [
+            -0.02263746778342428,
+            -0.01338174337816411
+          ]
+        },
+        "prefix_mlp@0.5_minus_milestone_endpoint_bc@0.5": {
+          "difference_m": -0.018921232146480192,
+          "paired_recording_bootstrap95_m": [
+            -0.02410369935844079,
+            -0.01404017597263703
+          ]
+        },
+        "prefix_mlp@0.5_minus_milestone_direct_bc@0.5": {
+          "difference_m": -0.016153695639450877,
+          "paired_recording_bootstrap95_m": [
+            -0.022079612172885055,
+            -0.011585842345005194
+          ]
+        }
+      },
+      "runs": [
+        {
+          "fold": "wang",
+          "method": "prefix_mlp",
+          "seed": 0,
+          "best_step": 700,
+          "training_wall_seconds_including_validation": 6.900839700130746,
+          "train_macro_future_rmse_m_at_selected_checkpoint": 0.025532084266016577,
+          "validation_macro_future_rmse_m": 0.0379978454116857,
+          "parameters": 13027,
+          "peak_cuda_allocated_mib": 28.16748046875,
+          "checkpoint_sha256": "863317dd38347e83ff9ca26dd00d2925eb67dd3ddfe4247a2f81f21b06726178",
+          "numpy_export_max_error_normalized": 2.384185791015625e-07,
+          "gpu_vs_cpu_reference_max_error_normalized": 1.1920928955078125e-07
+        },
+        {
+          "fold": "wang",
+          "method": "prefix_mlp",
+          "seed": 1,
+          "best_step": 600,
+          "training_wall_seconds_including_validation": 9.100869999965653,
+          "train_macro_future_rmse_m_at_selected_checkpoint": 0.026004157520980956,
+          "validation_macro_future_rmse_m": 0.03711846045904879,
+          "parameters": 13027,
+          "peak_cuda_allocated_mib": 28.16748046875,
+          "checkpoint_sha256": "cfed300acd525dbc7e3b970139b8f0cda7b3e9cf6b303b778f9e21693a4ed7f2",
+          "numpy_export_max_error_normalized": 6.705522537231445e-08,
+          "gpu_vs_cpu_reference_max_error_normalized": 5.960464477539063e-08
+        },
+        {
+          "fold": "wang",
+          "method": "prefix_mlp",
+          "seed": 2,
+          "best_step": 500,
+          "training_wall_seconds_including_validation": 10.728977400111035,
+          "train_macro_future_rmse_m_at_selected_checkpoint": 0.02666606326739138,
+          "validation_macro_future_rmse_m": 0.03641395159432153,
+          "parameters": 13027,
+          "peak_cuda_allocated_mib": 28.16748046875,
+          "checkpoint_sha256": "7d7b46ebe94ac85667c7b31db201c6d0caa6ba536ad6a44c1610f520f23bccf2",
+          "numpy_export_max_error_normalized": 1.1920928955078125e-07,
+          "gpu_vs_cpu_reference_max_error_normalized": 1.1920928955078125e-07
+        },
+        {
+          "fold": "wang",
+          "method": "prefix_gru",
+          "seed": 0,
+          "best_step": 700,
+          "training_wall_seconds_including_validation": 19.275848400080577,
+          "train_macro_future_rmse_m_at_selected_checkpoint": 0.02654683978545428,
+          "validation_macro_future_rmse_m": 0.036983839193724825,
+          "parameters": 12819,
+          "peak_cuda_allocated_mib": 36.66748046875,
+          "checkpoint_sha256": "08583fcd1e48ba7f8a38e3bd7387dc02245f1a995c6e6646de40efc7412ff1b9",
+          "numpy_export_max_error_normalized": 5.960464477539063e-08,
+          "gpu_vs_cpu_reference_max_error_normalized": 4.328787326812744e-05
+        },
+        {
+          "fold": "wang",
+          "method": "prefix_gru",
+          "seed": 1,
+          "best_step": 1100,
+          "training_wall_seconds_including_validation": 14.783610099926591,
+          "train_macro_future_rmse_m_at_selected_checkpoint": 0.02634385078461522,
+          "validation_macro_future_rmse_m": 0.03778735520814317,
+          "parameters": 12819,
+          "peak_cuda_allocated_mib": 36.66748046875,
+          "checkpoint_sha256": "6d003124970123fb511566a489b1ccb0a34231291336b2d7a7268cbe9ab0152c",
+          "numpy_export_max_error_normalized": 1.1920928955078125e-07,
+          "gpu_vs_cpu_reference_max_error_normalized": 2.8908252716064453e-05
+        },
+        {
+          "fold": "wang",
+          "method": "prefix_gru",
+          "seed": 2,
+          "best_step": 1200,
+          "training_wall_seconds_including_validation": 15.535566499922425,
+          "train_macro_future_rmse_m_at_selected_checkpoint": 0.02597997717355741,
+          "validation_macro_future_rmse_m": 0.03771307494639881,
+          "parameters": 12819,
+          "peak_cuda_allocated_mib": 36.66748046875,
+          "checkpoint_sha256": "3eab0f774b9615ebe8b4cee9928217ff6e745fc28ed3efe93bd19462598f4a72",
+          "numpy_export_max_error_normalized": 1.1920928955078125e-07,
+          "gpu_vs_cpu_reference_max_error_normalized": 7.69197940826416e-05
+        }
+      ]
+    },
+    "song": {
+      "split": {
+        "train": {
+          "labs": [
+            "eth",
+            "rl2"
+          ],
+          "segments": 1039,
+          "recordings": 49,
+          "operators": 3
+        },
+        "validation": {
+          "labs": [
+            "wang"
+          ],
+          "segments": 93,
+          "recordings": 15,
+          "operators": 1
+        },
+        "test": {
+          "labs": [
+            "song"
+          ],
+          "segments": 82,
+          "recordings": 16,
+          "operators": 1
+        }
+      },
+      "methods": {
+        "connected_line": {
+          "0": {
+            "recording_macro_future_rmse_m": 0.06196603258962859,
+            "bootstrap95_m": [
+              0.05157161785613647,
+              0.07265693437489311
+            ],
+            "recordings": 16,
+            "seed_count": 1
+          },
+          "0.1": {
+            "recording_macro_future_rmse_m": 0.06239071205777363,
+            "bootstrap95_m": [
+              0.0543196710462696,
+              0.07074602268863024
+            ],
+            "recordings": 16,
+            "seed_count": 1
+          },
+          "0.25": {
+            "recording_macro_future_rmse_m": 0.05657357656005806,
+            "bootstrap95_m": [
+              0.04880038297575608,
+              0.06457321282411504
+            ],
+            "recordings": 16,
+            "seed_count": 1
+          },
+          "0.5": {
+            "recording_macro_future_rmse_m": 0.04011186012571615,
+            "bootstrap95_m": [
+              0.030312771622442513,
+              0.049656870097619266
+            ],
+            "recordings": 16,
+            "seed_count": 1
+          }
+        },
+        "last_point_ridge": {
+          "0": {
+            "recording_macro_future_rmse_m": 0.05638196345273611,
+            "bootstrap95_m": [
+              0.03882557735399305,
+              0.07243697063756062
+            ],
+            "recordings": 16,
+            "seed_count": 1
+          },
+          "0.1": {
+            "recording_macro_future_rmse_m": 0.04975054688920805,
+            "bootstrap95_m": [
+              0.03645880984892413,
+              0.06213336753420664
+            ],
+            "recordings": 16,
+            "seed_count": 1
+          },
+          "0.25": {
+            "recording_macro_future_rmse_m": 0.04556919406042736,
+            "bootstrap95_m": [
+              0.032808412648108284,
+              0.05779082511045138
+            ],
+            "recordings": 16,
+            "seed_count": 1
+          },
+          "0.5": {
+            "recording_macro_future_rmse_m": 0.03937484110336258,
+            "bootstrap95_m": [
+              0.024100522019820877,
+              0.05353788722973704
+            ],
+            "recordings": 16,
+            "seed_count": 1
+          }
+        },
+        "prefix_gru": {
+          "0": {
+            "recording_macro_future_rmse_m": 0.057311558516945395,
+            "bootstrap95_m": [
+              0.04166553202950531,
+              0.0720903028786133
+            ],
+            "recordings": 16,
+            "seed_count": 3
+          },
+          "0.1": {
+            "recording_macro_future_rmse_m": 0.04878065665748461,
+            "bootstrap95_m": [
+              0.03967799831923742,
+              0.05757576687346898
+            ],
+            "recordings": 16,
+            "seed_count": 3
+          },
+          "0.25": {
+            "recording_macro_future_rmse_m": 0.04852676234792443,
+            "bootstrap95_m": [
+              0.038998421113308104,
+              0.05832640200666132
+            ],
+            "recordings": 16,
+            "seed_count": 3
+          },
+          "0.5": {
+            "recording_macro_future_rmse_m": 0.040249412807026014,
+            "bootstrap95_m": [
+              0.027161465343269277,
+              0.05280264902832765
+            ],
+            "recordings": 16,
+            "seed_count": 3
+          }
+        },
+        "prefix_knn": {
+          "0": {
+            "recording_macro_future_rmse_m": 0.05725201672717827,
+            "bootstrap95_m": [
+              0.03989939313956533,
+              0.07377701363405113
+            ],
+            "recordings": 16,
+            "seed_count": 1
+          },
+          "0.1": {
+            "recording_macro_future_rmse_m": 0.05319941399329396,
+            "bootstrap95_m": [
+              0.03686798248909166,
+              0.06826829308045619
+            ],
+            "recordings": 16,
+            "seed_count": 1
+          },
+          "0.25": {
+            "recording_macro_future_rmse_m": 0.04811701886190596,
+            "bootstrap95_m": [
+              0.03507807927478182,
+              0.06001763387020725
+            ],
+            "recordings": 16,
+            "seed_count": 1
+          },
+          "0.5": {
+            "recording_macro_future_rmse_m": 0.04128186316650425,
+            "bootstrap95_m": [
+              0.025203407331296498,
+              0.05621100752262635
+            ],
+            "recordings": 16,
+            "seed_count": 1
+          }
+        },
+        "prefix_mean": {
+          "0": {
+            "recording_macro_future_rmse_m": 0.0576264712646586,
+            "bootstrap95_m": [
+              0.03884353551539053,
+              0.07456746902991848
+            ],
+            "recordings": 16,
+            "seed_count": 1
+          },
+          "0.1": {
+            "recording_macro_future_rmse_m": 0.05542558749757338,
+            "bootstrap95_m": [
+              0.03881971049146348,
+              0.0706204627242032
+            ],
+            "recordings": 16,
+            "seed_count": 1
+          },
+          "0.25": {
+            "recording_macro_future_rmse_m": 0.05309023970419716,
+            "bootstrap95_m": [
+              0.040071272849548624,
+              0.06566324766055215
+            ],
+            "recordings": 16,
+            "seed_count": 1
+          },
+          "0.5": {
+            "recording_macro_future_rmse_m": 0.041421116810148054,
+            "bootstrap95_m": [
+              0.02770859427173592,
+              0.05422764228602914
+            ],
+            "recordings": 16,
+            "seed_count": 1
+          }
+        },
+        "prefix_mlp": {
+          "0": {
+            "recording_macro_future_rmse_m": 0.059520322613189916,
+            "bootstrap95_m": [
+              0.045848596208039764,
+              0.07293206215567491
+            ],
+            "recordings": 16,
+            "seed_count": 3
+          },
+          "0.1": {
+            "recording_macro_future_rmse_m": 0.05086190028809288,
+            "bootstrap95_m": [
+              0.04413939713924074,
+              0.057909700646705746
+            ],
+            "recordings": 16,
+            "seed_count": 3
+          },
+          "0.25": {
+            "recording_macro_future_rmse_m": 0.0576330623056393,
+            "bootstrap95_m": [
+              0.0444743666868317,
+              0.07118191829231556
+            ],
+            "recordings": 16,
+            "seed_count": 3
+          },
+          "0.5": {
+            "recording_macro_future_rmse_m": 0.03936693702037392,
+            "bootstrap95_m": [
+              0.02799529097803268,
+              0.05043705708382228
+            ],
+            "recordings": 16,
+            "seed_count": 3
+          }
+        },
+        "prefix_ridge": {
+          "0": {
+            "recording_macro_future_rmse_m": 0.05638196345273611,
+            "bootstrap95_m": [
+              0.03882557735399305,
+              0.07243697063756062
+            ],
+            "recordings": 16,
+            "seed_count": 1
+          },
+          "0.1": {
+            "recording_macro_future_rmse_m": 0.05430939442353316,
+            "bootstrap95_m": [
+              0.03744050890633123,
+              0.06963017858304822
+            ],
+            "recordings": 16,
+            "seed_count": 1
+          },
+          "0.25": {
+            "recording_macro_future_rmse_m": 0.05129439623412424,
+            "bootstrap95_m": [
+              0.03741466133567027,
+              0.06457391666305402
+            ],
+            "recordings": 16,
+            "seed_count": 1
+          },
+          "0.5": {
+            "recording_macro_future_rmse_m": 0.039298866653356954,
+            "bootstrap95_m": [
+              0.023180545417774402,
+              0.053930198910236336
+            ],
+            "recordings": 16,
+            "seed_count": 1
+          }
+        }
+      },
+      "paired_comparisons": {
+        "prefix_gru@0.5_minus_prefix_mlp@0.5": {
+          "difference_m": 0.0008824757866520913,
+          "paired_recording_bootstrap95_m": [
+            -0.0014807120813463818,
+            0.002812717552737873
+          ]
+        },
+        "prefix_mlp@0.5_minus_prefix_ridge@0.5": {
+          "difference_m": 6.807036701696884e-05,
+          "paired_recording_bootstrap95_m": [
+            -0.0037776750421519914,
+            0.005284427180700632
+          ]
+        },
+        "prefix_mlp@0.5_minus_last_point_ridge@0.5": {
+          "difference_m": -7.904082988660632e-06,
+          "paired_recording_bootstrap95_m": [
+            -0.003372301374043728,
+            0.004427520432136114
+          ]
+        },
+        "prefix_mlp@0.5_minus_prefix_knn@0.5": {
+          "difference_m": -0.0019149261461303274,
+          "paired_recording_bootstrap95_m": [
+            -0.005925358152530886,
+            0.0030673080515830698
+          ]
+        },
+        "prefix_mlp@0.5_minus_connected_line@0.5": {
+          "difference_m": -0.0007449231053422295,
+          "paired_recording_bootstrap95_m": [
+            -0.003168722311806326,
+            0.0011645851639260037
+          ]
+        },
+        "prefix_mlp@0.5_minus_prefix_mlp@0": {
+          "difference_m": -0.020153385592815994,
+          "paired_recording_bootstrap95_m": [
+            -0.030749118406846323,
+            -0.012974859861235354
+          ]
+        }
+      },
+      "runs": [
+        {
+          "fold": "song",
+          "method": "prefix_mlp",
+          "seed": 0,
+          "best_step": 800,
+          "training_wall_seconds_including_validation": 15.871679600095376,
+          "train_macro_future_rmse_m_at_selected_checkpoint": 0.024959680521124263,
+          "validation_macro_future_rmse_m": 0.04481625579712972,
+          "parameters": 13027,
+          "peak_cuda_allocated_mib": 29.078125,
+          "checkpoint_sha256": "9803e3819d6f608dde64e14241470eeedc5bd6aa4ac1fef5434dba77e52cabb8",
+          "numpy_export_max_error_normalized": 1.1920928955078125e-07,
+          "gpu_vs_cpu_reference_max_error_normalized": 5.960464477539063e-08
+        },
+        {
+          "fold": "song",
+          "method": "prefix_mlp",
+          "seed": 1,
+          "best_step": 600,
+          "training_wall_seconds_including_validation": 26.18624319997616,
+          "train_macro_future_rmse_m_at_selected_checkpoint": 0.026004157520980956,
+          "validation_macro_future_rmse_m": 0.04484980181404515,
+          "parameters": 13027,
+          "peak_cuda_allocated_mib": 29.078125,
+          "checkpoint_sha256": "26b0991a9b0b9234e689fea1767f70df98037406092999c9e01be0df4e40df4a",
+          "numpy_export_max_error_normalized": 1.1920928955078125e-07,
+          "gpu_vs_cpu_reference_max_error_normalized": 5.960464477539063e-08
+        },
+        {
+          "fold": "song",
+          "method": "prefix_mlp",
+          "seed": 2,
+          "best_step": 1,
+          "training_wall_seconds_including_validation": 25.825368100078776,
+          "train_macro_future_rmse_m_at_selected_checkpoint": 0.053962655204274054,
+          "validation_macro_future_rmse_m": 0.044848563661973664,
+          "parameters": 13027,
+          "peak_cuda_allocated_mib": 29.078125,
+          "checkpoint_sha256": "ecce57365e139998c75deb19efa0b833c05b27183d23bf2362d01bdef406d77d",
+          "numpy_export_max_error_normalized": 5.960464477539063e-08,
+          "gpu_vs_cpu_reference_max_error_normalized": 5.960464477539063e-08
+        },
+        {
+          "fold": "song",
+          "method": "prefix_gru",
+          "seed": 0,
+          "best_step": 600,
+          "training_wall_seconds_including_validation": 18.615556200034916,
+          "train_macro_future_rmse_m_at_selected_checkpoint": 0.026811910113087443,
+          "validation_macro_future_rmse_m": 0.04517651770898941,
+          "parameters": 12819,
+          "peak_cuda_allocated_mib": 37.52734375,
+          "checkpoint_sha256": "0bc10dc41c215484b41176a4b265362a03aaaa89616881597826f8be75355607",
+          "numpy_export_max_error_normalized": 1.1920928955078125e-07,
+          "gpu_vs_cpu_reference_max_error_normalized": 4.9442052841186523e-05
+        },
+        {
+          "fold": "song",
+          "method": "prefix_gru",
+          "seed": 1,
+          "best_step": 600,
+          "training_wall_seconds_including_validation": 14.967878599883988,
+          "train_macro_future_rmse_m_at_selected_checkpoint": 0.026707735982657632,
+          "validation_macro_future_rmse_m": 0.04564002267788771,
+          "parameters": 12819,
+          "peak_cuda_allocated_mib": 37.52734375,
+          "checkpoint_sha256": "fcca96a208deb601b2f71c7228b1394ea6580ab9dd30caeaf9224e544a526f79",
+          "numpy_export_max_error_normalized": 1.1920928955078125e-07,
+          "gpu_vs_cpu_reference_max_error_normalized": 3.978610038757324e-05
+        },
+        {
+          "fold": "song",
+          "method": "prefix_gru",
+          "seed": 2,
+          "best_step": 1,
+          "training_wall_seconds_including_validation": 16.126396799925715,
+          "train_macro_future_rmse_m_at_selected_checkpoint": 0.04283426653817028,
+          "validation_macro_future_rmse_m": 0.044701697484257,
+          "parameters": 12819,
+          "peak_cuda_allocated_mib": 37.52734375,
+          "checkpoint_sha256": "e72eca9b1d9658e7e1dc29a22b114f47a32a1c580c57428d0732a7080197689e",
+          "numpy_export_max_error_normalized": 5.960464477539063e-08,
+          "gpu_vs_cpu_reference_max_error_normalized": 2.2649765014648438e-06
+        }
+      ]
+    },
+    "eth": {
+      "split": {
+        "train": {
+          "labs": [
+            "rl2",
+            "wang"
+          ],
+          "segments": 956,
+          "recordings": 45,
+          "operators": 2
+        },
+        "validation": {
+          "labs": [
+            "song"
+          ],
+          "segments": 82,
+          "recordings": 16,
+          "operators": 1
+        },
+        "test": {
+          "labs": [
+            "eth"
+          ],
+          "segments": 176,
+          "recordings": 19,
+          "operators": 2
+        }
+      },
+      "methods": {
+        "connected_line": {
+          "0": {
+            "recording_macro_future_rmse_m": 0.09801202790909327,
+            "bootstrap95_m": [
+              0.07600816386990823,
+              0.12302126147510471
+            ],
+            "recordings": 19,
+            "seed_count": 1
+          },
+          "0.1": {
+            "recording_macro_future_rmse_m": 0.09865556108447705,
+            "bootstrap95_m": [
+              0.07967888919590213,
+              0.11961945710186149
+            ],
+            "recordings": 19,
+            "seed_count": 1
+          },
+          "0.25": {
+            "recording_macro_future_rmse_m": 0.0930048518809632,
+            "bootstrap95_m": [
+              0.07228893826170871,
+              0.11634072003829637
+            ],
+            "recordings": 19,
+            "seed_count": 1
+          },
+          "0.5": {
+            "recording_macro_future_rmse_m": 0.05451124185875949,
+            "bootstrap95_m": [
+              0.04055270423631516,
+              0.07008458019879
+            ],
+            "recordings": 19,
+            "seed_count": 1
+          }
+        },
+        "last_point_ridge": {
+          "0": {
+            "recording_macro_future_rmse_m": 0.07427880299677772,
+            "bootstrap95_m": [
+              0.05586780877281177,
+              0.09126922970721188
+            ],
+            "recordings": 19,
+            "seed_count": 1
+          },
+          "0.1": {
+            "recording_macro_future_rmse_m": 0.07290224903072577,
+            "bootstrap95_m": [
+              0.05187394626310908,
+              0.0936787776311223
+            ],
+            "recordings": 19,
+            "seed_count": 1
+          },
+          "0.25": {
+            "recording_macro_future_rmse_m": 0.06350103938718049,
+            "bootstrap95_m": [
+              0.04570994433417704,
+              0.08050317038119792
+            ],
+            "recordings": 19,
+            "seed_count": 1
+          },
+          "0.5": {
+            "recording_macro_future_rmse_m": 0.03667871137928571,
+            "bootstrap95_m": [
+              0.027551279039007427,
+              0.04589392534035173
+            ],
+            "recordings": 19,
+            "seed_count": 1
+          }
+        },
+        "prefix_gru": {
+          "0": {
+            "recording_macro_future_rmse_m": 0.07486327225551204,
+            "bootstrap95_m": [
+              0.05687625373154296,
+              0.09137954868701754
+            ],
+            "recordings": 19,
+            "seed_count": 3
+          },
+          "0.1": {
+            "recording_macro_future_rmse_m": 0.07026684837316431,
+            "bootstrap95_m": [
+              0.05267646602434724,
+              0.08754036758237038
+            ],
+            "recordings": 19,
+            "seed_count": 3
+          },
+          "0.25": {
+            "recording_macro_future_rmse_m": 0.0640138060365979,
+            "bootstrap95_m": [
+              0.046718700309010555,
+              0.08030754211978225
+            ],
+            "recordings": 19,
+            "seed_count": 3
+          },
+          "0.5": {
+            "recording_macro_future_rmse_m": 0.039420970287446226,
+            "bootstrap95_m": [
+              0.029181030055905485,
+              0.04970262179688215
+            ],
+            "recordings": 19,
+            "seed_count": 3
+          }
+        },
+        "prefix_knn": {
+          "0": {
+            "recording_macro_future_rmse_m": 0.07394416132804206,
+            "bootstrap95_m": [
+              0.05685010260212227,
+              0.08966713350085535
+            ],
+            "recordings": 19,
+            "seed_count": 1
+          },
+          "0.1": {
+            "recording_macro_future_rmse_m": 0.07429166072691551,
+            "bootstrap95_m": [
+              0.057357499695592555,
+              0.09028830056553552
+            ],
+            "recordings": 19,
+            "seed_count": 1
+          },
+          "0.25": {
+            "recording_macro_future_rmse_m": 0.07724497611496715,
+            "bootstrap95_m": [
+              0.053595555188510544,
+              0.09942729448675458
+            ],
+            "recordings": 19,
+            "seed_count": 1
+          },
+          "0.5": {
+            "recording_macro_future_rmse_m": 0.046338524219926513,
+            "bootstrap95_m": [
+              0.030474783235906546,
+              0.0639261935869365
+            ],
+            "recordings": 19,
+            "seed_count": 1
+          }
+        },
+        "prefix_mean": {
+          "0": {
+            "recording_macro_future_rmse_m": 0.0784202498897531,
+            "bootstrap95_m": [
+              0.05967762912745631,
+              0.09696840052979079
+            ],
+            "recordings": 19,
+            "seed_count": 1
+          },
+          "0.1": {
+            "recording_macro_future_rmse_m": 0.07484254513003694,
+            "bootstrap95_m": [
+              0.05879349165434194,
+              0.09018912046267485
+            ],
+            "recordings": 19,
+            "seed_count": 1
+          },
+          "0.25": {
+            "recording_macro_future_rmse_m": 0.0680480560701933,
+            "bootstrap95_m": [
+              0.053322109094599265,
+              0.08238528226475648
+            ],
+            "recordings": 19,
+            "seed_count": 1
+          },
+          "0.5": {
+            "recording_macro_future_rmse_m": 0.04193256548382577,
+            "bootstrap95_m": [
+              0.03108759719181746,
+              0.0531399092550403
+            ],
+            "recordings": 19,
+            "seed_count": 1
+          }
+        },
+        "prefix_mlp": {
+          "0": {
+            "recording_macro_future_rmse_m": 0.07411147681551458,
+            "bootstrap95_m": [
+              0.05636823347435778,
+              0.09039240596149277
+            ],
+            "recordings": 19,
+            "seed_count": 3
+          },
+          "0.1": {
+            "recording_macro_future_rmse_m": 0.068937785257303,
+            "bootstrap95_m": [
+              0.051926923065226296,
+              0.08560716540628843
+            ],
+            "recordings": 19,
+            "seed_count": 3
+          },
+          "0.25": {
+            "recording_macro_future_rmse_m": 0.06598327476289688,
+            "bootstrap95_m": [
+              0.04740911336248664,
+              0.083329059065203
+            ],
+            "recordings": 19,
+            "seed_count": 3
+          },
+          "0.5": {
+            "recording_macro_future_rmse_m": 0.04766764242680824,
+            "bootstrap95_m": [
+              0.030662201927965357,
+              0.06492994584385808
+            ],
+            "recordings": 19,
+            "seed_count": 3
+          }
+        },
+        "prefix_ridge": {
+          "0": {
+            "recording_macro_future_rmse_m": 0.07427880299677772,
+            "bootstrap95_m": [
+              0.05586780877281177,
+              0.09126922970721188
+            ],
+            "recordings": 19,
+            "seed_count": 1
+          },
+          "0.1": {
+            "recording_macro_future_rmse_m": 0.09096754763312777,
+            "bootstrap95_m": [
+              0.05955585106893774,
+              0.12327827585404268
+            ],
+            "recordings": 19,
+            "seed_count": 1
+          },
+          "0.25": {
+            "recording_macro_future_rmse_m": 0.09924965953688082,
+            "bootstrap95_m": [
+              0.051992217879161126,
+              0.14697808273971452
+            ],
+            "recordings": 19,
+            "seed_count": 1
+          },
+          "0.5": {
+            "recording_macro_future_rmse_m": 0.038118179250600806,
+            "bootstrap95_m": [
+              0.027413851327113787,
+              0.049774181246055677
+            ],
+            "recordings": 19,
+            "seed_count": 1
+          }
+        }
+      },
+      "paired_comparisons": {
+        "prefix_gru@0.5_minus_prefix_mlp@0.5": {
+          "difference_m": -0.008246672139362012,
+          "paired_recording_bootstrap95_m": [
+            -0.016871878391333663,
+            0.0013223342951794326
+          ]
+        },
+        "prefix_mlp@0.5_minus_prefix_ridge@0.5": {
+          "difference_m": 0.009549463176207432,
+          "paired_recording_bootstrap95_m": [
+            0.002160739072513919,
+            0.015741305271662953
+          ]
+        },
+        "prefix_mlp@0.5_minus_last_point_ridge@0.5": {
+          "difference_m": 0.010988931047522528,
+          "paired_recording_bootstrap95_m": [
+            0.0005200492379325971,
+            0.02036903739446024
+          ]
+        },
+        "prefix_mlp@0.5_minus_prefix_knn@0.5": {
+          "difference_m": 0.0013291182068817242,
+          "paired_recording_bootstrap95_m": [
+            -0.0026373200169574275,
+            0.006941102795505986
+          ]
+        },
+        "prefix_mlp@0.5_minus_connected_line@0.5": {
+          "difference_m": -0.006843599431951251,
+          "paired_recording_bootstrap95_m": [
+            -0.013636376132014433,
+            -0.0010765301636013287
+          ]
+        },
+        "prefix_mlp@0.5_minus_prefix_mlp@0": {
+          "difference_m": -0.026443834388706344,
+          "paired_recording_bootstrap95_m": [
+            -0.03974031525049349,
+            -0.01609634564839218
+          ]
+        }
+      },
+      "runs": [
+        {
+          "fold": "eth",
+          "method": "prefix_mlp",
+          "seed": 0,
+          "best_step": 1600,
+          "training_wall_seconds_including_validation": 17.279812699882314,
+          "train_macro_future_rmse_m_at_selected_checkpoint": 0.02504454709998061,
+          "validation_macro_future_rmse_m": 0.026877903237413153,
+          "parameters": 13027,
+          "peak_cuda_allocated_mib": 28.80615234375,
+          "checkpoint_sha256": "556cb28ccc1a0d56a993cad75de53cdf037f0919e96217a9fc54e32ab394134e",
+          "numpy_export_max_error_normalized": 1.7881393432617188e-07,
+          "gpu_vs_cpu_reference_max_error_normalized": 1.1920928955078125e-07
+        },
+        {
+          "fold": "eth",
+          "method": "prefix_mlp",
+          "seed": 1,
+          "best_step": 2500,
+          "training_wall_seconds_including_validation": 15.551610700087622,
+          "train_macro_future_rmse_m_at_selected_checkpoint": 0.024019509038869923,
+          "validation_macro_future_rmse_m": 0.025782676137146656,
+          "parameters": 13027,
+          "peak_cuda_allocated_mib": 28.80615234375,
+          "checkpoint_sha256": "b6509a707836b31d983ffb33970e22295c3c6a1d56503090ba5d391bd8b18ef6",
+          "numpy_export_max_error_normalized": 2.384185791015625e-07,
+          "gpu_vs_cpu_reference_max_error_normalized": 2.086162567138672e-07
+        },
+        {
+          "fold": "eth",
+          "method": "prefix_mlp",
+          "seed": 2,
+          "best_step": 1900,
+          "training_wall_seconds_including_validation": 15.232350799953565,
+          "train_macro_future_rmse_m_at_selected_checkpoint": 0.025320354754416505,
+          "validation_macro_future_rmse_m": 0.025607514656119355,
+          "parameters": 13027,
+          "peak_cuda_allocated_mib": 28.80615234375,
+          "checkpoint_sha256": "6e01402c500ad7a5f930e4ad8d3f46c5b4c4486765d46cf84ec235becfc0de23",
+          "numpy_export_max_error_normalized": 2.086162567138672e-07,
+          "gpu_vs_cpu_reference_max_error_normalized": 1.7881393432617188e-07
+        },
+        {
+          "fold": "eth",
+          "method": "prefix_gru",
+          "seed": 0,
+          "best_step": 2500,
+          "training_wall_seconds_including_validation": 17.663051899988204,
+          "train_macro_future_rmse_m_at_selected_checkpoint": 0.021395219241390127,
+          "validation_macro_future_rmse_m": 0.023722196047505813,
+          "parameters": 12819,
+          "peak_cuda_allocated_mib": 37.25537109375,
+          "checkpoint_sha256": "6a9ff6703be014847833e8dcbccee3d8b6253231db432b6ffa3966034b44f7d3",
+          "numpy_export_max_error_normalized": 2.086162567138672e-07,
+          "gpu_vs_cpu_reference_max_error_normalized": 7.826089859008789e-05
+        },
+        {
+          "fold": "eth",
+          "method": "prefix_gru",
+          "seed": 1,
+          "best_step": 2400,
+          "training_wall_seconds_including_validation": 17.752050299895927,
+          "train_macro_future_rmse_m_at_selected_checkpoint": 0.022701788735790172,
+          "validation_macro_future_rmse_m": 0.027156319434589692,
+          "parameters": 12819,
+          "peak_cuda_allocated_mib": 37.25537109375,
+          "checkpoint_sha256": "7254a530ce63965ff471fb2c470adecd1a6af56d968dae7d80f0715b539e1249",
+          "numpy_export_max_error_normalized": 2.384185791015625e-07,
+          "gpu_vs_cpu_reference_max_error_normalized": 6.507337093353271e-05
+        },
+        {
+          "fold": "eth",
+          "method": "prefix_gru",
+          "seed": 2,
+          "best_step": 2300,
+          "training_wall_seconds_including_validation": 19.070282500004396,
+          "train_macro_future_rmse_m_at_selected_checkpoint": 0.0231461030993702,
+          "validation_macro_future_rmse_m": 0.0280105736700183,
+          "parameters": 12819,
+          "peak_cuda_allocated_mib": 37.25537109375,
+          "checkpoint_sha256": "a26626c4e3103a7c674c68d5602ea699dcefb780de2ee8f579b0093d56e2fe35",
+          "numpy_export_max_error_normalized": 1.1920928955078125e-07,
+          "gpu_vs_cpu_reference_max_error_normalized": 3.9517879486083984e-05
+        }
+      ]
+    },
+    "rl2": {
+      "split": {
+        "train": {
+          "labs": [
+            "eth",
+            "wang"
+          ],
+          "segments": 269,
+          "recordings": 34,
+          "operators": 3
+        },
+        "validation": {
+          "labs": [
+            "song"
+          ],
+          "segments": 82,
+          "recordings": 16,
+          "operators": 1
+        },
+        "test": {
+          "labs": [
+            "rl2"
+          ],
+          "segments": 863,
+          "recordings": 30,
+          "operators": 1
+        }
+      },
+      "methods": {
+        "connected_line": {
+          "0": {
+            "recording_macro_future_rmse_m": 0.07121985954431231,
+            "bootstrap95_m": [
+              0.06716426129346083,
+              0.07548620165302862
+            ],
+            "recordings": 30,
+            "seed_count": 1
+          },
+          "0.1": {
+            "recording_macro_future_rmse_m": 0.07606342003978211,
+            "bootstrap95_m": [
+              0.07216637107829922,
+              0.08013244540973878
+            ],
+            "recordings": 30,
+            "seed_count": 1
+          },
+          "0.25": {
+            "recording_macro_future_rmse_m": 0.07037821999776527,
+            "bootstrap95_m": [
+              0.06733627055141543,
+              0.07361040304715347
+            ],
+            "recordings": 30,
+            "seed_count": 1
+          },
+          "0.5": {
+            "recording_macro_future_rmse_m": 0.036034814875837096,
+            "bootstrap95_m": [
+              0.0343143158049186,
+              0.03776752170468274
+            ],
+            "recordings": 30,
+            "seed_count": 1
+          }
+        },
+        "last_point_ridge": {
+          "0": {
+            "recording_macro_future_rmse_m": 0.04151679021344578,
+            "bootstrap95_m": [
+              0.03819268087928173,
+              0.04484765274344751
+            ],
+            "recordings": 30,
+            "seed_count": 1
+          },
+          "0.1": {
+            "recording_macro_future_rmse_m": 0.03932657982481468,
+            "bootstrap95_m": [
+              0.03634721687079245,
+              0.042360925814839356
+            ],
+            "recordings": 30,
+            "seed_count": 1
+          },
+          "0.25": {
+            "recording_macro_future_rmse_m": 0.03493134115056262,
+            "bootstrap95_m": [
+              0.03212838393286447,
+              0.03789607602902054
+            ],
+            "recordings": 30,
+            "seed_count": 1
+          },
+          "0.5": {
+            "recording_macro_future_rmse_m": 0.022456268740121327,
+            "bootstrap95_m": [
+              0.02108676693818357,
+              0.023923049062334063
+            ],
+            "recordings": 30,
+            "seed_count": 1
+          }
+        },
+        "prefix_gru": {
+          "0": {
+            "recording_macro_future_rmse_m": 0.04119588322474919,
+            "bootstrap95_m": [
+              0.03772293814251488,
+              0.04472190970459761
+            ],
+            "recordings": 30,
+            "seed_count": 3
+          },
+          "0.1": {
+            "recording_macro_future_rmse_m": 0.03998486544502145,
+            "bootstrap95_m": [
+              0.036184397206410014,
+              0.043816695967472126
+            ],
+            "recordings": 30,
+            "seed_count": 3
+          },
+          "0.25": {
+            "recording_macro_future_rmse_m": 0.03649225797788517,
+            "bootstrap95_m": [
+              0.033823430944652094,
+              0.03924549085554682
+            ],
+            "recordings": 30,
+            "seed_count": 3
+          },
+          "0.5": {
+            "recording_macro_future_rmse_m": 0.027282599924923153,
+            "bootstrap95_m": [
+              0.025453687419385453,
+              0.029130237089757836
+            ],
+            "recordings": 30,
+            "seed_count": 3
+          }
+        },
+        "prefix_knn": {
+          "0": {
+            "recording_macro_future_rmse_m": 0.043997161067727386,
+            "bootstrap95_m": [
+              0.04071533139469258,
+              0.04733018352250876
+            ],
+            "recordings": 30,
+            "seed_count": 1
+          },
+          "0.1": {
+            "recording_macro_future_rmse_m": 0.03890608094246806,
+            "bootstrap95_m": [
+              0.03638263539884166,
+              0.04146101423022692
+            ],
+            "recordings": 30,
+            "seed_count": 1
+          },
+          "0.25": {
+            "recording_macro_future_rmse_m": 0.03190673397004926,
+            "bootstrap95_m": [
+              0.029750824525684512,
+              0.03416270915387328
+            ],
+            "recordings": 30,
+            "seed_count": 1
+          },
+          "0.5": {
+            "recording_macro_future_rmse_m": 0.022975977661598198,
+            "bootstrap95_m": [
+              0.021114596693610415,
+              0.02491630669175937
+            ],
+            "recordings": 30,
+            "seed_count": 1
+          }
+        },
+        "prefix_mean": {
+          "0": {
+            "recording_macro_future_rmse_m": 0.044953482762048864,
+            "bootstrap95_m": [
+              0.04109162749361739,
+              0.048927849834497106
+            ],
+            "recordings": 30,
+            "seed_count": 1
+          },
+          "0.1": {
+            "recording_macro_future_rmse_m": 0.04421341461116416,
+            "bootstrap95_m": [
+              0.040533392976684644,
+              0.04797359457793319
+            ],
+            "recordings": 30,
+            "seed_count": 1
+          },
+          "0.25": {
+            "recording_macro_future_rmse_m": 0.03974596300033321,
+            "bootstrap95_m": [
+              0.03682603152410838,
+              0.04276469564045922
+            ],
+            "recordings": 30,
+            "seed_count": 1
+          },
+          "0.5": {
+            "recording_macro_future_rmse_m": 0.024705057776443082,
+            "bootstrap95_m": [
+              0.022987626841686537,
+              0.026465185580411155
+            ],
+            "recordings": 30,
+            "seed_count": 1
+          }
+        },
+        "prefix_mlp": {
+          "0": {
+            "recording_macro_future_rmse_m": 0.041034964497289834,
+            "bootstrap95_m": [
+              0.03758297461707518,
+              0.044495309077830655
+            ],
+            "recordings": 30,
+            "seed_count": 3
+          },
+          "0.1": {
+            "recording_macro_future_rmse_m": 0.03623581706792136,
+            "bootstrap95_m": [
+              0.03299012772668426,
+              0.039463696823365535
+            ],
+            "recordings": 30,
+            "seed_count": 3
+          },
+          "0.25": {
+            "recording_macro_future_rmse_m": 0.03431155227372174,
+            "bootstrap95_m": [
+              0.032105191485394424,
+              0.036553564941068616
+            ],
+            "recordings": 30,
+            "seed_count": 3
+          },
+          "0.5": {
+            "recording_macro_future_rmse_m": 0.026317738785157297,
+            "bootstrap95_m": [
+              0.02453549537819426,
+              0.028173944977085252
+            ],
+            "recordings": 30,
+            "seed_count": 3
+          }
+        },
+        "prefix_ridge": {
+          "0": {
+            "recording_macro_future_rmse_m": 0.04151679021344578,
+            "bootstrap95_m": [
+              0.03819268087928173,
+              0.04484765274344751
+            ],
+            "recordings": 30,
+            "seed_count": 1
+          },
+          "0.1": {
+            "recording_macro_future_rmse_m": 0.036365761958263465,
+            "bootstrap95_m": [
+              0.03319670049815197,
+              0.039599178541359005
+            ],
+            "recordings": 30,
+            "seed_count": 1
+          },
+          "0.25": {
+            "recording_macro_future_rmse_m": 0.03320685758951208,
+            "bootstrap95_m": [
+              0.030538541021390187,
+              0.035926500143356896
+            ],
+            "recordings": 30,
+            "seed_count": 1
+          },
+          "0.5": {
+            "recording_macro_future_rmse_m": 0.02291878883524526,
+            "bootstrap95_m": [
+              0.021071752836756618,
+              0.024880175607164795
+            ],
+            "recordings": 30,
+            "seed_count": 1
+          }
+        }
+      },
+      "paired_comparisons": {
+        "prefix_gru@0.5_minus_prefix_mlp@0.5": {
+          "difference_m": 0.000964861139765856,
+          "paired_recording_bootstrap95_m": [
+            -0.00012272186960125695,
+            0.0019396796987617639
+          ]
+        },
+        "prefix_mlp@0.5_minus_prefix_ridge@0.5": {
+          "difference_m": 0.0033989499499120363,
+          "paired_recording_bootstrap95_m": [
+            0.002581911027968837,
+            0.004181299596472369
+          ]
+        },
+        "prefix_mlp@0.5_minus_last_point_ridge@0.5": {
+          "difference_m": 0.0038614700450359703,
+          "paired_recording_bootstrap95_m": [
+            0.0028759133780069082,
+            0.004845134625646847
+          ]
+        },
+        "prefix_mlp@0.5_minus_prefix_knn@0.5": {
+          "difference_m": 0.003341761123559099,
+          "paired_recording_bootstrap95_m": [
+            0.002201627352675227,
+            0.004367504422951374
+          ]
+        },
+        "prefix_mlp@0.5_minus_connected_line@0.5": {
+          "difference_m": -0.009717076090679799,
+          "paired_recording_bootstrap95_m": [
+            -0.011074618432143385,
+            -0.008347868635012228
+          ]
+        },
+        "prefix_mlp@0.5_minus_prefix_mlp@0": {
+          "difference_m": -0.014717225712132537,
+          "paired_recording_bootstrap95_m": [
+            -0.017471066014407923,
+            -0.012024488601763826
+          ]
+        }
+      },
+      "runs": [
+        {
+          "fold": "rl2",
+          "method": "prefix_mlp",
+          "seed": 0,
+          "best_step": 1900,
+          "training_wall_seconds_including_validation": 13.978069299831986,
+          "train_macro_future_rmse_m_at_selected_checkpoint": 0.03047970233362134,
+          "validation_macro_future_rmse_m": 0.025389221959596694,
+          "parameters": 13027,
+          "peak_cuda_allocated_mib": 26.87841796875,
+          "checkpoint_sha256": "d3c4d4201366c574d09ffafef4062956267dae829616ffe49faf14742c0cf679",
+          "numpy_export_max_error_normalized": 1.1920928955078125e-07,
+          "gpu_vs_cpu_reference_max_error_normalized": 1.1920928955078125e-07
+        },
+        {
+          "fold": "rl2",
+          "method": "prefix_mlp",
+          "seed": 1,
+          "best_step": 1000,
+          "training_wall_seconds_including_validation": 14.203418999910355,
+          "train_macro_future_rmse_m_at_selected_checkpoint": 0.031569151301458695,
+          "validation_macro_future_rmse_m": 0.026325844653929127,
+          "parameters": 13027,
+          "peak_cuda_allocated_mib": 26.87841796875,
+          "checkpoint_sha256": "9638647b2dd6b69db4c1237debea1d713a5a8dc37862b7efabe923c09e1ed063",
+          "numpy_export_max_error_normalized": 1.1920928955078125e-07,
+          "gpu_vs_cpu_reference_max_error_normalized": 1.1920928955078125e-07
+        },
+        {
+          "fold": "rl2",
+          "method": "prefix_mlp",
+          "seed": 2,
+          "best_step": 900,
+          "training_wall_seconds_including_validation": 12.970755599904805,
+          "train_macro_future_rmse_m_at_selected_checkpoint": 0.03143248511137402,
+          "validation_macro_future_rmse_m": 0.025559747009342857,
+          "parameters": 13027,
+          "peak_cuda_allocated_mib": 26.87841796875,
+          "checkpoint_sha256": "2fe46206e0228155907b7b60cb3b55f927e23a25a9ac277e19c47f9af4b2639c",
+          "numpy_export_max_error_normalized": 1.1920928955078125e-07,
+          "gpu_vs_cpu_reference_max_error_normalized": 1.1920928955078125e-07
+        },
+        {
+          "fold": "rl2",
+          "method": "prefix_gru",
+          "seed": 0,
+          "best_step": 1500,
+          "training_wall_seconds_including_validation": 17.08387119998224,
+          "train_macro_future_rmse_m_at_selected_checkpoint": 0.028785947206697752,
+          "validation_macro_future_rmse_m": 0.02855516449788192,
+          "parameters": 12819,
+          "peak_cuda_allocated_mib": 35.32763671875,
+          "checkpoint_sha256": "eadf98dbb65a112beb3774eb1589c6c0d8c3b09adf6b5f3cdea59d8a3dc6ba24",
+          "numpy_export_max_error_normalized": 1.1920928955078125e-07,
+          "gpu_vs_cpu_reference_max_error_normalized": 6.186962127685547e-05
+        },
+        {
+          "fold": "rl2",
+          "method": "prefix_gru",
+          "seed": 1,
+          "best_step": 2300,
+          "training_wall_seconds_including_validation": 16.732377300038934,
+          "train_macro_future_rmse_m_at_selected_checkpoint": 0.0257345878641344,
+          "validation_macro_future_rmse_m": 0.02638350529307553,
+          "parameters": 12819,
+          "peak_cuda_allocated_mib": 35.32763671875,
+          "checkpoint_sha256": "553e1bf7b303ccc016a061187f80e6968e8530939c6f06e36500a406912af0e5",
+          "numpy_export_max_error_normalized": 1.7881393432617188e-07,
+          "gpu_vs_cpu_reference_max_error_normalized": 0.00017270445823669434
+        },
+        {
+          "fold": "rl2",
+          "method": "prefix_gru",
+          "seed": 2,
+          "best_step": 2100,
+          "training_wall_seconds_including_validation": 17.38502960000187,
+          "train_macro_future_rmse_m_at_selected_checkpoint": 0.02766694708958462,
+          "validation_macro_future_rmse_m": 0.028518929845218623,
+          "parameters": 12819,
+          "peak_cuda_allocated_mib": 35.32763671875,
+          "checkpoint_sha256": "cd8edb050ac1ce77695144a9c332d2c8cf18419f32310456b0472f6b9ec6753e",
+          "numpy_export_max_error_normalized": 1.7881393432617188e-07,
+          "gpu_vs_cpu_reference_max_error_normalized": 7.124245166778564e-05
+        }
+      ]
+    }
+  },
+  "multiple_comparisons": "No family-wise adjustment; report effect sizes and paired intervals as exploratory comparisons.",
+  "cross_lab_scope": "Report each held-out lab separately. No IID pooled confidence interval across labs/operators."
+}

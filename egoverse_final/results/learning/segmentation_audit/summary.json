@@ -1,0 +1,38 @@
+{
+  "sample_plan_sha256": "9317385855f37326346357eebe35cddb0f49428bf3f97805cdb27f43cd5a01bb",
+  "seed": 20261204,
+  "sampled_distinct_training_recordings": 32,
+  "sampled_segments": 32,
+  "eligible_training_recordings": 47,
+  "reviewer": "AI assistant visual review, not expert human ground truth",
+  "labels": {
+    "object_transfer": 27,
+    "container_reset": 2,
+    "uncertain": 1,
+    "empty_hand_return": 2
+  },
+  "labels_by_lab": {
+    "rl2": {
+      "object_transfer": 20
+    },
+    "eth": {
+      "object_transfer": 7,
+      "container_reset": 2,
+      "uncertain": 1,
+      "empty_hand_return": 2
+    }
+  },
+  "confirmed_transfer_fraction": 0.84375,
+  "confirmed_or_uncertain_fraction_upper_bound": 0.875,
+  "source_video_bytes_downloaded": 460175821,
+  "taxonomy_note": "Two nontransport empty-hand approaches are retained under the prespecified empty_hand_return family, with explicit subtype=empty_hand_approach. This clarification does not affect confirmed-transfer counts.",
+  "inference_limits": [
+    "One accepted segment per uniformly selected TRAIN recording; recording-balanced rather than segment-weighted.",
+    "Only three training operators across two labs; not representative of all EgoVerse tasks, recordings or unseen operators.",
+    "No independent expert annotation, inter-rater agreement or verified object/contact tracks.",
+    "Frame sequences include context, but judgments refer to the accepted start/end span; four ambiguous candidates received detailed frame review.",
+    "No model weights, segment filters or train/validation/test assignments were changed after this audit.",
+    "Confirmed fraction is descriptive of this small selected training sample, not a certified population precision estimate."
+  ],
+  "source_license": "CC BY-SA4.0; attribution to EgoVerse dataset consortium and original source URIs retained in source_manifest.json."
+}

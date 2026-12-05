@@ -1,0 +1,23 @@
+{
+  "train": 1200,
+  "validation": 240,
+  "seconds": 311.8707725000568,
+  "bin_range": [
+    [
+      0.23,
+      0.71
+    ],
+    [
+      0.1,
+      0.345
+    ]
+  ],
+  "image_size": [
+    160,
+    120
+  ],
+  "renderer": "Isaac Sim 4.5 RTX",
+  "independent_robot_pose_ids": true,
+  "render_updates_per_pose": 12,
+  "purpose": "Independent camera calibration; twelve explicit renders per scene prevent stale poses."
+}

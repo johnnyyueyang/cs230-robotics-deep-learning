@@ -1,0 +1,19 @@
+{
+  "method": "heatmap_0",
+  "reason": "Compare the two neural architectures by mean validation Euclidean error across three prespecified seeds, use seed 0 for robot trials.",
+  "validation_by_seed_mm": {
+    "cnn": [
+      8.427459753257576,
+      118.595549767349,
+      9.566592941103481
+    ],
+    "heatmap": [
+      2.516728869309317,
+      2.2334596134076947,
+      1.8450913387214414
+    ]
+  },
+  "checkpoint": "heatmap_seed0.pt",
+  "sha256": "06f8614ca2c016d4a20d33549b04ed54085bd15778fc4a186a332968516b9fd2",
+  "training": "Corrected calibration set, twelve zero-time renders per scene."
+}

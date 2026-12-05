@@ -1,0 +1,958 @@
+{
+  "seed": 20261204,
+  "sample_size": 32,
+  "eligible_training_recordings": 47,
+  "sampling": "Uniform without replacement over eligible contributing training recordings, then uniform accepted segment within each selected recording.",
+  "excluded_prior_training_audit_recordings": [
+    "2025-11-26-01-22-23-656000",
+    "2025-12-17-19-51-57-805000"
+  ],
+  "categories": [
+    "object_transfer",
+    "empty_hand_return",
+    "container_reset",
+    "uncertain"
+  ],
+  "reviewer": "AI assistant visual review; not an independent robotics expert or ground-truth annotation.",
+  "prespecified_rules": [
+    "object_transfer: visible object carried from table toward/into target container.",
+    "empty_hand_return: hand moves back without visibly carrying the object.",
+    "container_reset: motion primarily lifts/tips/repositions the container.",
+    "uncertain: occlusion, ambiguity or inadequate frames prevent confident category choice."
+  ],
+  "limitations": [
+    "Recording-balanced training-only diagnostic, not a random sample of every segment or held-out subjects.",
+    "Videos and pose rows are from the same public processed EgoVerse source.",
+    "No thresholds, labels used for training, model weights or test selection will change because of this audit."
+  ],
+  "rows": [
+    {
+      "audit_index": 0,
+      "global_segment_index": 20,
+      "episode": "2025-11-24-21-32-13-144000",
+      "lab": "rl2",
+      "split": "train",
+      "start_frame": 6214,
+      "end_frame": 6233,
+      "duration_s": 0.6332309249999923,
+      "distance_m": 0.2047576875993093,
+      "dz_over_distance": 0.5345413119292017,
+      "lift_m": 0.0567670251438217,
+      "max_orientation_excursion_rad": 0.8902302280915552,
+      "operator": "liMUt-8vcABzgMW2",
+      "start": [
+        -0.2640294775366783,
+        -0.09490223191678523,
+        -0.6878460615873336
+      ],
+      "end": [
+        -0.2321516640484333,
+        -0.2971632406115532,
+        -0.5783946186304092
+      ],
+      "source_mp4_uri": "s3://rldb/processed_v3/aria/2025-11-24-21-32-13-144000.mp4",
+      "license": "CC BY-SA 4.0",
+      "label": null,
+      "reviewer_note": null
+    },
+    {
+      "audit_index": 1,
+      "global_segment_index": 56,
+      "episode": "2025-11-24-21-32-46-277000",
+      "lab": "rl2",
+      "split": "train",
+      "start_frame": 6076,
+      "end_frame": 6109,
+      "duration_s": 1.099813499999982,
+      "distance_m": 0.17186259349383834,
+      "dz_over_distance": 0.2237893645556665,
+      "lift_m": 0.15587511899643736,
+      "max_orientation_excursion_rad": 0.5054149371183796,
+      "operator": "liMUt-8vcABzgMW2",
+      "start": [
+        -0.15245645567774774,
+        -0.10243870299309492,
+        -0.6256189227104187
+      ],
+      "end": [
+        -0.12337836697697639,
+        -0.27182351872324945,
+        -0.5871579021215438
+      ],
+      "source_mp4_uri": "s3://rldb/processed_v3/aria/2025-11-24-21-32-46-277000.mp4",
+      "license": "CC BY-SA 4.0",
+      "label": null,
+      "reviewer_note": null
+    },
+    {
+      "audit_index": 2,
+      "global_segment_index": 71,
+      "episode": "2025-11-24-21-33-22-052000",
+      "lab": "rl2",
+      "split": "train",
+      "start_frame": 3376,
+      "end_frame": 3406,
+      "duration_s": 0.9998458369999952,
+      "distance_m": 0.2836978308965951,
+      "dz_over_distance": 0.30246837257681847,
+      "lift_m": 0.06572470826787169,
+      "max_orientation_excursion_rad": 0.9952328876733848,
+      "operator": "liMUt-8vcABzgMW2",
+      "start": [
+        -0.16900768093764781,
+        0.10760579593479633,
+        -0.7172497272491455
+      ],
+      "end": [
+        -0.33733139634132386,
+        -0.1207614216953516,
+        -0.6314401060342789
+      ],
+      "source_mp4_uri": "s3://rldb/processed_v3/aria/2025-11-24-21-33-22-052000.mp4",
+      "license": "CC BY-SA 4.0",
+      "label": null,
+      "reviewer_note": null
+    },
+    {
+      "audit_index": 3,
+      "global_segment_index": 88,
+      "episode": "2025-11-24-21-33-38-185000",
+      "lab": "rl2",
+      "split": "train",
+      "start_frame": 1600,
+      "end_frame": 1617,
+      "duration_s": 0.5665707500000039,
+      "distance_m": 0.3673315345498367,
+      "dz_over_distance": 0.15271869504623362,
+      "lift_m": 0.0483595022434381,
+      "max_orientation_excursion_rad": 0.6425093717623066,
+      "operator": "liMUt-8vcABzgMW2",
+      "start": [
+        -0.2632304854691029,
+        0.00048497971147298813,
+        -0.6797513216733932
+      ],
+      "end": [
+        -0.24447867050766944,
+        -0.36636761426925657,
+        -0.6236529290676117
+      ],
+      "source_mp4_uri": "s3://rldb/processed_v3/aria/2025-11-24-21-33-38-185000.mp4",
+      "license": "CC BY-SA 4.0",
+      "label": null,
+      "reviewer_note": null
+    },
+    {
+      "audit_index": 4,
+      "global_segment_index": 137,
+      "episode": "2025-11-24-21-33-54-167000",
+      "lab": "rl2",
+      "split": "train",
+      "start_frame": 3287,
+      "end_frame": 3304,
+      "duration_s": 0.5665720869999973,
+      "distance_m": 0.2895309905845903,
+      "dz_over_distance": 0.18104983235125177,
+      "lift_m": 0.05536871581251457,
+      "max_orientation_excursion_rad": 0.6572265296976928,
+      "operator": "liMUt-8vcABzgMW2",
+      "start": [
+        -0.18688214421272278,
+        -0.13978521339595318,
+        -0.5883442670106888
+      ],
+      "end": [
+        -0.19145845919847487,
+        -0.42928003519773483,
+        -0.5359247297048568
+      ],
+      "source_mp4_uri": "s3://rldb/processed_v3/aria/2025-11-24-21-33-54-167000.mp4",
+      "license": "CC BY-SA 4.0",
+      "label": null,
+      "reviewer_note": null
+    },
+    {
+      "audit_index": 5,
+      "global_segment_index": 208,
+      "episode": "2025-11-24-21-34-32-731000",
+      "lab": "rl2",
+      "split": "train",
+      "start_frame": 3511,
+      "end_frame": 3527,
+      "duration_s": 0.5332484249999965,
+      "distance_m": 0.3697035225467136,
+      "dz_over_distance": 0.09390715012489484,
+      "lift_m": 0.06790841511557211,
+      "max_orientation_excursion_rad": 0.8088512988912472,
+      "operator": "liMUt-8vcABzgMW2",
+      "start": [
+        -0.1616074375808239,
+        -0.17966933883726596,
+        -0.6025304317474365
+      ],
+      "end": [
+        -0.4745697289705276,
+        0.01714351326227188,
+        -0.5678126275539398
+      ],
+      "source_mp4_uri": "s3://rldb/processed_v3/aria/2025-11-24-21-34-32-731000.mp4",
+      "license": "CC BY-SA 4.0",
+      "label": null,
+      "reviewer_note": null
+    },
+    {
+      "audit_index": 6,
+      "global_segment_index": 290,
+      "episode": "2025-11-24-23-24-52-634000",
+      "lab": "rl2",
+      "split": "train",
+      "start_frame": 23,
+      "end_frame": 46,
+      "duration_s": 0.766546825,
+      "distance_m": 0.183146068033049,
+      "dz_over_distance": 0.08157787558785462,
+      "lift_m": 0.10276012102697596,
+      "max_orientation_excursion_rad": 0.6782083143736789,
+      "operator": "liMUt-8vcABzgMW2",
+      "start": [
+        -0.1024260651320219,
+        -0.03722443270962685,
+        -0.6659730762243271
+      ],
+      "end": [
+        -0.28551643192768095,
+        -0.041741048987023535,
+        -0.6510324090719223
+      ],
+      "source_mp4_uri": "s3://rldb/processed_v3/aria/2025-11-24-23-24-52-634000.mp4",
+      "license": "CC BY-SA 4.0",
+      "label": null,
+      "reviewer_note": null
+    },
+    {
+      "audit_index": 7,
+      "global_segment_index": 323,
+      "episode": "2025-11-24-23-25-27-177000",
+      "lab": "rl2",
+      "split": "train",
+      "start_frame": 534,
+      "end_frame": 551,
+      "duration_s": 0.5665673250000012,
+      "distance_m": 0.2663238466505634,
+      "dz_over_distance": 0.14769557806520706,
+      "lift_m": 0.04885049204892733,
+      "max_orientation_excursion_rad": 0.7571890420460672,
+      "operator": "liMUt-8vcABzgMW2",
+      "start": [
+        -0.1606944628059864,
+        -0.10917601063847542,
+        -0.5846064865589142
+      ],
+      "end": [
+        -0.4238045245409012,
+        -0.06792692933231592,
+        -0.5452716320753097
+      ],
+      "source_mp4_uri": "s3://rldb/processed_v3/aria/2025-11-24-23-25-27-177000.mp4",
+      "license": "CC BY-SA 4.0",
+      "label": null,
+      "reviewer_note": null
+    },
+    {
+      "audit_index": 8,
+      "global_segment_index": 418,
+      "episode": "2025-11-24-23-25-56-742000",
+      "lab": "rl2",
+      "split": "train",
+      "start_frame": 1459,
+      "end_frame": 1477,
+      "duration_s": 0.5999094999999954,
+      "distance_m": 0.21336806665291286,
+      "dz_over_distance": 0.400067922395942,
+      "lift_m": 0.06447962272437835,
+      "max_orientation_excursion_rad": 0.7071177064613623,
+      "operator": "liMUt-8vcABzgMW2",
+      "start": [
+        -0.06765859499573708,
+        -0.14814740009605884,
+        -0.4894393876194954
+      ],
+      "end": [
+        -0.2769628033041954,
+        -0.1067024938762188,
+        -0.4040776684880257
+      ],
+      "source_mp4_uri": "s3://rldb/processed_v3/aria/2025-11-24-23-25-56-742000.mp4",
+      "license": "CC BY-SA 4.0",
+      "label": null,
+      "reviewer_note": null
+    },
+    {
+      "audit_index": 9,
+      "global_segment_index": 436,
+      "episode": "2025-11-26-01-20-19-216000",
+      "lab": "rl2",
+      "split": "train",
+      "start_frame": 304,
+      "end_frame": 319,
+      "duration_s": 0.4999260879999987,
+      "distance_m": 0.24029958832269033,
+      "dz_over_distance": 0.36262556918749167,
+      "lift_m": 0.08946494284989026,
+      "max_orientation_excursion_rad": 0.9023641862612208,
+      "operator": "liMUt-8vcABzgMW2",
+      "start": [
+        -0.252629716694355,
+        0.15808569192886351,
+        -0.6680721193552017
+      ],
+      "end": [
+        -0.3671261087059975,
+        -0.05318301934748888,
+        -0.5809333443641662
+      ],
+      "source_mp4_uri": "s3://rldb/processed_v3/aria/2025-11-26-01-20-19-216000.mp4",
+      "license": "CC BY-SA 4.0",
+      "label": null,
+      "reviewer_note": null
+    },
+    {
+      "audit_index": 10,
+      "global_segment_index": 459,
+      "episode": "2025-11-26-01-20-33-932000",
+      "lab": "rl2",
+      "split": "train",
+      "start_frame": 257,
+      "end_frame": 271,
+      "duration_s": 0.4665906630000016,
+      "distance_m": 0.31948294175193104,
+      "dz_over_distance": 0.3282539894846697,
+      "lift_m": 0.07893241312263966,
+      "max_orientation_excursion_rad": 0.9652754924490078,
+      "operator": "liMUt-8vcABzgMW2",
+      "start": [
+        -0.20068039670586585,
+        -0.014365138206630945,
+        -0.7666802287101746
+      ],
+      "end": [
+        -0.2860394224524498,
+        0.2935036435723305,
+        -0.6618086785078049
+      ],
+      "source_mp4_uri": "s3://rldb/processed_v3/aria/2025-11-26-01-20-33-932000.mp4",
+      "license": "CC BY-SA 4.0",
+      "label": null,
+      "reviewer_note": null
+    },
+    {
+      "audit_index": 11,
+      "global_segment_index": 507,
+      "episode": "2025-11-26-01-20-49-131000",
+      "lab": "rl2",
+      "split": "train",
+      "start_frame": 1360,
+      "end_frame": 1379,
+      "duration_s": 0.6332249250000004,
+      "distance_m": 0.37744892920666584,
+      "dz_over_distance": 0.19564780353272854,
+      "lift_m": 0.08016013159844326,
+      "max_orientation_excursion_rad": 0.9139833053380567,
+      "operator": "liMUt-8vcABzgMW2",
+      "start": [
+        -0.09230888858437539,
+        -0.16100034415721892,
+        -0.5807596355676651
+      ],
+      "end": [
+        -0.438950651884079,
+        -0.011644453427288681,
+        -0.5069125816226006
+      ],
+      "source_mp4_uri": "s3://rldb/processed_v3/aria/2025-11-26-01-20-49-131000.mp4",
+      "license": "CC BY-SA 4.0",
+      "label": null,
+      "reviewer_note": null
+    },
+    {
+      "audit_index": 12,
+      "global_segment_index": 593,
+      "episode": "2025-11-26-01-21-16-837000",
+      "lab": "rl2",
+      "split": "train",
+      "start_frame": 5136,
+      "end_frame": 5158,
+      "duration_s": 0.7332244250000031,
+      "distance_m": 0.3283247911760931,
+      "dz_over_distance": 0.26930818016687996,
+      "lift_m": 0.06479522683939531,
+      "max_orientation_excursion_rad": 0.6252438509237148,
+      "operator": "liMUt-8vcABzgMW2",
+      "start": [
+        -0.07358588241040706,
+        -0.16060087606310844,
+        -0.7723787486553192
+      ],
+      "end": [
+        0.2135353595018387,
+        -0.3198445916175842,
+        -0.6839581966400147
+      ],
+      "source_mp4_uri": "s3://rldb/processed_v3/aria/2025-11-26-01-21-16-837000.mp4",
+      "license": "CC BY-SA 4.0",
+      "label": null,
+      "reviewer_note": null
+    },
+    {
+      "audit_index": 13,
+      "global_segment_index": 616,
+      "episode": "2025-11-26-01-21-31-251000",
+      "lab": "rl2",
+      "split": "train",
+      "start_frame": 2930,
+      "end_frame": 2948,
+      "duration_s": 0.5998654499999958,
+      "distance_m": 0.28221991142468533,
+      "dz_over_distance": 0.32948983619485367,
+      "lift_m": 0.056378806372555434,
+      "max_orientation_excursion_rad": 0.6674705694981193,
+      "operator": "liMUt-8vcABzgMW2",
+      "start": [
+        -0.2576033420860767,
+        0.05344684775918722,
+        -0.7385583370923996
+      ],
+      "end": [
+        -0.21076008230447768,
+        -0.22485835775732993,
+        -0.6455697447061539
+      ],
+      "source_mp4_uri": "s3://rldb/processed_v3/aria/2025-11-26-01-21-31-251000.mp4",
+      "license": "CC BY-SA 4.0",
+      "label": null,
+      "reviewer_note": null
+    },
+    {
+      "audit_index": 14,
+      "global_segment_index": 667,
+      "episode": "2025-11-26-01-21-45-632000",
+      "lab": "rl2",
+      "split": "train",
+      "start_frame": 3388,
+      "end_frame": 3418,
+      "duration_s": 0.9998412879999989,
+      "distance_m": 0.18589338231674316,
+      "dz_over_distance": 0.49644189797523863,
+      "lift_m": 0.1693201206345405,
+      "max_orientation_excursion_rad": 0.8813784868535112,
+      "operator": "liMUt-8vcABzgMW2",
+      "start": [
+        0.18912292569875716,
+        -0.21891191229224205,
+        -0.748170691728592
+      ],
+      "end": [
+        0.16330330744385718,
+        -0.40300345718860625,
+        -0.6558854281902313
+      ],
+      "source_mp4_uri": "s3://rldb/processed_v3/aria/2025-11-26-01-21-45-632000.mp4",
+      "license": "CC BY-SA 4.0",
+      "label": null,
+      "reviewer_note": null
+    },
+    {
+      "audit_index": 15,
+      "global_segment_index": 684,
+      "episode": "2025-11-26-01-21-55-345000",
+      "lab": "rl2",
+      "split": "train",
+      "start_frame": 1295,
+      "end_frame": 1320,
+      "duration_s": 0.8332007500000032,
+      "distance_m": 0.3254031410473283,
+      "dz_over_distance": 0.3610440580717354,
+      "lift_m": 0.16907400102338171,
+      "max_orientation_excursion_rad": 0.9916046117941538,
+      "operator": "liMUt-8vcABzgMW2",
+      "start": [
+        -0.027083760499954222,
+        -0.06058774534612894,
+        -0.48462979644536974
+      ],
+      "end": [
+        -0.0831794161349535,
+        -0.3811193063855171,
+        -0.36714492589235304
+      ],
+      "source_mp4_uri": "s3://rldb/processed_v3/aria/2025-11-26-01-21-55-345000.mp4",
+      "license": "CC BY-SA 4.0",
+      "label": null,
+      "reviewer_note": null
+    },
+    {
+      "audit_index": 16,
+      "global_segment_index": 702,
+      "episode": "2025-11-26-01-22-08-990000",
+      "lab": "rl2",
+      "split": "train",
+      "start_frame": 1237,
+      "end_frame": 1255,
+      "duration_s": 0.599895287999999,
+      "distance_m": 0.17806181466690793,
+      "dz_over_distance": 0.3972598878528975,
+      "lift_m": 0.04687402173399924,
+      "max_orientation_excursion_rad": 0.8168577915260157,
+      "operator": "liMUt-8vcABzgMW2",
+      "start": [
+        -0.2089405231177807,
+        0.07788706216961146,
+        -0.6890575975179672
+      ],
+      "end": [
+        -0.24928905740380286,
+        -0.09554305523633957,
+        -0.618320780992508
+      ],
+      "source_mp4_uri": "s3://rldb/processed_v3/aria/2025-11-26-01-22-08-990000.mp4",
+      "license": "CC BY-SA 4.0",
+      "label": null,
+      "reviewer_note": null
+    },
+    {
+      "audit_index": 17,
+      "global_segment_index": 765,
+      "episode": "2025-11-26-01-22-38-436000",
+      "lab": "rl2",
+      "split": "train",
+      "start_frame": 6422,
+      "end_frame": 6440,
+      "duration_s": 0.5999034999999822,
+      "distance_m": 0.31047503371072904,
+      "dz_over_distance": 0.2980143796882834,
+      "lift_m": 0.06599694524269112,
+      "max_orientation_excursion_rad": 0.9737322531626299,
+      "operator": "liMUt-8vcABzgMW2",
+      "start": [
+        -0.2580260194838047,
+        -0.009664958668872714,
+        -0.557778176665306
+      ],
+      "end": [
+        -0.5122460961341858,
+        0.1685677520930767,
+        -0.46525215208530424
+      ],
+      "source_mp4_uri": "s3://rldb/processed_v3/aria/2025-11-26-01-22-38-436000.mp4",
+      "license": "CC BY-SA 4.0",
+      "label": null,
+      "reviewer_note": null
+    },
+    {
+      "audit_index": 18,
+      "global_segment_index": 786,
+      "episode": "2025-11-26-01-22-52-539000",
+      "lab": "rl2",
+      "split": "train",
+      "start_frame": 4447,
+      "end_frame": 4465,
+      "duration_s": 0.599904338000016,
+      "distance_m": 0.2494187985765478,
+      "dz_over_distance": 0.4233684160216752,
+      "lift_m": 0.06494602506419234,
+      "max_orientation_excursion_rad": 0.46759672364681987,
+      "operator": "liMUt-8vcABzgMW2",
+      "start": [
+        -0.19243847578763962,
+        -0.11529936008155346,
+        -0.7580894440412521
+      ],
+      "end": [
+        -0.0923013124614954,
+        -0.3437337830662727,
+        -0.6524934023618698
+      ],
+      "source_mp4_uri": "s3://rldb/processed_v3/aria/2025-11-26-01-22-52-539000.mp4",
+      "license": "CC BY-SA 4.0",
+      "label": null,
+      "reviewer_note": null
+    },
+    {
+      "audit_index": 19,
+      "global_segment_index": 816,
+      "episode": "2025-11-26-01-23-05-318000",
+      "lab": "rl2",
+      "split": "train",
+      "start_frame": 2430,
+      "end_frame": 2447,
+      "duration_s": 0.5665820749999995,
+      "distance_m": 0.2786680568545557,
+      "dz_over_distance": 0.3306383839266954,
+      "lift_m": 0.07405568798925277,
+      "max_orientation_excursion_rad": 0.6737332615133766,
+      "operator": "liMUt-8vcABzgMW2",
+      "start": [
+        -0.11924507468938828,
+        0.10881388820707798,
+        -0.6961499482393265
+      ],
+      "end": [
+        -0.3390045389533043,
+        -0.06253856662660837,
+        -0.6040115922689437
+      ],
+      "source_mp4_uri": "s3://rldb/processed_v3/aria/2025-11-26-01-23-05-318000.mp4",
+      "license": "CC BY-SA 4.0",
+      "label": null,
+      "reviewer_note": null
+    },
+    {
+      "audit_index": 20,
+      "global_segment_index": 996,
+      "episode": "2025-12-17-19-19-34-815000",
+      "lab": "eth",
+      "split": "train",
+      "start_frame": 7734,
+      "end_frame": 7772,
+      "duration_s": 1.2664623000000006,
+      "distance_m": 0.41874079827135563,
+      "dz_over_distance": 0.27108798815570495,
+      "lift_m": 0.10494634424886129,
+      "max_orientation_excursion_rad": 0.561663935718267,
+      "operator": "ishxSoQCgN6NyjrQ",
+      "start": [
+        0.002691100165247917,
+        0.09449452385306359,
+        -0.577290627360344
+      ],
+      "end": [
+        -0.3650024175643921,
+        0.2948575273156166,
+        -0.4637750267982483
+      ],
+      "source_mp4_uri": "s3://rldb/processed_v3/aria/2025-12-17-19-19-34-815000.mp4",
+      "license": "CC BY-SA 4.0",
+      "label": null,
+      "reviewer_note": null
+    },
+    {
+      "audit_index": 21,
+      "global_segment_index": 863,
+      "episode": "2025-12-17-19-23-18-181000",
+      "lab": "eth",
+      "split": "train",
+      "start_frame": 0,
+      "end_frame": 45,
+      "duration_s": 1.499763412,
+      "distance_m": 0.22678715123584295,
+      "dz_over_distance": 0.04332110222107558,
+      "lift_m": 0.035177276579492656,
+      "max_orientation_excursion_rad": 0.7899379835002803,
+      "operator": "ishxSoQCgN6NyjrQ",
+      "start": [
+        0.12593440115451812,
+        0.19045174419879912,
+        -0.5838227808475495
+      ],
+      "end": [
+        -0.04919344037771225,
+        0.0463592354208231,
+        -0.573998111486435
+      ],
+      "source_mp4_uri": "s3://rldb/processed_v3/aria/2025-12-17-19-23-18-181000.mp4",
+      "license": "CC BY-SA 4.0",
+      "label": null,
+      "reviewer_note": null
+    },
+    {
+      "audit_index": 22,
+      "global_segment_index": 1005,
+      "episode": "2025-12-17-19-23-54-822000",
+      "lab": "eth",
+      "split": "train",
+      "start_frame": 7871,
+      "end_frame": 7891,
+      "duration_s": 0.6665577119999853,
+      "distance_m": 0.19746523502520788,
+      "dz_over_distance": -0.200998023795211,
+      "lift_m": 0.024651025059856113,
+      "max_orientation_excursion_rad": 1.0325239741270409,
+      "operator": "ishxSoQCgN6NyjrQ",
+      "start": [
+        -0.4092724084854126,
+        0.05880352407693863,
+        -0.4870517492294312
+      ],
+      "end": [
+        -0.22655423507094383,
+        0.13368067778646947,
+        -0.5267418712377548
+      ],
+      "source_mp4_uri": "s3://rldb/processed_v3/aria/2025-12-17-19-23-54-822000.mp4",
+      "license": "CC BY-SA 4.0",
+      "label": null,
+      "reviewer_note": null
+    },
+    {
+      "audit_index": 23,
+      "global_segment_index": 945,
+      "episode": "2025-12-17-19-28-15-875000",
+      "lab": "eth",
+      "split": "train",
+      "start_frame": 5819,
+      "end_frame": 5851,
+      "duration_s": 1.0664967870000055,
+      "distance_m": 0.443112646158603,
+      "dz_over_distance": 0.11009868269282606,
+      "lift_m": 0.10363124471443053,
+      "max_orientation_excursion_rad": 0.8632608007563989,
+      "operator": "ishxSoQCgN6NyjrQ",
+      "start": [
+        -0.11328682005405426,
+        -0.1987190991640091,
+        -0.5800589203834534
+      ],
+      "end": [
+        -0.40725172460079195,
+        0.1328430399298668,
+        -0.5312728017568589
+      ],
+      "source_mp4_uri": "s3://rldb/processed_v3/aria/2025-12-17-19-28-15-875000.mp4",
+      "license": "CC BY-SA 4.0",
+      "label": null,
+      "reviewer_note": null
+    },
+    {
+      "audit_index": 24,
+      "global_segment_index": 886,
+      "episode": "2025-12-17-19-33-29-510000",
+      "lab": "eth",
+      "split": "train",
+      "start_frame": 849,
+      "end_frame": 879,
+      "duration_s": 0.9998394130000001,
+      "distance_m": 0.3801993701046727,
+      "dz_over_distance": 0.06733337958252647,
+      "lift_m": 0.08774014177554668,
+      "max_orientation_excursion_rad": 0.7290494727905713,
+      "operator": "ishxSoQCgN6NyjrQ",
+      "start": [
+        -0.06383145190775394,
+        0.07539545204490423,
+        -0.56491819024086
+      ],
+      "end": [
+        -0.43651255667209626,
+        0.15063078403472902,
+        -0.5393180817365646
+      ],
+      "source_mp4_uri": "s3://rldb/processed_v3/aria/2025-12-17-19-33-29-510000.mp4",
+      "license": "CC BY-SA 4.0",
+      "label": null,
+      "reviewer_note": null
+    },
+    {
+      "audit_index": 25,
+      "global_segment_index": 1034,
+      "episode": "2025-12-17-19-34-14-369000",
+      "lab": "eth",
+      "split": "train",
+      "start_frame": 8723,
+      "end_frame": 8743,
+      "duration_s": 0.6665661250000312,
+      "distance_m": 0.16342599422564097,
+      "dz_over_distance": 0.24531019930005782,
+      "lift_m": 0.07888948651960936,
+      "max_orientation_excursion_rad": 0.9822537672930176,
+      "operator": "ishxSoQCgN6NyjrQ",
+      "start": [
+        -0.23274489343166352,
+        -0.12830691672861577,
+        -0.5185047924518585
+      ],
+      "end": [
+        -0.2541927218437195,
+        0.033705571200698614,
+        -0.47841472923755646
+      ],
+      "source_mp4_uri": "s3://rldb/processed_v3/aria/2025-12-17-19-34-14-369000.mp4",
+      "license": "CC BY-SA 4.0",
+      "label": null,
+      "reviewer_note": null
+    },
+    {
+      "audit_index": 26,
+      "global_segment_index": 912,
+      "episode": "2025-12-17-19-37-49-715000",
+      "lab": "eth",
+      "split": "train",
+      "start_frame": 3322,
+      "end_frame": 3368,
+      "duration_s": 1.5330905750000028,
+      "distance_m": 0.585134052704915,
+      "dz_over_distance": 0.17762622395977093,
+      "lift_m": 0.06528521889749533,
+      "max_orientation_excursion_rad": 0.9424784549377246,
+      "operator": "ishxSoQCgN6NyjrQ",
+      "start": [
+        0.14458229541778564,
+        0.2271407000720501,
+        -0.5710516899824143
+      ],
+      "end": [
+        -0.39369582533836367,
+        -0.0022901704534888266,
+        -0.46711653769016265
+      ],
+      "source_mp4_uri": "s3://rldb/processed_v3/aria/2025-12-17-19-37-49-715000.mp4",
+      "license": "CC BY-SA 4.0",
+      "label": null,
+      "reviewer_note": null
+    },
+    {
+      "audit_index": 27,
+      "global_segment_index": 949,
+      "episode": "2025-12-17-19-38-18-965000",
+      "lab": "eth",
+      "split": "train",
+      "start_frame": 538,
+      "end_frame": 553,
+      "duration_s": 0.49992717499999983,
+      "distance_m": 0.28016803516308,
+      "dz_over_distance": 0.09959848134082956,
+      "lift_m": 0.04867252451872106,
+      "max_orientation_excursion_rad": 0.5930480526528907,
+      "operator": "ishxSoQCgN6NyjrQ",
+      "start": [
+        0.1316092237830162,
+        0.20265764966607094,
+        -0.5659947350621224
+      ],
+      "end": [
+        -0.007832667045295238,
+        -0.040344586968421935,
+        -0.5380904242396355
+      ],
+      "source_mp4_uri": "s3://rldb/processed_v3/aria/2025-12-17-19-38-18-965000.mp4",
+      "license": "CC BY-SA 4.0",
+      "label": null,
+      "reviewer_note": null
+    },
+    {
+      "audit_index": 28,
+      "global_segment_index": 1038,
+      "episode": "2025-12-17-19-43-17-844000",
+      "lab": "eth",
+      "split": "train",
+      "start_frame": 1276,
+      "end_frame": 1338,
+      "duration_s": 2.0663361630000026,
+      "distance_m": 0.46624205546837777,
+      "dz_over_distance": 0.23951247280832075,
+      "lift_m": 0.17269509424223867,
+      "max_orientation_excursion_rad": 0.9695053561620982,
+      "operator": "ishxSoQCgN6NyjrQ",
+      "start": [
+        0.023327961657196285,
+        0.1571169700473547,
+        -0.5741557508707047
+      ],
+      "end": [
+        -0.3834075927734375,
+        -0.07080372460186482,
+        -0.4624849632382393
+      ],
+      "source_mp4_uri": "s3://rldb/processed_v3/aria/2025-12-17-19-43-17-844000.mp4",
+      "license": "CC BY-SA 4.0",
+      "label": null,
+      "reviewer_note": null
+    },
+    {
+      "audit_index": 29,
+      "global_segment_index": 918,
+      "episode": "2025-12-17-19-46-46-382000",
+      "lab": "eth",
+      "split": "train",
+      "start_frame": 6372,
+      "end_frame": 6382,
+      "duration_s": 0.33327837500002033,
+      "distance_m": 0.2131172744683892,
+      "dz_over_distance": 0.3386353303991706,
+      "lift_m": 0.04029855166603158,
+      "max_orientation_excursion_rad": 1.0231481298925966,
+      "operator": "ishxSoQCgN6NyjrQ",
+      "start": [
+        0.04343440737575292,
+        0.20904398560523987,
+        -0.5612897872924805
+      ],
+      "end": [
+        -0.11385094337165355,
+        0.06523754931986332,
+        -0.48912074863910676
+      ],
+      "source_mp4_uri": "s3://rldb/processed_v3/aria/2025-12-17-19-46-46-382000.mp4",
+      "license": "CC BY-SA 4.0",
+      "label": null,
+      "reviewer_note": null
+    },
+    {
+      "audit_index": 30,
+      "global_segment_index": 923,
+      "episode": "2025-12-17-19-51-37-851000",
+      "lab": "eth",
+      "split": "train",
+      "start_frame": 4268,
+      "end_frame": 4300,
+      "duration_s": 1.0664930869999978,
+      "distance_m": 0.2874728479174587,
+      "dz_over_distance": 0.3751025299069605,
+      "lift_m": 0.1456835727643697,
+      "max_orientation_excursion_rad": 1.0178133307468846,
+      "operator": "ishxSoQCgN6NyjrQ",
+      "start": [
+        -0.09433009885251523,
+        -0.1352690402418375,
+        -0.3198763906955719
+      ],
+      "end": [
+        -0.36183207780122756,
+        -0.029991646902635692,
+        -0.21204459816217422
+      ],
+      "source_mp4_uri": "s3://rldb/processed_v3/aria/2025-12-17-19-51-37-851000.mp4",
+      "license": "CC BY-SA 4.0",
+      "label": null,
+      "reviewer_note": null
+    },
+    {
+      "audit_index": 31,
+      "global_segment_index": 934,
+      "episode": "2026-01-06-21-15-59-277000",
+      "lab": "eth",
+      "split": "train",
+      "start_frame": 5340,
+      "end_frame": 5363,
+      "duration_s": 0.7665432130000056,
+      "distance_m": 0.2421942279603795,
+      "dz_over_distance": 0.1466967530754063,
+      "lift_m": 0.1080899308927945,
+      "max_orientation_excursion_rad": 0.9062526051450833,
+      "operator": "PXCEaWVL6EKTW99V",
+      "start": [
+        -0.2535935677587986,
+        0.024622512701898813,
+        -0.6019962310791016
+      ],
+      "end": [
+        -0.3406875029206276,
+        0.2506151907145977,
+        -0.5664671242237092
+      ],
+      "source_mp4_uri": "s3://rldb/processed_v3/aria/2026-01-06-21-15-59-277000.mp4",
+      "license": "CC BY-SA 4.0",
+      "label": null,
+      "reviewer_note": null
+    }
+  ]
+}

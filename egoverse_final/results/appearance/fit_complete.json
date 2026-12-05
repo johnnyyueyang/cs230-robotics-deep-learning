@@ -1,0 +1,63 @@
+{
+  "runs": [
+    {
+      "seed": 0,
+      "selected_epoch": 34,
+      "clean_training": {
+        "mean_mm": 5.550523140553989,
+        "median_mm": 4.897534050746335,
+        "p90_mm": 9.891899289402756,
+        "max_mm": 31.50139448975812
+      },
+      "clean_validation": {
+        "mean_mm": 5.380848683398199,
+        "median_mm": 4.800663507326815,
+        "p90_mm": 9.83570655688545,
+        "max_mm": 20.233677884403868
+      },
+      "seconds": 13.17244500014931,
+      "checkpoint_sha256": "9579714234b73c8bb5bd6e2be8164d5cfe475be06619e32fd2ac1e4a04b0c746"
+    },
+    {
+      "seed": 1,
+      "selected_epoch": 39,
+      "clean_training": {
+        "mean_mm": 5.0832237084669805,
+        "median_mm": 4.435402433351635,
+        "p90_mm": 9.053783530683765,
+        "max_mm": 24.557942003704497
+      },
+      "clean_validation": {
+        "mean_mm": 4.8531444126076435,
+        "median_mm": 4.457380524584039,
+        "p90_mm": 8.566366834754646,
+        "max_mm": 14.661854114024173
+      },
+      "seconds": 13.227386299986392,
+      "checkpoint_sha256": "93737d400a4fbdf18a185339285df305ccfdb73cd6c017213db8342df3a1703e"
+    },
+    {
+      "seed": 2,
+      "selected_epoch": 38,
+      "clean_training": {
+        "mean_mm": 4.478123915594283,
+        "median_mm": 3.842676483815201,
+        "p90_mm": 8.229776161925477,
+        "max_mm": 24.967888894987833
+      },
+      "clean_validation": {
+        "mean_mm": 4.4816438293970915,
+        "median_mm": 3.9388269191446064,
+        "p90_mm": 8.52717030571889,
+        "max_mm": 20.31667267466386
+      },
+      "seconds": 12.725749199977145,
+      "checkpoint_sha256": "84463da18dddaf20b9d46c37906c2bd19d10de1fab9a44ef8f8486fa2e816e61"
+    }
+  ],
+  "total_fit_seconds": 58.624708799878135,
+  "device": "cuda",
+  "peak_torch_allocated_bytes": 81468928,
+  "protocol_sha256": "5189c88e23c7b0cbf28e240787b4abddfc27d16a0bbc6bfd493626cbf1bcb136",
+  "geometry_control_sha256": "875ffe01ce701987efe4e70941ced77af351bf2bc04b6c4969966ac852850f68"
+}

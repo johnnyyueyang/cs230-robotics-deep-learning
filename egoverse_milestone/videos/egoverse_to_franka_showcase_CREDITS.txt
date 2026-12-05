@@ -1,0 +1,29 @@
+EgoVerse to Franka: training examples, success, and failure
+
+Human footage: EgoVerse consortium, RL2 and ETH recordings.
+Dataset: https://egoverse.ai/
+Paper: https://arxiv.org/abs/2604.07607
+Source license: Creative Commons Attribution-ShareAlike 4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+The adapted human-footage excerpts are shared under the same license.
+
+RL2 recording 2025-11-26-01-22-23-656000, accepted training segment 721.
+Original excerpt: 15.400-16.600 seconds of the processed video.
+ETH recording 2025-12-17-19-51-57-805000, accepted training segment 966.
+Original excerpt: 186.066667-187.933333 seconds of the processed video.
+Edits: excerpts, half-speed playback, resizing, a short label, and silent audio.
+These recordings supplied tracked hand-motion training targets. RGB footage
+illustrates the recordings; the trained model did not take RGB as input.
+
+Robot footage: Isaac Sim 4.5, NVIDIA Franka asset, endpoint_bc_seed0 model.
+Success: frozen benchmark scene 0. Failure: frozen benchmark scene 9, missed grasp.
+Both recorded physical traces exactly match the corresponding benchmark trials.
+Robot footage plays at original speed with a 0.75-second final-frame hold.
+Only transport is learned. Approach, grasp, release, orientation, and IK are
+engineered, and the simulator supplies task endpoints. No additional test result
+or fabricated failure was added to the benchmark.
+
+Edit and verification: Yue Yang's EgoVerse-to-Franka milestone project.
+Full clip provenance and hashes: ../results/video_showcase/
+Isaac capture verification: ../results/isaac_showcase/verification.json
+Rebuild: python src/build_showcase_video.py

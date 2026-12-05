@@ -1,0 +1,9 @@
+{
+  "family_selected_by_validation": "prefix_mlp",
+  "seed": 0,
+  "checkpoint": "checkpoints\\learning\\wang\\prefix_mlp_seed0.npz",
+  "sha256": "4bafbb23cdf4bf760df9e296b327e16356a84048ca7927cade96431cd653bd0f",
+  "selection": "Family minimizes mean validation MSE across three seeds; seed0 prespecified. No test or simulator outcome selects deployment.",
+  "interface": "src/learning/predict.py:predict_remaining",
+  "observed_prefix_fraction": 0.5
+}
