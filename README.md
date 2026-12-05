@@ -1,3 +1,7 @@
+[![EgoVerse training examples, followed by robot success and failure. Click to watch the full-resolution video.](egoverse_final/media/readme_demo.gif)](egoverse_final/media/final_demo.mp4)
+
+[Watch the full-resolution video](egoverse_final/media/final_demo.mp4) · [Video credits](egoverse_final/media/CREDITS.txt)
+
 # What helps a robot place an object when its destination moves?
 
 This Stanford CS230 project tests how much a robot gains from observing the first half of a human movement and from locating a moved bin with a camera. We learn transport motion from EgoVerse hand tracks. We then test the learned motion and camera-based goal updates in a contact simulation of a Franka robot arm.
@@ -17,6 +21,6 @@ The method compares two neural motion architectures with a straight path from th
 
 [EgoVerse dataset and paper](https://egoverse.ai/)
 
-The revised paper is in [egoverse_final/report/main.pdf](egoverse_final/report/main.pdf). Its main text uses five pages of the supplied CS230 template. The [Overleaf archive](egoverse_final_overleaf.zip) includes the exact style and the figures. The [supplementary video](egoverse_final/media/final_demo.mp4) begins with actual human training footage, then shows paired robot outcomes.
+The revised paper is in [egoverse_final/report/main.pdf](egoverse_final/report/main.pdf). Its main text uses five pages of the supplied CS230 template. The [Overleaf archive](egoverse_final_overleaf.zip) includes the exact style and the figures. The [supplementary video](egoverse_final/media/final_demo.mp4) begins with actual human training footage, then shows the final model's success and failure. The looping preview above preserves the full 28.5-second sequence at reduced resolution.
 
 Explore [motion learning](egoverse_final/src/learning), [camera estimation](egoverse_final/src/vision), and [Isaac simulation](egoverse_final/src/sim). The complete result comparisons are indexed in [the study guide](egoverse_final/README.md).

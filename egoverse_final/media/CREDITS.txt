@@ -24,3 +24,5 @@ The revised camera model uses corrected calibration data and broad color augment
 The motion model was trained on EgoVerse. Approach, grasp and release remain programmed. Contact physics determines the cube motion.
 The main movie uses predesignated scene zero for success and the lowest-numbered failed scene for the same deployed system. The separate paired comparison uses scene zero with an updated goal versus the frozen old goal.
 Robot clips play at simulation speed with a short final hold. Replays add no independent evaluation scenes. The sidecar metadata retain source hashes and decoded frame counts.
+
+README preview: readme_demo.gif is a looping adaptation of the complete final_demo.mp4, reduced to 480 by 360 pixels and 10 frames per second with a GIF color palette. It preserves the full 28.5-second sequence and captions. The adapted human footage retains the Creative Commons Attribution-ShareAlike 4.0 license stated above. readme_preview.json records the source hash and conversion details.

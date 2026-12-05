@@ -1,0 +1,16 @@
+{
+  "source": "final_demo.mp4",
+  "source_sha256": "2cb55a1441c94e6f93a7b2e79937424656406fbf5f0269e5aa14c4767e242f87",
+  "preview": "readme_demo.gif",
+  "preview_sha256": "56cb01e55890f640440285dd4bae9ea6d753bc8baa82a8c496df79689b218b67",
+  "bytes": 8177143,
+  "resolution": [
+    480,
+    360
+  ],
+  "frames": 285,
+  "duration_seconds": 28.5,
+  "loop": "infinite",
+  "adaptation": "Full original sequence and timing preserved; downsampled to 480px width and 10 frames per second, with GIF palette quantization. No added captions or scene edits.",
+  "credits": "CREDITS.txt"
+}
