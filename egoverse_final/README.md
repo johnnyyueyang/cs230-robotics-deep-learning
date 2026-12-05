@@ -78,9 +78,3 @@ The earlier live trial used scene zero of the earlier scene cohort. It captured 
 The appearance study holds the camera geometry and controller fixed. It changes the rendered image after capture. The primary comparisons cover a warmer and dimmer view, a global hue rotation and lower saturation. The hue condition also feeds the physical controller. To reproduce the entire experiment in a separate directory, use `python src/vision/reproduce_appearance.py ACTION --output results/appearance_reproduced` with these actions in order: `freeze`, `fit`, `freeze-physics`, `evaluate`, `verify`, `export`. This creates a fresh protocol with platform-native paths and preserves the delivered results. The captured post-move inputs and rendering metadata are included.
 
 The benchmark fixes camera pose, object type and task phase. It measures a component of human-to-robot transfer in simulation. See `data/LICENSES.txt` for data attribution and reuse.
-
-## Renderer check
-
-The earlier camera study used calibration images rendered after setting joint positions. The arm barely changed its visible pose. A separate paired diagnostic reused the exact bin centers and requested poses, then commanded the joints and advanced two physics steps before capture. The arm moved visibly. On 60 matched validation images, mean error of the original seed-zero detector rose from 2.49 to 12.62 mm. The broadly augmented detector rose from 5.91 to 54.56 mm. The classical cyan detector rose from 2.78 to 4.10 mm. That earlier benchmark retains its original weights; the corrected-data study above trains separate models.
-
-To rerun the diagnostic in Isaac Sim, use `src/vision/collect_images.py --pose-steps 2 --train 60 --val 60 --output results/vision_pose_diagnostic_new`. Evaluate the frozen estimators with `python src/vision/diagnose_articulation.py --advanced results/vision_pose_diagnostic_new`. The side-by-side images and exact coordinates are in `results/vision_pose_diagnostic`.
