@@ -1,0 +1,47 @@
+{
+  "shards": {
+    "vision_train.000": "d011fda4d1053ee5137f87b56713f6de0a92c4aa5eb10f1280975c3e868ad330",
+    "vision_train.001": "c3880a1c8d7d998754f02cc3b043e74f030edd340618493ca917c3b7b2da35f1",
+    "vision_train.002": "53d16e085f203af7d5e1baec64a90d4e31264fbb3ce42b6fe52a318900058c8e",
+    "vision_train.003": "7208d1efeb80dfaa3330b19ae3fae2b15e26bcd8f8f378931dd3672dec266d48",
+    "vision_val.000": "ff2bf24d4310b3016f5f81fff3f0d000a72f0c9ff6f21fed8cad7a6c7a047364",
+    "corrected_train.000": "a03de1a2f651ee7842b1e03b1fb2af0944d00b394dc839c42b3f5a4786cf2973",
+    "corrected_train.001": "f27cb1e2265a479768a2c65d94de8de9f6d8d4035f39495aa860e2a9309181c6",
+    "corrected_train.002": "d3d4f6ff722a26453f6f2235a008a5189770fd27287f7288db44af89c78a7bdb",
+    "corrected_train.003": "a50af9e101091236d2ac52ca856ab5af2594b33485b5936270ecd86d44307953",
+    "corrected_train.004": "5bd3569ff1f8a167799d9615413403b22a782c74b49fd76cd11c0efe8d682d6d",
+    "corrected_train.005": "a2c6ba1002e0683ff5f478397475185edfaff006203e2ca07bfaa97a26aed405",
+    "corrected_train.006": "0d235d9b3c2b43fc664eb34ca462e12f86176b2063a94581fc16571ccc28ee61",
+    "corrected_train.007": "842f84f16022425f34f53d0ec44c72d61b05667d67ba7c4c6e5266aef8a03eb2",
+    "corrected_val.000": "60a3393ce088b3c1755f2074d8394310dd32842777b893445c0c9cf450f933f9",
+    "corrected_val.001": "180dda9cc2820cbb69ca2934decb94c73edd5a805aa13b00fc27ea37b0331f19"
+  },
+  "archives": {
+    "train": "8b9991dd8a197c69e53d6cbe0c8d1ed627fe55d314623de368457f965f923afd",
+    "val": "ff2bf24d4310b3016f5f81fff3f0d000a72f0c9ff6f21fed8cad7a6c7a047364"
+  },
+  "additional_archives": [
+    {
+      "path": "egoverse_final/data/vision_corrected/train.npz",
+      "sha256": "60c55ff1d8ad2d17ce5f56eb8c9beb9a66ed14cc26dbbf12b71f06ce91ab657b",
+      "shards": [
+        "corrected_train.000",
+        "corrected_train.001",
+        "corrected_train.002",
+        "corrected_train.003",
+        "corrected_train.004",
+        "corrected_train.005",
+        "corrected_train.006",
+        "corrected_train.007"
+      ]
+    },
+    {
+      "path": "egoverse_final/data/vision_corrected/val.npz",
+      "sha256": "d75ddbfbcb32972ed9737a84dbc65469df1351b7fa7d514f2cc9aab3deb9d9ce",
+      "shards": [
+        "corrected_val.000",
+        "corrected_val.001"
+      ]
+    }
+  ]
+}
