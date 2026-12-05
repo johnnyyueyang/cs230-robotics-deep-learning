@@ -1,0 +1,14 @@
+{
+  "source_frames": [
+    {
+      "path": "results\\sim\\corrected_video\\corrected4800_broad_clean\\vision_smooth\\trial_000_frame_2500.png",
+      "sha256": "603265eab178dc0894ec7088a519a6ddc3a2a0bca9283cae0dfd874e2dda37bd"
+    },
+    {
+      "path": "results\\sim\\corrected_video\\corrected4800_broad_clean\\vision_smooth\\trial_001_frame_2500.png",
+      "sha256": "3077bde9cb5d3ac60f056be4ec297681fe13bd75fd15aeb79ccf1a06e754dd73"
+    }
+  ],
+  "editing": "Unmodified simulation views paired with labels outside the images; no scene content edited.",
+  "same_deployed_model": true
+}

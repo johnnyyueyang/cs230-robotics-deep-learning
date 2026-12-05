@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "scope": "Selected offline benchmark replays with frozen image predictions; not live inference and not additional independent trials. Scene0 predesignated before results.",
+  "results": [
+    {
+      "trial_id": 0,
+      "method": "frozen",
+      "reference_group": "oracle",
+      "checks": {
+        "all250_physical_trace_rows_exact": true,
+        "all481_measured_prefix_samples_exact": true,
+        "all960_transport_targets_exact": true,
+        "input_hash_same": true,
+        "predictions_hash_same": true,
+        "outcome_same": true,
+        "render_advances_zero_physics_time": true,
+        "video_250frames_at24fps": true,
+        "frozen_source_hash_matches": true
+      },
+      "success": false,
+      "destination_error_m": 0.1532429853431318,
+      "video": "outputs\\egoverse_final\\results\\sim\\corrected_video\\frozen\\frozen\\trial_000.mp4",
+      "video_sha256": "01e98c5d102db72f703ef1278efbb8410b8f15e300d5b6d4b678ae31076356c1"
+    }
+  ]
+}

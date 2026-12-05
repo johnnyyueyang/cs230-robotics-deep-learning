@@ -164,7 +164,7 @@
     }
   },
   "robot": {
-    "snapshot_utc": "2026-12-05T06:40:13.257866+00:00",
+    "snapshot_utc": "2026-12-05T07:44:46.581930+00:00",
     "method_completion_and_stats": {
       "abrupt_switch": {
         "completed_results": 60,
@@ -2033,7 +2033,7 @@
     }
   },
   "review_source_sha256": "70d326aa173e511dfce05fe0ffbef9de6f7600c25a3c0d0987c6f540807c0595",
-  "reviewed_report_sha256": "65d6737afb112775ca39c251057ef00bff0632400703499eb609b0c74396eabd",
+  "reviewed_report_sha256": "1c4306c0b1252338dd589515c6925a049edd51ac2eaab79c07faff11a145d6a0",
   "paired_renderer_diagnostic": {
     "artifact_sha256": "9c2cfc005cf4a0dbbd0c793266b0c04f5095b2c88aae09fe8ae34c59b0d084f2",
     "evidence": {

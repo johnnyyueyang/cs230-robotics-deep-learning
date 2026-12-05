@@ -1,0 +1,17 @@
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{lrr}
+\toprule
+Controller / camera training & Success / 60 & Mean placement error (mm) \\
+\midrule
+Frozen goal & 16 & 140.0 \\
+Supplied updated goal & 57 & 30.1 \\
+Static 1,200 / mild & 57 & 35.2 \\
+Corrected 4,800 / mild & 57 & 34.1 \\
+Static 1,200 / broad & 46 & 82.2 \\
+Corrected 4,800 / broad & 57 & 29.9 \\
+\bottomrule
+\end{tabular}
+\caption{Fresh Isaac Sim trials. Mean placement error includes every trial. Camera rows use the same learned carrier and smooth update, with seed zero fixed before evaluation.}
+\label{tab:fresh_robot}
+\end{table}

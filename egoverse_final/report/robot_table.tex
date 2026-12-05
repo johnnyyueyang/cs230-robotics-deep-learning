@@ -1,0 +1,23 @@
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{llrr}
+\toprule
+Method & Goal source & Success & Mean error (mm) \\
+\midrule
+Frozen path & Original & 18/60 & 124.5 \\
+Abrupt update & Supplied & 56/60 & 24.6 \\
+Smooth correction & Supplied & 59/60 & 15.7 \\
+Connected line & Supplied & 59/60 & 15.2 \\
+Mean residual & Supplied & 59/60 & 16.2 \\
+Prefix MLP & Supplied & 59/60 & 15.7 \\
+Smooth + heatmap & Image & 59/60 & 17.0 \\
+Prefix MLP + heatmap & Image & 59/60 & 17.4 \\
+Smooth + cyan & Image & 59/60 & 16.7 \\
+\midrule
+Nominal, no goal movement & Original & 59/60 & 14.2 \\
+\bottomrule
+\end{tabular}
+\caption{New Isaac Sim evaluation on 60 paired scenes. Mean final placement error includes every failed trial. Each learned model uses fixed seed zero. The nominal reference has no bin movement and is a separate condition.}
+\label{tab:robot}
+\end{table}

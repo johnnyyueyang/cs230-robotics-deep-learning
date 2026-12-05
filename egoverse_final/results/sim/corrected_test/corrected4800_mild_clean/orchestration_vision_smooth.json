@@ -1,0 +1,110 @@
+{
+  "methods": [
+    "vision_smooth"
+  ],
+  "workers": 3,
+  "started_at_local": "2026-12-04T23:38:28.093343-08:00",
+  "worker_results": [
+    {
+      "methods": [
+        "vision_smooth"
+      ],
+      "trial_ids": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "exit_code": 0,
+      "wall_seconds": 213.45189879997633,
+      "start_offset_seconds": 2.0233767000027,
+      "end_offset_seconds": 215.47527879988775,
+      "folder": "C:\\Users\\RAD 206\\Documents\\Codex\\2026-11-11\\bel\\outputs\\egoverse_final\\results\\sim\\corrected_test\\_shards_corrected4800_mild_clean\\shard_2"
+    },
+    {
+      "methods": [
+        "vision_smooth"
+      ],
+      "trial_ids": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "exit_code": 0,
+      "wall_seconds": 213.72520039998926,
+      "start_offset_seconds": 2.023198700044304,
+      "end_offset_seconds": 215.7484003000427,
+      "folder": "C:\\Users\\RAD 206\\Documents\\Codex\\2026-11-11\\bel\\outputs\\egoverse_final\\results\\sim\\corrected_test\\_shards_corrected4800_mild_clean\\shard_1"
+    },
+    {
+      "methods": [
+        "vision_smooth"
+      ],
+      "trial_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "exit_code": 0,
+      "wall_seconds": 213.96447469992563,
+      "start_offset_seconds": 2.022631400031969,
+      "end_offset_seconds": 215.98710719984956,
+      "folder": "C:\\Users\\RAD 206\\Documents\\Codex\\2026-11-11\\bel\\outputs\\egoverse_final\\results\\sim\\corrected_test\\_shards_corrected4800_mild_clean\\shard_0"
+    }
+  ],
+  "status": "complete",
+  "scheduler": "Three disjoint20-scene apps, frozen simulator/controller unchanged. Waited for earlier cohorts to exit. Exactly60retained trials, no duplicates.",
+  "finished_at_local": "2026-12-04T23:42:06.008850-08:00",
+  "experiment_wall_seconds": 217.91602599993348,
+  "merged_unique_trial_count": 60
+}

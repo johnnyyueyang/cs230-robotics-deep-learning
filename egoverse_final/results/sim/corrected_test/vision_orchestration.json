@@ -1,0 +1,43 @@
+{
+  "started_at_local": "2026-12-04T23:29:04.344580-08:00",
+  "workers": 3,
+  "conditions": [
+    "corrected4800_broad_clean",
+    "static_broad_clean",
+    "static_mild_clean",
+    "corrected4800_mild_clean"
+  ],
+  "worker_results": [
+    {
+      "condition": "static_broad_clean",
+      "exit_code": 0,
+      "wall_seconds": 563.5302942998242,
+      "start_offset_seconds": 0.0007937001064419746,
+      "end_offset_seconds": 563.5310913000721
+    },
+    {
+      "condition": "static_mild_clean",
+      "exit_code": 0,
+      "wall_seconds": 563.7430825000629,
+      "start_offset_seconds": 0.0009834000375121832,
+      "end_offset_seconds": 563.7440669999924
+    },
+    {
+      "condition": "corrected4800_broad_clean",
+      "exit_code": 0,
+      "wall_seconds": 565.4251632001251,
+      "start_offset_seconds": 0.0006085999775677919,
+      "end_offset_seconds": 565.4257726001088
+    },
+    {
+      "condition": "corrected4800_mild_clean",
+      "exit_code": 0,
+      "wall_seconds": 218.150222199969,
+      "start_offset_seconds": 563.5311940000392,
+      "end_offset_seconds": 781.6814194000326
+    }
+  ],
+  "status": "complete",
+  "finished_at_local": "2026-12-04T23:42:06.026849-08:00",
+  "wall_seconds": 781.6824028999545
+}

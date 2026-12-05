@@ -1,0 +1,10 @@
+{
+  "method": "frozen",
+  "num_trials": 60,
+  "num_success": 16,
+  "num_inside_bin": 16,
+  "success_rate": 0.26666666666666666,
+  "mean_destination_error_m": 0.13997719130872519,
+  "mean_transport_tcp_rmse_m": 0.013420559851148187,
+  "rollout_wall_seconds": 490.15132689941674
+}

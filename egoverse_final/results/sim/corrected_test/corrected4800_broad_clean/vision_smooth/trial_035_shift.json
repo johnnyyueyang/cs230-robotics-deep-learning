@@ -1,0 +1,30 @@
+{
+  "event_global_time_s": 5.8,
+  "event_transport_time_s": 2.0,
+  "cube_xyz_at_event": [
+    0.3841257095336914,
+    -0.29250985383987427,
+    0.019999973475933075
+  ],
+  "tcp_xyz_at_event": [
+    0.42846380638928283,
+    0.011600322606506841,
+    0.12128909665803364
+  ],
+  "actual_goal_xyz": [
+    0.36231593042612076,
+    0.17436618357896805,
+    0.10000000149011612
+  ],
+  "perceived_goal_xyz": [
+    0.3577176162034904,
+    0.1703024772035544,
+    0.10000000149011612
+  ],
+  "cube_bin_aabb_clearance_m": 0.3131504663686763,
+  "command_jump_at_event_m": 0.0005785505235595561,
+  "target_velocity_jump_m_s": 0.001543154102458158,
+  "replan_seconds": 0.01618639985099435,
+  "causal_observation_max_phase": 0.5,
+  "causal_observation_count": 481
+}

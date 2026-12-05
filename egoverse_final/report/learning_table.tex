@@ -1,0 +1,17 @@
+\begin{table}[ht]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrrrrrr}
+\toprule
+Test lab & Records & Line & Mean & Last ridge & Prefix ridge & Neighbors & MLP & GRU \\
+\midrule
+Wang & 15 & 4.36 & 4.69 & 4.66 & 4.64 & 4.77 & 4.53 & 4.61 \\
+Song & 16 & 4.01 & 4.14 & 3.94 & 3.93 & 4.13 & 3.94 & 4.02 \\
+ETH & 19 & 5.45 & 4.19 & 3.67 & 3.81 & 4.63 & 4.77 & 3.94 \\
+RL2 & 30 & 3.60 & 2.47 & 2.25 & 2.29 & 2.30 & 2.63 & 2.73 \\
+\bottomrule
+\end{tabular}
+\caption{Future trajectory RMSE in centimeters at a 50\% prefix, evaluated over phases 0.51--0.99. Each test laboratory is held out from that fold\textquotesingle s fitting. Neural seeds are averaged within recording before aggregation. The folds overlap in training data and are not independent replications.}
+\label{tab:all_labs}
+\end{table}

@@ -1,0 +1,23 @@
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{lrrr}
+\toprule
+Method & Command jump (mm) & Velocity jump (m/s) & Peak acceleration (m/s$^2$) \\
+\midrule
+Frozen path & 0.60 & 0.00 & 156.0 \\
+Abrupt update & 120.12 & 28.80 & 292.3 \\
+Smooth correction & 0.60 & 0.00 & 178.7 \\
+Connected line & 16.93 & 4.20 & 167.0 \\
+Mean residual & 16.93 & 4.20 & 160.1 \\
+Prefix MLP & 16.93 & 4.20 & 194.6 \\
+Smooth + heatmap & 0.60 & 0.00 & 181.9 \\
+Prefix MLP + heatmap & 16.93 & 4.20 & 204.7 \\
+Smooth + cyan & 0.60 & 0.00 & 186.1 \\
+\midrule
+Nominal, no goal movement & 0.60 & 0.00 & 156.0 \\
+\bottomrule
+\end{tabular}
+\caption{Event command continuity and physical response, averaged over the same 60 scenes. Command jump is the change between consecutive target samples. Velocity jump is the change in commanded velocity, not acceleration. Peak acceleration uses measured gripper positions over the whole transport.}
+\label{tab:continuity}
+\end{table}

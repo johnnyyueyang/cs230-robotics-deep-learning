@@ -1,0 +1,61 @@
+% Verified primary 1,520-update study. Physical rows are updated when complete.
+\newcommand{\VisionAbstractResults}{At equal image count, this correction reduces clean bin-localization error from 87.8 to 5.1\,mm under broad color augmentation. Expanding to 4,800 images lowers it to 4.1\,mm and retains 4.1\,mm error after a fixed hue change. With corrected, expanded images and broad augmentation, the robot succeeds in 57/60 fresh trials versus 46/60 with static images.}
+\newcommand{\VisionIntroductionResults}{Correcting visual coverage produces a much larger localization gain than increasing the corrected dataset fourfold. A hue change still defeats models trained with mild color gains, showing that pose coverage and appearance variation solve different problems.}
+\newcommand{\VisionLearningResults}{
+At the same 1,200-image count, correcting collection reduces clean error from 9.74 to 3.77\,mm with mild augmentation and from 87.75 to 5.08\,mm with broad augmentation. The latter paired reduction is 82.68\,mm (95\% CI $[69.87,95.30]$). Adding images then yields 3.64 and 4.10\,mm, respectively. The broad-model size gain is only 0.97\,mm ($[0.53,1.43]$). Thus the dominant improvement comes from fixing coverage, not simply collecting four times as many images.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\linewidth]{figures/corrected_learning.pdf}
+\caption{Corrected visual training. Left and center show full clean training and validation error at identical updates, with logarithmic vertical scales. Shading spans three seeds. Right shows fresh-scene clean error and scene-bootstrap intervals. Equal-size static and corrected sets share scheduled targets.}
+\label{fig:visual_learning}
+\end{figure}
+Figure~\ref{fig:visual_learning} distinguishes a coverage gap from late overfitting. With broad augmentation, static-image training error is 6.93\,mm but corrected-validation error is 93.84\,mm. The corrected 4,800-image model reaches 6.19 and 5.62\,mm. Its two sets now share visible pose variation. Two seeds still improved by over 10\% late in training, triggering a predefined longer-budget check. A new time limit cancelled that extension before fresh-test access. All fits retain the same 1,520-update checkpoint-selection budget, so convergence is not established.
+
+Corrected coverage alone does not provide color robustness. After the fixed $120^\circ$ hue change, corrected mild models still average about 2\,m error, whereas corrected broad models average 4.11\,mm. Under dimming and desaturation, the latter give 5.74 and 4.98\,mm. A cyan segmentation control matches clean accuracy (4.07\,mm) but fails under these shifts. A saturation-based geometric control gives 26.23\,mm under the hue change. These are pixel transformations at a fixed camera, not evidence of real-world lighting transfer. Appendix~\ref{sec:visual_full} reports all conditions, with per-seed outputs retained in the release.
+}
+\newcommand{\VisionPhysicalResults}{
+\input{fresh_robot_table.tex}
+Table~\ref{tab:fresh_robot} tests six conditions on sixty new paired scenes. Success requires lifting and stable placement in the moved bin. The frozen path succeeds in 16/60 trials, compared with 57/60 when the new goal is supplied. Corrected, expanded broad-augmentation data recover eleven placements lost by static broad training, reaching the same 57/60 count. Mean placement error falls from 82.17 to 29.94\,mm, a paired reduction of 52.22\,mm (95\% CI $[39.96,66.15]$). Both mild models reach 57/60, with no clear placement-error gain ($-1.15$\,mm, $[-3.68,+1.28]$). Thus better localization does not always increase success. The three failures shared with the supplied-goal control never satisfy the lift criterion. The fixed grasp cannot recover from them.
+
+\IfFileExists{figures/fresh_robot_execution.jpg}{
+\begin{figure}[ht]
+\centering
+\includegraphics[width=.84\linewidth]{figures/fresh_robot_execution.jpg}
+\caption{Recorded Isaac Sim executions of the corrected broad model. The successful example is the predetermined first scene. The failed example is the lowest-index failed scene, selected to show the remaining grasp limitation. These are repeated visualizations, not extra test trials.}
+\label{fig:robot_execution}
+\end{figure}
+Figure~\ref{fig:robot_execution} makes the remaining contact limitation visible. The same learned carrier and camera model can place the cube after a goal update yet fail when the programmed grasp does not lift it.
+}{}
+}
+\newcommand{\VisionInterpretation}{The equal-size correction benefits broad augmentation more than mild augmentation by 76.70\,mm ($[64.17,89.16]$). Removing a stable color cue may make varied arm context more important, but this does not identify the network's internal representation. The correction also removes calibration contacts, so it tests the repaired collection pipeline rather than an isolated pose variable.}
+\newcommand{\VisionConclusion}{Corrected image coverage turns broad augmentation from a large clean-accuracy failure into a precise goal estimator. The image gain largely survives at equal image count. Corrected, expanded data also recover eleven successful robot placements under broad augmentation.}
+\newcommand{\VisionAppendixDetails}{
+\label{sec:visual_full}
+The six convolution channel sizes are $3,16,24,32,32,24,1$. Kernels are $5,3,3,3,3,1$, with stride two in the first two layers and dilation two and four in layers four and five. The output has 1,200 spatial logits. No pretrained encoder is used. Calibration fixes the camera at $(1.20,1.28,1.05)$\,m looking at $(0.32,0,0.30)$\,m. Bin centers span $[0.23,0.71]\times[0.10,0.345]$\,m. The projection plane is 3\,cm above the floor.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=.95\linewidth]{figures/camera_coverage.pdf}
+\caption{The first three matched training scenes before and after correction. Bin coordinates and requested pose schedules are identical. The original arm appears nearly fixed, while the corrected arm and carried cube follow the requested pose.}
+\label{fig:coverage}
+\end{figure}
+Figure~\ref{fig:coverage} illustrates the verified pipeline change. The corrected training set contains 2,419 unique source-scene and trajectory-row pairs across 40 groups. Validation contains 553 pairs across ten disjoint groups. Matched validation arm-region pixel variation rises from 0.80 to 15.17 intensity units. Median current bin-label discrepancy is 0.52 pixels, compared with roughly 15--16 pixels for a lagged label. Maximum requested-to-actual joint discrepancy is 0.000454 radians. Images reuse source poses and are not independent robot identities.
+
+Training samples uniformly with replacement. Equal-size arms use the same sample-index seeds. Every fit receives 48,640 image presentations. Larger training sets therefore receive fewer expected passes, not more updates. Clean train and validation metrics are evaluated at step one and every 38 updates. Model selection minimizes corrected-clean validation mean Euclidean error. All eighteen selected checkpoint hashes are frozen before opening fresh scenes. Seed zero is selected for execution in advance. Three-seed errors are averaged within each scene before 10,000 paired scene bootstrap resamples. These intervals condition on the fitted seeds and fixed camera.
+
+\input{visual_full_table.tex}
+Table~\ref{tab:visual_full} includes failures without clipping. Across three seeds, static broad clean errors range from 35.0 to 164.1\,mm, compared with 3.17--4.75\,mm after correction with 4,800 images. Mild augmentation consists of independent channel gains 0.95--1.05. Broad augmentation uses a full uniform hue rotation, saturation multipliers 0.35--1.25, brightness 0.5--1.15, and channel gains 0.8--1.2. Test warm/dim gains are $(0.75,0.60,0.45)$. Test desaturation multiplies saturation by 0.25, below the training range. The hue condition is covered by broad augmentation's support. These finite transformations do not establish unrestricted robustness.
+
+The cyan control fits a quadratic image-to-world mapping using training images. The saturation-based control uses the same training set, with its threshold selected from four validation candidates. It is not an exhaustive classical vision search. Corrected broad-minus-geometry hue error is $-22.12$\,mm. All controls use the same fresh views. The held-out images contain small path-guide markers absent from calibration, so generalization also includes this limited context change.
+
+The predefined optimization extension required at least two of three seeds in either corrected 4,800-image arm to improve validation error by over 10\% from update 1,140 to 1,520 and select a checkpoint at or beyond 1,368. Broad seeds one and two met this criterion. A new external deadline stopped the extension before fresh images were opened. Partial extended fits are excluded. This preserves the primary compute-matched comparison while leaving possible undertraining as a limitation.
+}
+\newcommand{\VisionAppendixPhysics}{Six conditions share sixty new scenes, for 360 retained executions. The frozen path and supplied-goal smooth update are controls. Four image-driven arms cross static versus corrected training with mild versus broad augmentation, using 1,200 static or 4,800 corrected images. All physical neural arms use seed zero and the common 1,520-update checkpoint-selection budget. Two planned fresh hue-physics cohorts were removed because of the external time limit before any fresh camera-driven physical outcomes were available. Fresh hue evidence is therefore offline, and the earlier 120 hue executions remain a separate study.
+
+At two seconds of a four-second carry, the bin moves by 8, 12, or 16\,cm, balanced over scenes. Directions avoid shifting it toward the initial cube. Every method shares the same causal prefix before the update. A matched supplied-goal rollout captures the post-move image before controllers diverge. Offline predicted goals are replayed at the same event in separate physical trials. This is a single camera update, not continuous feedback. Render calls advance no physics time. The cube remains dynamic, with no object attachment or teleportation.
+
+PhysX runs at 240\,Hz and inverse kinematics updates at 60\,Hz. Success requires peak cube height above 7.5\,cm, final horizontal coordinate error below 6.5\,cm on each axis, final height between 2.2 and 6.5\,cm, and speed below 0.08\,m/s. Placement error is the final horizontal cube-to-actual-goal distance. Every failed trial remains in the mean. Paired intervals resample sixty scenes rather than treating 360 executions as independent. Scientific checks compare all 481 pre-event samples and recorded goal estimates.
+}
+\newcommand{\VisionCompute}{The corrected image collector took 1,041.49 seconds for 5,760 images. Eighteen visual fits took 470.19 seconds including input checks and full clean metrics at 41 checkpoints per fit. Peak tensor allocation was 70.4\,MiB, excluding the framework context and renderer. The unchanged human sweep trained 24 models in 400.99 seconds. The fresh 360-trial launch-to-finish span was 40.0 minutes, including overlapping collection, training, and waits. Worker times are not added to estimate elapsed time.}
+

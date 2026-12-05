@@ -1,0 +1,34 @@
+{
+  "video_sha256": "31cae1084885d602d4387363822ee2287adf0f51a9b32b4e56fb21d7056f076d",
+  "decoded_frames": 684,
+  "fps": 24.0,
+  "duration_seconds": 28.5,
+  "resolution": [
+    960,
+    720
+  ],
+  "codec": "h264",
+  "scene_id": 0,
+  "test_scene_seed": 2026120412,
+  "failure_scene_id": 0,
+  "comparison": "Same scene, updated versus frozen destination",
+  "initial_bin_xyz": [
+    0.425565630197525,
+    0.14640973508358002,
+    0.10000000149011612
+  ],
+  "bin_shift_xyz": [
+    0.15887285768985748,
+    0.018958233296871185,
+    0.0
+  ],
+  "success_method": "vision_smooth",
+  "failure_method": "frozen",
+  "success_destination_error_mm": 3.0397557033178506,
+  "failure_destination_error_mm": 153.2429853431318,
+  "human_source": "First 148 frames of source-verified two EgoVerse training excerpts; source video manifest identifies recordings and frame ranges.",
+  "clip_result_sha256": [
+    "6903d1c2d07d48bed384e817c8c1f2f390f9116f83a67c4fd0048417f6768d29",
+    "2fe7a237a478ad92429a88a635a0fd5e08d688f858c55ee260a993f3c75481be"
+  ]
+}

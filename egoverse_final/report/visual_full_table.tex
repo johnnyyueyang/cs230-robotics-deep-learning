@@ -1,0 +1,19 @@
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{lrrrr}
+\toprule
+Training data / augmentation & Clean & Warm/dim & Hue & Desaturated \\
+\midrule
+Static 1,200 / mild & 9.74 & 10.56 & 2032.24 & 158.78 \\
+Corrected 1,200 / mild & 3.77 & 46.51 & 2001.88 & 507.51 \\
+Corrected 4,800 / mild & 3.64 & 26.36 & 1988.53 & 446.46 \\
+Static 1,200 / broad & 87.75 & 66.52 & 81.59 & 305.33 \\
+Corrected 1,200 / broad & 5.08 & 6.90 & 4.60 & 5.34 \\
+Corrected 4,800 / broad & 4.10 & 5.74 & 4.11 & 4.98 \\
+Cyan segmentation & 4.07 & 156.68 & 168.47 & 156.68 \\
+Saturation geometry & 26.23 & 95.62 & 26.23 & 25.63 \\
+\bottomrule
+\end{tabular}
+\caption{Fresh-view mean localization error in millimeters. Neural rows average three seeds within each of sixty scenes. Each condition transforms the same observed images. All networks share architecture, updates, and corrected-validation selection.}
+\label{tab:visual_full}
+\end{table}

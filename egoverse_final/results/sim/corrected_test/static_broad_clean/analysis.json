@@ -1,0 +1,87 @@
+{
+  "split": "test",
+  "independent_scenes": 60,
+  "methods": {
+    "vision_smooth": {
+      "n_scenes": 60,
+      "num_success": 46,
+      "success_rate": 0.7666666666666667,
+      "success_wilson95": [
+        0.6456372962239805,
+        0.8556043826335717
+      ],
+      "num_inside_bin": 46,
+      "mean_destination_error_m": 0.08216917569615792,
+      "median_destination_error_m": 0.05438160554057703,
+      "mean_error_bootstrap95_m": [
+        0.057948341591826054,
+        0.11041467597662555
+      ],
+      "two_finger_grasps": 58,
+      "success_given_two_finger_grasp": 0.7931034482758621,
+      "failures": [
+        1,
+        2,
+        8,
+        11,
+        18,
+        27,
+        29,
+        30,
+        35,
+        38,
+        42,
+        51,
+        56,
+        59
+      ],
+      "mean_command_jump_m": 0.0005795331658021987,
+      "mean_target_velocity_jump_m_s": 0.0015253875246631092,
+      "mean_peak_transport_tcp_acceleration_m_s2": 199.55238236373594,
+      "mean_replan_seconds": 0.014359905000310392,
+      "ik_failures_total": 0,
+      "summed_rollout_wall_seconds": 532.6094585005194,
+      "minimum_bin_cube_clearance_m": 0.03168223121848081,
+      "by_shift_magnitude_m": {
+        "0.08": {
+          "n": 20,
+          "num_success": 14,
+          "success_rate": 0.7,
+          "wilson95": [
+            0.4810271816464765,
+            0.8545227551323956
+          ],
+          "mean_destination_error_m": 0.12494565908071534
+        },
+        "0.12": {
+          "n": 20,
+          "num_success": 18,
+          "success_rate": 0.9,
+          "wilson95": [
+            0.6989663547715128,
+            0.9721335187862319
+          ],
+          "mean_destination_error_m": 0.04736141258002043
+        },
+        "0.16": {
+          "n": 20,
+          "num_success": 14,
+          "success_rate": 0.7,
+          "wilson95": [
+            0.4810271816464765,
+            0.8545227551323956
+          ],
+          "mean_destination_error_m": 0.07420045542773793
+        }
+      }
+    }
+  },
+  "paired_contrasts": {},
+  "total_physics_rollouts": 60,
+  "checks_passed": true,
+  "verification": "All pre-event physical trace rows, all481causal TCP samples and exact cube/TCP event states paired; input SHA, actual shifted goal, final error, success definition, causal event, bin-clearance and CPU physics assertions passed.",
+  "bootstrap_seed": 20261204,
+  "bootstrap_resamples": 10000,
+  "interpretation": "All-trial errors include failed grasps and failed placements. Conditional-grasp rates are secondary. Nominal reference has no displacement and is not a feedback competitor. Selected videos are repeats, not additional independent trials.",
+  "metadata_clarification": "The inherited per-trial ik string describes the nominal source path and is overbroad for feedback methods. Remaining targets are explicitly modified by the declared controllers; transport NPZ contains every actual target. Updated goal is camera estimated in vision_smooth, vision_color and vision_prefix; it is oracle in other shifted arms."
+}

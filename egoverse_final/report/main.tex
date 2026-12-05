@@ -1,0 +1,163 @@
+\documentclass{article}
+% Supplied CS230 final-report style, unchanged.
+\PassOptionsToPackage{numbers,compress}{natbib}
+\usepackage[final]{neurips_2026}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage{booktabs}
+\usepackage{amsfonts}
+\usepackage{amsmath}
+\usepackage{nicefrac}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\hypersetup{hidelinks}
+\newcommand{\pagelimit}{5}
+\input{vision_revision_results.tex}
+\title{Visual Goals for Human-to-Robot Motion Transfer}
+\author{Yue Yang \\ \texttt{yueyang1@stanford.edu}}
+\begin{document}
+\maketitle
+\begin{abstract}
+A robot that imitates human motion must adapt when its destination moves. We use EgoVerse hand positions to learn carrying paths and a separate convolutional network to locate a moved bin. A controlled history comparison finds no additional neural advantage over straight continuation from the current hand position. The main study holds the network and training budget fixed while correcting images whose rendered arm failed to follow the requested poses. \VisionAbstractResults{} The resulting goal estimate updates the same learned path in contact simulation. This connects a measurable data defect to perception and robot execution without changing the manipulation controller. Tests use one object and a fixed camera. The initial object pose and motion phase are supplied, and grasping remains programmed.
+\end{abstract}
+
+\section{Introduction}
+Egocentric recordings use wearable, first-person cameras to capture human activity. Their tracked hand motions offer a source of robot demonstrations without teleoperation. However, a useful carrying motion must reach the current destination, not just resemble an earlier demonstration. This project asks: \emph{can visual goal updates make transferred human motion reliable, and how does training-image coverage affect that reliability?}
+
+An end-to-end success score mixes perception with motion prediction and contact control. We hold a learned carrying path and its physical controller fixed while varying the goal estimator's training data. The central intervention corrects a renderer whose metadata varied the robot pose while its images showed an almost fixed arm. An equal-size comparison tests this collection correction, and a larger dataset tests additional coverage. A separate human-motion study asks whether earlier history adds value beyond the current hand position.
+
+The inputs are separate. The motion network receives three-dimensional hand positions with phase, meaning the fraction of a carry completed. Known start and goal positions are also supplied. It predicts a path for the robot's two fingers, called the gripper. The image network receives a red, green, and blue (RGB) frame and outputs the horizontal bin center. A fixed controller uses that estimate to update a motion learned from people. We do not train the motion policy on raw human video or learn grasping from pixels. \VisionIntroductionResults{} These comparisons connect training-image coverage to robot placement while keeping manipulation control fixed.
+
+\section{Related Work}
+Human-to-robot imitation methods address the mismatch between human observations and robot actions. EgoMimic combines egocentric video and hand tracking with robot demonstrations \cite{kareer2024egomimic}. EgoVerse studies transfer across laboratories and embodiments, emphasizing alignment between human data and the robot objective \cite{punamiya2026egoverse}. These methods support richer policies than the trajectory model here, but require a suitable bridge between human and robot supervision. This project transfers tracked motion and supplies contact control separately.
+
+Motion policies differ in how they represent time and goals. Dynamical movement primitives pull a movement toward a goal while learning its shape \cite{ijspeert2013dynamical}. Action Chunking with Transformers predicts robot action sequences \cite{zhao2023act}, while Diffusion Policy represents multimodal actions with visual conditioning \cite{chi2023diffusion}. Our small deterministic model instead fixes boundary positions algebraically. Strong simple controls test whether its learned shape is needed in this task. Scores from those broader benchmarks are not comparable to the experiment here.
+
+Visual learning also depends on the variation present during training. Spatial feature networks can turn image activations into coordinates for control \cite{finn2016spatial}. Domain randomization varies simulated appearance and has supported transfer to real robot tasks \cite{tobin2017domain}. Here a supervised heatmap and a calibrated camera produce the goal coordinates. The study tests actual rendered pose coverage and color augmentation separately, without claiming transfer to real lighting or a new camera viewpoint.
+
+\section{Dataset}
+The motion data contain 103 EgoVerse-A object-in-container recordings, with 723,928 tracked frames at nominally 30\,Hz \cite{punamiya2026egoverse}. Metadata declare the Creative Commons Attribution-ShareAlike 4.0 license. Finger closing and opening define candidate carries. Five-frame smoothing, gap checks, and an orientation limit filter the spans. Four calibration recordings are excluded. The fixed primary split has 1,039 training segments from 49 contributing recordings, 82 validation segments from 16 recordings, and 93 test segments from 15 recordings. Training uses RL2 and ETH, validation uses Song, and testing uses Wang. Both milestone and final motion fits use exactly the same training segments.
+
+Labels remain weak. A new visual audit of 32 training recordings found 27 object transfers, two resets, two empty-hand approaches, and one uncertain case. No labels or weights changed after that audit. Calibration included test-lab operators, and Wang had already been evaluated in the milestone. Thus the human comparison is a follow-up study, not a newly blinded population test. Prefix inputs use only raw past samples. Known endpoints and retrospectively selected carry boundaries remain supplied. Appendix~\ref{sec:human_details} gives splits and checks.
+
+The original camera dataset has 1,200 training images and 240 validation images, resized from $960\times720$ to $160\times120$. Intended arm poses came from 40 training scene trajectories and ten disjoint validation trajectories. A rendering audit found that the intended joint variation did not appear in the images. The corrected collector applies the requested joints through the controller, advances physics twice, and flushes twelve renders before capture. Calibration objects are visual only, preventing contacts during this pose update. The corrected dataset has 4,800 training and 960 validation images. Its first 1,200 training coordinate and pose schedules exactly match the original. Actual joints differ from requested values by less than 0.00046 radians. On matched training images, mean pixel variation in the arm region rises from 0.86 to 15.17 intensity units, while median bin-label alignment error is 0.53 pixels. These checks verify rendered coverage rather than relying on metadata.
+
+Every visual arm uses the same corrected validation set. The original 1,200, corrected 1,200, and corrected 4,800 training sets separate the effect of the collection correction from sample count. Camera geometry and bin-coordinate bounds remain fixed. Image networks start from random weights. A new set of 60 robot scenes is frozen before fitting. Its images remain unseen until all eighteen checkpoints are selected.
+
+\section{Methods}
+Human motions are translated to their start, rotated toward the goal, and scaled by horizontal start-to-goal distance $d$. Let $q(s)$ denote this normalized position at phase $s$. A prefix encoder receives sixteen tokens, each containing position and its observed phase. A multilayer perceptron (MLP) flattens these tokens. A gated recurrent unit (GRU) processes them in sequence \cite{cho2014gru}. Both feed a decoder with two hidden layers of width 64. Their 13,027 and 12,819 parameters differ by about 1.6\%, with identical observed information.
+
+For observed fraction $\alpha$, let $a$ be the last observed normalized position, $g$ the known goal, and $u=(s-\alpha)/(1-\alpha)$. The decoder predicts a residual around a straight continuation:
+\begin{equation}
+\hat q(s)=(1-u)a+ug+4u(1-u)f_\theta(c_\alpha,d,h,\alpha,s,u),
+\qquad
+\mathcal L_{\rm motion}=\mathbb E[d^2\|\hat q(s)-q(s)\|_2^2].
+\end{equation}
+Here $c_\alpha$ summarizes the prefix and $h$ is normalized goal height. The factor $4u(1-u)$ enforces both boundary positions. The loss measures squared error in physical units. Adaptive moment estimation with decoupled weight decay (AdamW) \cite{kingma2015adam,loshchilov2019adamw} trains for 2,500 updates at learning rate $10^{-3}$, with 128 segments and 32 future queries per segment. A straight line from the current hand position to the known destination removes the residual. Ridge regression and nearest neighbors provide additional baselines. Validation chooses checkpoints. All prefix lengths are tested on the same future phases 0.51--0.99.
+
+The visual model is a 27,849-parameter convolutional neural network (CNN). Six convolutions map an RGB image to $30\times40$ spatial scores. The first two layers downsample, and later dilated layers expand the image context. Rectified linear units supply nonlinearities. A spatial softmax turns scores $H_j$ into probabilities $w_j$ over pixel locations $v_j$:
+\begin{equation}
+ w_j=\frac{e^{H_j}}{\sum_k e^{H_k}},\qquad
+ \hat v=\sum_j w_jv_j,\qquad
+ \mathcal L_{\rm image}=-\sum_j y_j\log w_j.
+\end{equation}
+The target distribution $y$ is a Gaussian centered on the projected bin position, with three-pixel standard deviation in the resized image. This loss teaches where the bin is, rather than asking the network to regress world coordinates directly. The expected pixel $\hat v$ defines a camera ray. Its intersection with the known plane 3\,cm above the floor yields the horizontal goal. The release height remains prescribed. A wrong image location can project far outside the workspace, and evaluation does not clip such errors.
+
+The visual experiment fixes architecture and optimization across all six data and augmentation settings. Each receives 1,520 adaptive moment estimation (Adam) updates of batch size 32 at learning rate 0.001, reduced fourfold at update 988. Three seeds give eighteen fits. Mild augmentation uses channel gains 0.95--1.05. Broad augmentation also varies hue over a full turn, saturation by 0.35--1.25, and brightness by 0.5--1.15, with gains 0.8--1.2. The lowest corrected-validation mean Euclidean error selects each checkpoint. Seed zero is fixed for physical execution. Fixed updates ensure that the larger dataset does not receive a larger optimization budget.
+
+The history models form a separate forecasting study. Physical trials in Isaac Sim 4.5 \cite{nvidia2026isaac} retain the original frozen 17,411-parameter endpoint model, which uses two hidden layers of width 128 to map phase and goal geometry to a carrying path. The bin moves halfway through a four-second transport. A smooth rule adds $(10u^3-15u^4+6u^5)\Delta g$ to the remaining learned path, using the updated goal displacement $\Delta g$. The added correction starts at zero and has zero first and second derivatives at both endpoints. This does not require the physical gripper to stop. Image-based arms replace only that displacement estimate. The initial cube pose is supplied. A programmed grasp closes the robot's two fingers around it. An inverse-kinematics solver converts desired gripper positions into robot joint angles. This solver and the release routine remain fixed. This isolates perception from changes to manipulation control.
+
+\newpage
+\section{Experiments and Results}
+We evaluate human prediction separately from robot success. Root mean squared error (RMSE) averages squared position errors within recordings and equally across recordings before taking the square root. Seed-specific squared errors are averaged within each recording before the square root. Confidence intervals (CIs) resample recordings, not frames or seeds. The primary Wang intervals are conditional on one test operator. Robot comparisons resample paired scenes and retain every failed trial. Exploratory intervals are not corrected for multiple comparisons.
+
+On the human test set, observing half the motion reduces the same MLP's RMSE from 6.30 to 4.53\,cm. A straight continuation also improves, from 6.18 to 4.36\,cm. The changes differ by only $+0.04$\,cm (95\% CI $[-0.45,+0.51]$). The GRU reaches 4.61\,cm, with no consistent gain over the MLP across laboratories. Both neural prediction and simple continuation benefit from the current position. These tests establish no additional advantage from modeling earlier history. Comparing against the milestone's 6.42\,cm endpoint predictor also changes architecture and training, so the within-model input ablation is the cleaner evidence. Later updates reduced training error but increased validation error, so we retained earlier checkpoints.
+
+\VisionLearningResults{}
+
+\newpage
+\VisionPhysicalResults{}
+
+\VisionInterpretation{}
+
+\section{Conclusion, Future Work and Code}
+The human study establishes no additional neural history advantage beyond current position. \VisionConclusion{} These controlled comparisons favor checking training data before increasing model complexity.
+
+Human segments still lack verified contact labels. The robot carries one cube into one bin under a fixed external camera. The controller receives motion phase and uses a programmed grasp. Future tests should vary the object geometry and camera pose. A small robot dataset with contact annotations could then support learning grasping and recovery. Project code and reproduction instructions: \href{https://github.com/johnnyyueyang/cs230-robotics-deep-learning}{github.com/johnnyyueyang/cs230-robotics-deep-learning}.
+
+\clearpage
+\section{Contributions}
+Yue Yang selected the research topic and provided the proposal, milestone, project requirements, and direction for the final study. The EgoVerse consortium collected the human recordings. OpenAI coding assistants implemented the processing and models, executed the simulations and analyses, produced figures, and drafted this report. The release records the source protocols and measured outputs so that these contributions can be inspected and reproduced.
+
+\section{AI Disclosure}
+OpenAI Codex assisted with literature research, coding, debugging, experiment execution, statistical analysis, figure preparation, and writing. Additional agents independently reviewed datasets, physical traces, and report layout. The segmentation audit consists of assistant visual judgments rather than expert human contact annotations. No human labor or model result is attributed to the author unless documented by the supplied project materials.
+
+\section*{References}
+\renewcommand{\bibsection}{}
+{\small\bibliographystyle{plainnat}\bibliography{references}}
+
+\clearpage
+\appendix
+\section{Human Motion Data and Model Details}
+\label{sec:human_details}
+The primary split contains 53 source training recordings, 23 validation recordings, and 23 test recordings after four calibration exclusions. Quality filters retain segments from 49, 16, and 15 recordings. Their operator counts are three, one, and one. Candidate spans begin below 6.5\,cm thumb-to-index separation and end above 7.5\,cm. Targets use five-frame smoothing, no joining across gaps above 100\,ms, and a 1.05-radian orientation limit. They are resampled to 101 phase points. Prefix inputs use raw past positions with last-sample holding. All 4,856 checks that mutate future observations pass when supplied endpoints and phase stay fixed.
+
+The 32-recording training audit finds transfers in 20/20 sampled RL2 spans and 7/12 ETH spans. This is a descriptive quality check, not certified label precision. No sample from the audit changes preprocessing or selected weights. The first milestone audit had found only 1/10 transports before adding motion and orientation checks using four calibration recordings. Those changes preceded the frozen final study.
+
+The prefix MLP has encoder widths $64\rightarrow64\rightarrow32$. The GRU has four input channels and 40 hidden channels. Both use a two-layer 64-wide decoder with sigmoid linear units. Geometry features include distance and normalized height. AdamW uses weight decay $10^{-4}$ and gradient clipping at one. Checkpoints at step one and every 100 updates are compared on the same validation future horizon. Training samples observed fractions of 0, 10, 25, and 50 percent equally. Three seeds for each architecture in four laboratory rotations give 24 fits.
+
+\input{learning_table.tex}
+Table~\ref{tab:all_labs} uses the same future horizon for every method. Mean residual, standardized ridge regression, and distance-weighted neighbors use training data only, with regularization or neighbor count chosen on validation. A last-point ridge control removes earlier history. The four folds reuse the same five operators and are not independent new datasets. Their error differences should not be read as population-level operator uncertainty.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\linewidth]{figures/main_learning_figure.pdf}
+\caption{Human input ablation and comparable full training/validation curves. All prefix fractions are evaluated on phases 0.51--0.99. Shading spans three training seeds, not a confidence interval.}
+\label{fig:human_curves}
+\end{figure}
+Figure~\ref{fig:human_curves} shows training error continuing to fall after Wang validation error reaches its minimum. Selected MLP checkpoints occur at updates 500--700, compared with 700--1,200 for the GRU. The primary MLP-minus-line difference is $+0.163$\,cm ($[-0.566,+0.600]$), and GRU minus MLP is $+0.079$\,cm ($[-0.086,+0.214]$). All six Wang fits show this late overfitting, supporting early checkpoint selection. The old visual study instead has low training and validation error on a near-static arm. Its deployment gap alone does not establish classical overfitting.
+
+\section{Visual Architecture, Coverage, and Training}
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\linewidth]{figures/model_pipeline.pdf}
+\caption{The forecasting study and physical pipeline use different inputs. EgoVerse supplies tracked human positions, while independently rendered images train the visual goal estimator. The physical carrier remains fixed during the visual-data comparisons.}
+\label{fig:pipeline}
+\end{figure}
+Figure~\ref{fig:pipeline} separates motion prediction from the image-to-goal path used by the robot. A camera model predicts a location, not a joint action. The controller converts that location into a corrected path while grasping stays engineered.
+
+\VisionAppendixDetails{}
+
+\section{Physical Protocol and Complete Comparisons}
+\VisionAppendixPhysics{}
+
+\section{Earlier Studies and Their Interpretation}
+The milestone's original fixed-goal study used 400 PyBullet rollouts \cite{coumans2016pybullet} and 200 Isaac Sim rollouts on 50 paired scenes. Its original human metric covered phases 0.01--0.99 rather than the final prediction horizon 0.51--0.99. Direct and endpoint networks each had 17,411 parameters. Six Adam fits across three seeds took 28.20 seconds including evaluation.
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{lccc}
+\toprule
+Method & Human RMSE (cm) & PyBullet: success / mm & Isaac: success / mm \\
+\midrule
+Direct behavior cloning & 5.47 & 50/50 / 48.1 & 45/50 / 78.7 \\
+Endpoint behavior cloning & 5.59 & 50/50 / 5.3 & 47/50 / 40.5 \\
+Mean residual & 5.56 & 50/50 / 20.4 & 45/50 / 59.1 \\
+Straight line & 5.58 & 47/50 / 29.0 & 45/50 / 70.2 \\
+\bottomrule
+\end{tabular}
+\caption{Historical milestone results. Mean placement error includes all trials. PyBullet neural counts apply to each of three seeds. Isaac uses seed zero. These are distinct from the final fresh-scene tests.}
+\label{tab:milestone}
+\end{table}
+
+Table~\ref{tab:milestone} supports the earlier conclusion that imitation fidelity and placement precision differ. The Isaac endpoint-minus-direct error was $-38.22$\,mm with 95\% CI $[-67.22,-18.68]$. Its success difference was not established (47 versus 45, paired McNemar $p=0.50$). Scene zero informed that original integration, and excluding it preserved the conclusions. All 400 PyBullet objects finished inside the bin, with three line failures missing only the lift criterion.
+
+The first moving-goal final study then ran 600 matched trials on 60 scenes. Supplied-goal smooth correction reached 59/60 versus 18/60 for the frozen path. Connected-line and learned-prefix suffixes also reached 59/60. Camera substitution gave the same success masks. A separate 120-run hue test increased success from 0/60 with a standard heatmap to 50/60 with broad color augmentation. However, broad augmentation also worsened clean localization from 6.6 to 85.6\,mm when averaged over three seeds. Those images revealed the near-static calibration arm. The corrected-data study therefore fixes coverage and training budget instead of treating the earlier hue result as evidence of general robustness.
+
+\section{Reproducibility and Compute}
+\VisionCompute{}
+All model selection, input hashes, and physical target traces are retained. The main source uses only relative figure and bibliography paths and the unmodified supplied final-report style. The package includes a build command and verification results. Neural training and rendering use the local RTX 4060 laptop graphics processor with 8\,GB of graphics memory. The laptop has 32\,GB of system memory. PhysX dynamics run on the central processor. Cloud spending is \$0 for the measured small-model scope, and no claim is made about training a general visual robot foundation model on this hardware.
+\end{document}

@@ -1,0 +1,10 @@
+{
+  "method": "vision_smooth",
+  "num_trials": 20,
+  "num_success": 19,
+  "num_inside_bin": 19,
+  "success_rate": 0.95,
+  "mean_destination_error_m": 0.031247573043654074,
+  "mean_transport_tcp_rmse_m": 0.01420800377267151,
+  "rollout_wall_seconds": 178.02199640031904
+}

@@ -35,7 +35,8 @@ def main():
             assert np.array_equal(actual,r['goal_xyz']) and np.array_equal(r['start_xyz'],inp['starts'][i])
             assert r['scene_seed']==2026120412 and r['input_sha256']==sha
             assert r['simulator_sha256']==simulator_sha and r['controller_source_sha256']==controller_sha
-            assert r['physics_gpu_dynamics_enabled'] is False and r['measured_render_delta_max_s']==0.
+            assert r['physics_gpu_dynamics_enabled'] is False
+            assert r['measured_render_delta_max_s']==0. if r['render_calls'] else r['measured_render_delta_max_s'] is None
             final=np.array(r['final_cube_xyz']);err=float(np.linalg.norm(final[:2]-actual[:2]))
             success=bool(r['max_cube_height_m']>.075 and np.all(np.abs(final[:2]-actual[:2])<.065) and .022<final[2]<.065 and r['final_speed_m_s']<.08)
             assert abs(err-r['destination_error_m'])<1e-12 and success==r['success']

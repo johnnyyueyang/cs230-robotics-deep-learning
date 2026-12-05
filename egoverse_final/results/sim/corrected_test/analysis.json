@@ -1,0 +1,379 @@
+{
+  "passed": true,
+  "fresh_scene_seed": 2026120412,
+  "independent_scene_count": 60,
+  "retained_rollouts": 360,
+  "input_sha256": "c40a433a047b9dfbf071843549186cb94c6611b0875bf582d41fdaa5491b5e55",
+  "methods": {
+    "frozen": {
+      "n": 60,
+      "num_success": 16,
+      "success_rate": 0.26666666666666666,
+      "success_wilson95": [
+        0.17132640003280553,
+        0.39008713096683645
+      ],
+      "mean_error_m": 0.13997719130872519,
+      "median_error_m": 0.13912484633655872,
+      "mean_error_bootstrap95_m": [
+        0.11910164646613869,
+        0.1645417233980966
+      ],
+      "failure_ids": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        13,
+        15,
+        16,
+        19,
+        20,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        50,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        59
+      ],
+      "never_lifted_ids": [
+        1,
+        35,
+        42
+      ],
+      "lifted_but_failed_ids": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        13,
+        15,
+        16,
+        19,
+        20,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        36,
+        40,
+        41,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        50,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        59
+      ],
+      "ik_failed_queries": 0,
+      "mean_command_increment_m": 0.0005795331658021987,
+      "sum_rollout_wall_seconds": 490.15132689941674,
+      "prediction_sha256": [
+        null
+      ]
+    },
+    "oracle_smooth": {
+      "n": 60,
+      "num_success": 57,
+      "success_rate": 0.95,
+      "success_wilson95": [
+        0.8629948352365147,
+        0.9828504978356043
+      ],
+      "mean_error_m": 0.030134130333758346,
+      "median_error_m": 0.006045197725454832,
+      "mean_error_bootstrap95_m": [
+        0.006327420230375679,
+        0.05974035861242551
+      ],
+      "failure_ids": [
+        1,
+        35,
+        42
+      ],
+      "never_lifted_ids": [
+        1,
+        35,
+        42
+      ],
+      "lifted_but_failed_ids": [],
+      "ik_failed_queries": 0,
+      "mean_command_increment_m": 0.0005795331658021987,
+      "sum_rollout_wall_seconds": 596.1026641009375,
+      "prediction_sha256": [
+        null
+      ]
+    },
+    "static_mild_clean": {
+      "n": 60,
+      "num_success": 57,
+      "success_rate": 0.95,
+      "success_wilson95": [
+        0.8629948352365147,
+        0.9828504978356043
+      ],
+      "mean_error_m": 0.03524818173051894,
+      "median_error_m": 0.010584118981963153,
+      "mean_error_bootstrap95_m": [
+        0.011910855522049462,
+        0.06413180642304239
+      ],
+      "failure_ids": [
+        1,
+        35,
+        42
+      ],
+      "never_lifted_ids": [
+        1,
+        35,
+        42
+      ],
+      "lifted_but_failed_ids": [],
+      "ik_failed_queries": 0,
+      "mean_command_increment_m": 0.0005795331658021987,
+      "sum_rollout_wall_seconds": 533.534208099125,
+      "prediction_sha256": [
+        "a59db660b8141098c1c7222124cc2bc6257ee51c8c40a44319fe50b3900782d0"
+      ]
+    },
+    "corrected4800_mild_clean": {
+      "n": 60,
+      "num_success": 57,
+      "success_rate": 0.95,
+      "success_wilson95": [
+        0.8629948352365147,
+        0.9828504978356043
+      ],
+      "mean_error_m": 0.034096549809658414,
+      "median_error_m": 0.009171204374446082,
+      "mean_error_bootstrap95_m": [
+        0.010536681098816718,
+        0.0632970997282814
+      ],
+      "failure_ids": [
+        1,
+        35,
+        42
+      ],
+      "never_lifted_ids": [
+        1,
+        35,
+        42
+      ],
+      "lifted_but_failed_ids": [],
+      "ik_failed_queries": 0,
+      "mean_command_increment_m": 0.0005795331658021987,
+      "sum_rollout_wall_seconds": 534.2765826007817,
+      "prediction_sha256": [
+        "cee2432402074478231d22b2904b004f1eb78e14c7c2f3ea88eb78b30895fbb5"
+      ]
+    },
+    "static_broad_clean": {
+      "n": 60,
+      "num_success": 46,
+      "success_rate": 0.7666666666666667,
+      "success_wilson95": [
+        0.6456372962239805,
+        0.8556043826335717
+      ],
+      "mean_error_m": 0.08216917569615792,
+      "median_error_m": 0.05438160554057703,
+      "mean_error_bootstrap95_m": [
+        0.05829892632120937,
+        0.1106182578257759
+      ],
+      "failure_ids": [
+        1,
+        2,
+        8,
+        11,
+        18,
+        27,
+        29,
+        30,
+        35,
+        38,
+        42,
+        51,
+        56,
+        59
+      ],
+      "never_lifted_ids": [
+        1,
+        35,
+        42
+      ],
+      "lifted_but_failed_ids": [
+        2,
+        8,
+        11,
+        18,
+        27,
+        29,
+        30,
+        38,
+        51,
+        56,
+        59
+      ],
+      "ik_failed_queries": 0,
+      "mean_command_increment_m": 0.0005795331658021987,
+      "sum_rollout_wall_seconds": 532.6094585005194,
+      "prediction_sha256": [
+        "f8b4271e61365335782706dc333d45d4a220e442b722201c748ef982bb32de33"
+      ]
+    },
+    "corrected4800_broad_clean": {
+      "n": 60,
+      "num_success": 57,
+      "success_rate": 0.95,
+      "success_wilson95": [
+        0.8629948352365147,
+        0.9828504978356043
+      ],
+      "mean_error_m": 0.02994419540478354,
+      "median_error_m": 0.0060932637850155645,
+      "mean_error_bootstrap95_m": [
+        0.006136042007805848,
+        0.05943935826477716
+      ],
+      "failure_ids": [
+        1,
+        35,
+        42
+      ],
+      "never_lifted_ids": [
+        1,
+        35,
+        42
+      ],
+      "lifted_but_failed_ids": [],
+      "ik_failed_queries": 0,
+      "mean_command_increment_m": 0.0005795331658021987,
+      "sum_rollout_wall_seconds": 534.1583460003603,
+      "prediction_sha256": [
+        "31c0a91390f7ef54c8c4e91ead62af9b3015f5afdb24347f56643a610b7285d7"
+      ]
+    }
+  },
+  "contrasts": {
+    "oracle_smooth_minus_frozen": {
+      "mean_error_difference_m": -0.10984306097496682,
+      "paired_error_bootstrap95_m": [
+        -0.1227258487819304,
+        -0.09655225523278121
+      ],
+      "success_difference": 0.6833333333333333,
+      "paired_success_bootstrap95": [
+        0.5666666666666667,
+        0.8
+      ],
+      "left_only_success": 41,
+      "right_only_success": 0,
+      "mcnemar_exact_two_sided_p": 9.094947017729282e-13
+    },
+    "corrected4800_mild_clean_minus_static_mild_clean": {
+      "mean_error_difference_m": -0.001151631920860533,
+      "paired_error_bootstrap95_m": [
+        -0.00368456165074556,
+        0.0012781726036320295
+      ],
+      "success_difference": 0.0,
+      "paired_success_bootstrap95": [
+        0.0,
+        0.0
+      ],
+      "left_only_success": 0,
+      "right_only_success": 0,
+      "mcnemar_exact_two_sided_p": 1.0
+    },
+    "corrected4800_broad_clean_minus_static_broad_clean": {
+      "mean_error_difference_m": -0.052224980291374366,
+      "paired_error_bootstrap95_m": [
+        -0.0661537300023841,
+        -0.03996443069186884
+      ],
+      "success_difference": 0.18333333333333332,
+      "paired_success_bootstrap95": [
+        0.08333333333333333,
+        0.2833333333333333
+      ],
+      "left_only_success": 11,
+      "right_only_success": 0,
+      "mcnemar_exact_two_sided_p": 0.0009765625
+    },
+    "corrected4800_broad_clean_minus_corrected4800_mild_clean": {
+      "mean_error_difference_m": -0.004152354404874869,
+      "paired_error_bootstrap95_m": [
+        -0.006431939320201172,
+        -0.0023605346521241356
+      ],
+      "success_difference": 0.0,
+      "paired_success_bootstrap95": [
+        0.0,
+        0.0
+      ],
+      "left_only_success": 0,
+      "right_only_success": 0,
+      "mcnemar_exact_two_sided_p": 1.0
+    }
+  },
+  "bootstrap_seed": 2026120413,
+  "bootstrap_resamples": 10000,
+  "prefix_audit": "All physical CSV pre-event rows, all481measured causal samples, event cube/TCP states and pre-event commanded targets exactly equal across every executed condition for each scene.",
+  "outcome_audit": "Success and all-trial destination error recomputed from physical final state and true shifted bin. Failures retained; no model or controller tuning used test data.",
+  "scope": "Same learned source transport, same smooth feedback except frozen control, same real contact simulator. Selected video repeats are excluded.",
+  "deadline_amendment_applied": true,
+  "unexecuted_if_amended": [
+    "static_broad_hue",
+    "corrected4800_broad_hue"
+  ]
+}

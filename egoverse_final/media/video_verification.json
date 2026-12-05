@@ -1,5 +1,5 @@
 {
-  "video_sha256": "d61649bc596822787914b5efa4485874984b1db52f396481fd8f16a88c80ce4b",
+  "video_sha256": "2cb55a1441c94e6f93a7b2e79937424656406fbf5f0269e5aa14c4767e242f87",
   "decoded_frames": 684,
   "fps": 24.0,
   "duration_seconds": 28.5,
@@ -9,24 +9,26 @@
   ],
   "codec": "h264",
   "scene_id": 0,
-  "test_scene_seed": 2026120402,
+  "test_scene_seed": 2026120412,
+  "failure_scene_id": 1,
+  "comparison": "Same deployed model on success and failure scenes",
   "initial_bin_xyz": [
-    0.4435291886329651,
-    0.1566493958234787,
+    0.425565630197525,
+    0.14640973508358002,
     0.10000000149011612
   ],
   "bin_shift_xyz": [
-    0.14606605470180511,
-    0.06530474126338959,
+    0.15887285768985748,
+    0.018958233296871185,
     0.0
   ],
-  "success_method": "vision_prefix",
-  "failure_method": "frozen",
-  "success_destination_error_mm": 3.4592024632167457,
-  "failure_destination_error_mm": 157.3490614756377,
+  "success_method": "vision_smooth",
+  "failure_method": "vision_smooth",
+  "success_destination_error_mm": 3.0397557033178506,
+  "failure_destination_error_mm": 436.59394848770177,
   "human_source": "First 148 frames of source-verified two EgoVerse training excerpts; source video manifest identifies recordings and frame ranges.",
   "clip_result_sha256": [
-    "12c7ee672ad8683783988a26004adf2b49029b60fd98887d67f6187730838182",
-    "e21ee97866e464e3af722c6d15050c9816b3563a287603b7092aa58302879c53"
+    "6903d1c2d07d48bed384e817c8c1f2f390f9116f83a67c4fd0048417f6768d29",
+    "9dd7dc1f0794945cd00564254d66a85c5dc51298b4cbf398e8b24b4ea7b9dbe5"
   ]
 }

@@ -59,7 +59,7 @@ def corrected_results():
         for key, label in labels:
             row = physical['methods'][key]
             lines.append(f'| {label} | {row["num_success"]}/60 | {1000*row["mean_error_m"]:.2f} | {1000*row["median_error_m"]:.2f} |')
-        lines += ['', 'The analysis recomputes success and final error from physical states and checks all 481 observed pre-event samples, physical prefix states, and commanded prefixes for exact pairing. Failed grasps remain in the mean. The two planned fresh hue-physics arms were removed under the deadline amendment before vision outcomes were inspected; fresh hue results above are image-only. Selected video replays are excluded.', '']
+        lines += ['', 'The analysis recomputes success and final error from physical states and checks all 481 observed pre-event samples, physical prefix states, and commanded prefixes for exact pairing. Failed grasps remain in the mean. The two planned fresh hue-physics arms were removed under the deadline amendment before any fresh camera-driven physical outcomes were available; fresh hue results above are image-only. Selected video replays are excluded.', '']
     else:
         lines += ['The fresh six-condition cohort is still being verified. No partial success statistics are included. Rerun `python src/make_result_index.py` after `results/sim/corrected_test/analysis.json` passes the complete 360-rollout audit.', '']
     lines += ['## Earlier cohorts: separate evidence', '',
@@ -83,7 +83,7 @@ def make():
     ] + corrected_results() + [
         '### Forecasting human motion',
         '',
-        'The model sees the first half of each movement. All methods predict the same 49 future samples. Errors give each recording equal weight. Neural seeds are averaged within the recording before computing the root mean squared error in centimeters.',
+        'The model sees the first half of each movement. All methods predict the same 49 future samples. Errors give each recording equal weight. Seed-specific squared errors are averaged within each recording before computing the root mean squared error in centimeters; predictions are not ensembled.',
         '',
         '| Held-out laboratory | Recordings | Straight path | Ridge on latest position | Feedforward network | Recurrent network |',
         '|---|---:|---:|---:|---:|---:|'

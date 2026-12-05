@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "checks": {
+    "all_six_arms_three_seeds_common1520_updates": true,
+    "model_parameter_counts_match_sources": true,
+    "fresh_image_metrics_match_analysis": true,
+    "paired_intervals_recording_or_scene_units_disclosed": true,
+    "selected_checkpoint_budget_not_claimed_identical_steps": true,
+    "human_same_training_recordings_disclosed": true,
+    "single_Wang_operator_and_previously_seen_test_scope_disclosed": true,
+    "lack_of_added_neural_history_benefit_disclosed": true,
+    "late_motion_overfitting_and_visual_coverage_failure_distinguished": true,
+    "corrected_broad_optimization_limit_and_cancelled_extension_disclosed": true,
+    "physical_primary_carrier_separate_from_forecasting_models": true,
+    "README_preserves_delivered_results_with_new_wrapper": true,
+    "partial_physics_excluded_from_index": true,
+    "documented_new_wrapper_and_runner_CLI_help_checked": true,
+    "main_video_distinct_scenes_and_offline_replay_disclosed": true,
+    "all360_outcomes_and_means_independently_recomputed": true,
+    "sampled5_scenes_all6_conditions_observed_and_commanded_prefixes_identical": true,
+    "reported_paired_physical_CIs_independently_recomputed": true,
+    "final_paper_six_row_physical_table_matches_verified_data": true,
+    "extension_cancellation_before_fresh_scoring_and_hue_physics_cancellation_before_execution_distinguished": true
+  },
+  "pending": [],
+  "source_sha256": {
+    "report/main.tex": "a3a571c1f22df8840877e074dd20c1f0835e474e965875a1770913c17764cab0",
+    "report/vision_revision_results.tex": "53dfcbf43c685d74e0490ce38477371c3aef6ee6f3b13b15e1303f8db0ad05a7",
+    "report/visual_full_table.tex": "5d9387f0a12dc27fd4718d56d5735f1eca8c6d2cea793be62d138d0d37090992",
+    "README.md": "61a785acfb4b1b5e8a3ee33fe9e5e56bf06ae60d224d513c339fc1d9bae62a1f",
+    "src/make_result_index.py": "f5b4de819f3e7602e4f136e3bae21bd77aa8e2eac8a76168295b6573858934b7",
+    "report/fresh_robot_table.tex": "57141317edb340a3bbed3d23fa129a8affc2f193674524944da95aa6bedbbf04"
+  },
+  "physical_scene_count": 60,
+  "physical_retained_trials": 360,
+  "physical_analysis_sha256": "b76e81ebee9640a6ae7b301879699769419d4da9a6b99e1720e3caa7eb066dc3"
+}

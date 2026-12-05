@@ -1,0 +1,23 @@
+{
+  "methods": [
+    "smooth_correction",
+    "frozen"
+  ],
+  "workers": 1,
+  "started_at_local": "2026-12-04T23:02:05.549634-08:00",
+  "worker_results": [
+    {
+      "methods": [
+        "smooth_correction",
+        "frozen"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 1119.5658376000356,
+      "start_offset_seconds": 0.0009399000555276871,
+      "end_offset_seconds": 1119.5667797001079
+    }
+  ],
+  "status": "complete",
+  "experiment_wall_seconds": 1119.5681674000807,
+  "finished_at_local": "2026-12-04T23:20:45.118209-08:00"
+}

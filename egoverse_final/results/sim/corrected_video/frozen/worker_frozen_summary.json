@@ -1,0 +1,24 @@
+{
+  "backend": "Isaac Sim4.5 / CPU PhysX dynamics and D3D12 RTX rendering",
+  "scene_seed": 2026120412,
+  "split": "test",
+  "num_rollouts": 1,
+  "wall_seconds_including_one_startup": 49.96708650002256,
+  "methods": [
+    {
+      "method": "frozen",
+      "num_trials": 1,
+      "num_success": 0,
+      "num_inside_bin": 0,
+      "success_rate": 0.0,
+      "mean_destination_error_m": 0.1532429853431318,
+      "mean_transport_tcp_rmse_m": 0.00987530470894709,
+      "rollout_wall_seconds": 15.727877400116995
+    }
+  ],
+  "note": "New fixed paired scenes. Bin is externally shifted at2s transport; cube evolves by contact physics. All methods share original endpointBC path until the event. No test-driven tuning.",
+  "selected_trial_ids": [
+    0
+  ],
+  "purpose": "Dynamic-goal feedback comparison; videos, if requested, are caption-free."
+}

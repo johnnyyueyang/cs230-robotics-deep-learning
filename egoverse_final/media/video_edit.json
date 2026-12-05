@@ -13,15 +13,15 @@
     },
     {
       "file": "trial_000.mp4",
-      "sha256": "c7753fbd83b9a6395181814f51453ed95e332e2d387b8723e28d0b115e258c52",
+      "sha256": "04c38fc5fbe965569bd341fc07386f9941be437fddc7e0cebab8443c7f8219bc",
       "start": 148,
       "frames": 250,
       "hold": 18,
       "caption": "Success"
     },
     {
-      "file": "trial_000.mp4",
-      "sha256": "b52b69d11e5b2e9968d9618879199918cb85ff9ed9e17354f9ef3a17f668835d",
+      "file": "trial_001.mp4",
+      "sha256": "556eeb9209f865105cd77625a9ee080dfd467ab968f84ff8702f42ae754544be",
       "start": 416,
       "frames": 250,
       "hold": 18,

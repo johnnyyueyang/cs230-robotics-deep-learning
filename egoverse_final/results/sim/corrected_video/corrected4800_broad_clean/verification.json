@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "scope": "Selected offline benchmark replays with frozen image predictions; not live inference and not additional independent trials. Scene0 predesignated before results.",
+  "results": [
+    {
+      "trial_id": 0,
+      "method": "vision_smooth",
+      "reference_group": "corrected4800_broad_clean",
+      "checks": {
+        "all250_physical_trace_rows_exact": true,
+        "all481_measured_prefix_samples_exact": true,
+        "all960_transport_targets_exact": true,
+        "input_hash_same": true,
+        "predictions_hash_same": true,
+        "outcome_same": true,
+        "render_advances_zero_physics_time": true,
+        "video_250frames_at24fps": true,
+        "frozen_source_hash_matches": true
+      },
+      "success": true,
+      "destination_error_m": 0.0030397557033178505,
+      "video": "outputs\\egoverse_final\\results\\sim\\corrected_video\\corrected4800_broad_clean\\vision_smooth\\trial_000.mp4",
+      "video_sha256": "04c38fc5fbe965569bd341fc07386f9941be437fddc7e0cebab8443c7f8219bc"
+    },
+    {
+      "trial_id": 1,
+      "method": "vision_smooth",
+      "reference_group": "corrected4800_broad_clean",
+      "checks": {
+        "all250_physical_trace_rows_exact": true,
+        "all481_measured_prefix_samples_exact": true,
+        "all960_transport_targets_exact": true,
+        "input_hash_same": true,
+        "predictions_hash_same": true,
+        "outcome_same": true,
+        "render_advances_zero_physics_time": true,
+        "video_250frames_at24fps": true,
+        "frozen_source_hash_matches": true
+      },
+      "success": false,
+      "destination_error_m": 0.4365939484877018,
+      "video": "outputs\\egoverse_final\\results\\sim\\corrected_video\\corrected4800_broad_clean\\vision_smooth\\trial_001.mp4",
+      "video_sha256": "556eeb9209f865105cd77625a9ee080dfd467ab968f84ff8702f42ae754544be"
+    }
+  ]
+}

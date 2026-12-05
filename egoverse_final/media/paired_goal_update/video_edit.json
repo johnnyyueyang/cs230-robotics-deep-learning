@@ -1,0 +1,31 @@
+{
+  "fps": 24,
+  "frames": 684,
+  "duration_seconds": 28.5,
+  "clips": [
+    {
+      "file": "egoverse_to_franka_showcase.mp4",
+      "sha256": "71dd58a93382767cd383b7647c31626477f43fde6b72746651ef3bf0d754917a",
+      "start": 0,
+      "frames": 148,
+      "hold": 0,
+      "caption": "EgoVerse \u00b7 \u00bd speed"
+    },
+    {
+      "file": "trial_000.mp4",
+      "sha256": "04c38fc5fbe965569bd341fc07386f9941be437fddc7e0cebab8443c7f8219bc",
+      "start": 148,
+      "frames": 250,
+      "hold": 18,
+      "caption": "Success"
+    },
+    {
+      "file": "trial_000.mp4",
+      "sha256": "01e98c5d102db72f703ef1278efbb8410b8f15e300d5b6d4b678ae31076356c1",
+      "start": 416,
+      "frames": 250,
+      "hold": 18,
+      "caption": "Failure"
+    }
+  ]
+}

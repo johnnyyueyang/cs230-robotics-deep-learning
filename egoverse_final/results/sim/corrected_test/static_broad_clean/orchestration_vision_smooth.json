@@ -1,0 +1,21 @@
+{
+  "methods": [
+    "vision_smooth"
+  ],
+  "workers": 1,
+  "started_at_local": "2026-12-04T23:29:04.559608-08:00",
+  "worker_results": [
+    {
+      "methods": [
+        "vision_smooth"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 563.2827781999949,
+      "start_offset_seconds": 0.00069650006480515,
+      "end_offset_seconds": 563.2834771999624
+    }
+  ],
+  "status": "complete",
+  "experiment_wall_seconds": 563.2846291000023,
+  "finished_at_local": "2026-12-04T23:38:27.844575-08:00"
+}

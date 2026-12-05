@@ -55,5 +55,12 @@
       "path": "robot_table.tex",
       "sha256": "72f176270f01ab6f1f6c64877d9f1af444ac3258610ff2d2ca49b04a59614c2b"
     }
-  ]
+  ],
+  "extracted_source_build": {
+    "passed": true,
+    "pages": 11,
+    "extracted_text_exact_match": true,
+    "pdf_sha256": "1cdbd6472285b33efe55c7a40c20348a4d66ae7a030ef3a5e7f5006e2f1fb74c",
+    "all_rendered_pages_byte_identical": true
+  }
 }

@@ -1,0 +1,10 @@
+{
+  "method": "smooth_correction",
+  "num_trials": 60,
+  "num_success": 57,
+  "num_inside_bin": 57,
+  "success_rate": 0.95,
+  "mean_destination_error_m": 0.030134130333758346,
+  "mean_transport_tcp_rmse_m": 0.014594000731265603,
+  "rollout_wall_seconds": 596.1026641009375
+}

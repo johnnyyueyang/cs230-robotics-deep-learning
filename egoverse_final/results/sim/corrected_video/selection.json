@@ -1,0 +1,13 @@
+{
+  "recorded_at_local": "2026-12-04T23:40:47.202914-08:00",
+  "condition": "corrected4800_broad_clean",
+  "success_scene": 0,
+  "success_selection": "Scene0 predesignated before outcomes",
+  "failure_scene": 1,
+  "failure_selection": "Deterministic lowest-ID failure after all60condition outcomes; no model/controller changes",
+  "failure_never_lifted": true,
+  "failure_max_cube_z_m": 0.021350543946027756,
+  "prediction_sha256": "31c0a91390f7ef54c8c4e91ead62af9b3015f5afdb24347f56643a610b7285d7",
+  "replay_type": "Frozen offline image-prediction benchmark replay, not live inference",
+  "statistics": "Selected repeats excluded from360rollouts on60paired scenes"
+}
