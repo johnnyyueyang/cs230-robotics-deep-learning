@@ -1,39 +1,43 @@
 {
   "archive": "egoverse_final_overleaf.zip",
-  "sha256": "ac3b14ad9cf8a9dc446b02bc80bf076eac679231cf948c82b5e9c9d5f56769fc",
-  "bytes": 463832,
+  "sha256": "02826068225e75f45710ebdbad191073512eb3c664dff2a50df5340aeb868f0c",
+  "bytes": 1299265,
   "compiler": "XeLaTeX recommended; local verification uses Tectonic 0.17.0",
   "relative_references_only": true,
   "style_matches_verified_source": true,
-  "report_submission_ready": false,
+  "report_submission_ready": true,
   "files": [
     {
       "path": "README.txt",
-      "sha256": "3ce66802c32deea2b732ac72110fea6f54d7aa890fc0677779bbc3499e39fa5b"
+      "sha256": "7b197e7244dcb82478128e5e7148196168fc3056e2c03538a30204a6479664d1"
     },
     {
       "path": "build_report.ps1",
       "sha256": "9f1d6bf036c6d575376bd48c8011ec5b34ad2d54dc56187d84bc421ba4a462a4"
     },
     {
-      "path": "continuity_table.tex",
-      "sha256": "e5e5614b109c795f0c1dbb422f75fabd72b56868ce0fc2df8dcd87591c5df3f6"
+      "path": "figures/camera_coverage.pdf",
+      "sha256": "0257f0d6c8282fe2272dec1144cb28e2b04f6a3dc709809d4c7249058596428d"
     },
     {
-      "path": "figures/appearance_robustness.pdf",
-      "sha256": "58f1ef9e48bb6a569eafe2b9cb204a4524a759ca1cc1331cf8e931914c01b445"
+      "path": "figures/corrected_learning.pdf",
+      "sha256": "c87899542bcc39a15d5ca8863e84cbfd2f5f47a360349a3618877723afed7050"
+    },
+    {
+      "path": "figures/fresh_robot_execution.jpg",
+      "sha256": "b16529257d471e1d77c8ceae9403962e148035d3a949666f214e750963d33295"
     },
     {
       "path": "figures/main_learning_figure.pdf",
       "sha256": "8f5fe480b81f54335a92ec376bd420b12f0c1bcff5efc841e0c7a4d4d2a8185c"
     },
     {
-      "path": "figures/paired_robot_execution.jpg",
-      "sha256": "2aeda9aaa031e166665302a5f592ad374a71b8005155ecb031118eb19f858294"
+      "path": "figures/model_pipeline.pdf",
+      "sha256": "a559595f23c16d11d57a869cd4df18cec6811d48014f7b963e59ca0778a394f2"
     },
     {
-      "path": "figures/scene0_localization.png",
-      "sha256": "ded26638d398eb4c32c0faf519e3883142589a62877c0b6b21f4976c87b1ca9d"
+      "path": "fresh_robot_table.tex",
+      "sha256": "57141317edb340a3bbed3d23fa129a8affc2f193674524944da95aa6bedbbf04"
     },
     {
       "path": "learning_table.tex",
@@ -41,7 +45,7 @@
     },
     {
       "path": "main.tex",
-      "sha256": "65d6737afb112775ca39c251057ef00bff0632400703499eb609b0c74396eabd"
+      "sha256": "1c4306c0b1252338dd589515c6925a049edd51ac2eaab79c07faff11a145d6a0"
     },
     {
       "path": "neurips_2026.sty",
@@ -49,18 +53,65 @@
     },
     {
       "path": "references.bib",
-      "sha256": "5a415347770d03f2cd36c535ddb05bc0da29e5e30c77b391fd69a6126f22459b"
+      "sha256": "3f55c2278b535ed6cfc32d03b933bd88952623980b8145ba07f2139e3be1d250"
     },
     {
-      "path": "robot_table.tex",
-      "sha256": "72f176270f01ab6f1f6c64877d9f1af444ac3258610ff2d2ca49b04a59614c2b"
+      "path": "vision_revision_results.tex",
+      "sha256": "d0865257d88fcc4ba508bfe46bfc4ee347f083311093d36fe1f4b9b327df8342"
+    },
+    {
+      "path": "visual_full_table.tex",
+      "sha256": "5d9387f0a12dc27fd4718d56d5735f1eca8c6d2cea793be62d138d0d37090992"
     }
   ],
-  "extracted_source_build": {
+  "independent_archive_rebuild": {
     "passed": true,
-    "pages": 11,
-    "extracted_text_exact_match": true,
-    "pdf_sha256": "1cdbd6472285b33efe55c7a40c20348a4d66ae7a030ef3a5e7f5006e2f1fb74c",
-    "all_rendered_pages_byte_identical": true
+    "page_count": 10,
+    "pdf_text_identical": true,
+    "all_rendered_pages_identical": true,
+    "rendered_pages": [
+      {
+        "page": 1,
+        "render_sha256": "5652e2ce4cc71c3fcb79149aacfc438a7a6b579f4bdb512b075feca0720d4cdf"
+      },
+      {
+        "page": 2,
+        "render_sha256": "c8ae85a52d0b23cd38c7e55f8c08196e97ec2d906e54084e7d782004fd3cfaba"
+      },
+      {
+        "page": 3,
+        "render_sha256": "fa88ae18ede5300b141e56862881eaa5d17f89c39f10effabc7675bc50310dde"
+      },
+      {
+        "page": 4,
+        "render_sha256": "c02a7b14ca22f6e9858becd2725886f1e14c66e5ba2be525fc00fdbd42213b76"
+      },
+      {
+        "page": 5,
+        "render_sha256": "65fc4f8de1ad01b5116348093b1fb51f4483bead69df8e7b5f53e4b8f8b30022"
+      },
+      {
+        "page": 6,
+        "render_sha256": "4a4f170c6766420ee25e88087aba8e786c37344128b94e5005e69c3742c43d2e"
+      },
+      {
+        "page": 7,
+        "render_sha256": "00c39198e612eaf74c6571264a19f2136e370c25059721f8dfc96c0e56f3a367"
+      },
+      {
+        "page": 8,
+        "render_sha256": "c07c9910a757dcffa2f66ea3763ba435495d4d4a2c1365a1de447671c8549e7a"
+      },
+      {
+        "page": 9,
+        "render_sha256": "aa386c88a55bf52f3829e9d42f562dabb9e58493d195accf04446bde0d79496a"
+      },
+      {
+        "page": 10,
+        "render_sha256": "014acf0e3b6131ecfa5d3ab3c21cef407672af03c6414f38bf572bb6e34ad5a5"
+      }
+    ],
+    "compiler": "Tectonic",
+    "render_dpi": 125
   }
 }

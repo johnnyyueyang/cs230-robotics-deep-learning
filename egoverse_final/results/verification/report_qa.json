@@ -1,14 +1,14 @@
 {
   "technical_and_visual_qa_passed": true,
-  "submission_ready": false,
-  "status": "author_original_analysis_required",
+  "submission_ready": true,
+  "status": "complete_report",
   "main_pages": 5,
-  "total_pages": 11,
+  "total_pages": 10,
   "supplement_starts_page": 6,
   "pdf": "report/main.pdf",
-  "pdf_sha256": "a56178cf352ecbe6c52e2c41d04e1ecba8e186fb5f75cabd2f79816843a399c9",
-  "pdf_bytes": 503749,
-  "source_sha256": "65d6737afb112775ca39c251057ef00bff0632400703499eb609b0c74396eabd",
+  "pdf_sha256": "35b6b2702b91ae97b1d9d40ae15a10359ad879f60a166a73614933c446f8c5d6",
+  "pdf_bytes": 1365485,
+  "source_sha256": "1c4306c0b1252338dd589515c6925a049edd51ac2eaab79c07faff11a145d6a0",
   "template_archive_sha256": "9c44b15beadb58f229641bf31ab2b62656bcb46d60b29ef58e18c2973a2737a7",
   "template_style_sha256": "852f1f4b28ca2d2d46a48318957ac96062fa82f7d6506f6caab16e6cf16b495c",
   "rendering": "Poppler pdftoppm at 125 dpi",
@@ -23,8 +23,7 @@
       7,
       8,
       9,
-      10,
-      11
+      10
     ],
     "clipping": false,
     "overlap": false,
@@ -34,47 +33,43 @@
   "rendered_pages": [
     {
       "path": "results\\verification\\report_pages\\page-01.png",
-      "sha256": "d1a397cd0d9b38d8c79c4da4f0045184e005b98527a15adea1d9804e723a8a58"
+      "sha256": "5652e2ce4cc71c3fcb79149aacfc438a7a6b579f4bdb512b075feca0720d4cdf"
     },
     {
       "path": "results\\verification\\report_pages\\page-02.png",
-      "sha256": "3b1fb934410dfd1396f1229a6b425942d7a0d8a3b2fd715ab4ba8265977384f1"
+      "sha256": "c8ae85a52d0b23cd38c7e55f8c08196e97ec2d906e54084e7d782004fd3cfaba"
     },
     {
       "path": "results\\verification\\report_pages\\page-03.png",
-      "sha256": "91b564071dd864cb03ae79b4494f6b2930f1170fad3452bd1875c427210a66e0"
+      "sha256": "fa88ae18ede5300b141e56862881eaa5d17f89c39f10effabc7675bc50310dde"
     },
     {
       "path": "results\\verification\\report_pages\\page-04.png",
-      "sha256": "cdfe3075c15d48544f17dea6c7edcd3d0e6a5ab88a66b35278bb54b08e2382fa"
+      "sha256": "c02a7b14ca22f6e9858becd2725886f1e14c66e5ba2be525fc00fdbd42213b76"
     },
     {
       "path": "results\\verification\\report_pages\\page-05.png",
-      "sha256": "78c9b0675544b44bc6dfc9bc7e0a3a6fb6aed0833fe21b37a9992df2d9ff701b"
+      "sha256": "65fc4f8de1ad01b5116348093b1fb51f4483bead69df8e7b5f53e4b8f8b30022"
     },
     {
       "path": "results\\verification\\report_pages\\page-06.png",
-      "sha256": "f943da1057d00c637d25e3416abe3653cdb94a3cb4f489ef8c76b1f32c99353e"
+      "sha256": "4a4f170c6766420ee25e88087aba8e786c37344128b94e5005e69c3742c43d2e"
     },
     {
       "path": "results\\verification\\report_pages\\page-07.png",
-      "sha256": "96f10042c142eea5ac486c0174011eca64e2f69f6dfd22b21e578c78ff5d01a8"
+      "sha256": "00c39198e612eaf74c6571264a19f2136e370c25059721f8dfc96c0e56f3a367"
     },
     {
       "path": "results\\verification\\report_pages\\page-08.png",
-      "sha256": "1aaf49008ee0c40a92b0fb9f03f851fffb3f3bddd56b7ed686cb1ec88c2f8e5a"
+      "sha256": "c07c9910a757dcffa2f66ea3763ba435495d4d4a2c1365a1de447671c8549e7a"
     },
     {
       "path": "results\\verification\\report_pages\\page-09.png",
-      "sha256": "06482ec730df49c155b58c0dc7329b35b45464d0f706231e6d9c37d0be08b87c"
+      "sha256": "aa386c88a55bf52f3829e9d42f562dabb9e58493d195accf04446bde0d79496a"
     },
     {
       "path": "results\\verification\\report_pages\\page-10.png",
-      "sha256": "d2aaab69d6e6bec475354d6fa107f88f7c3f2e2a102bb3c8035561a59fa0b2b1"
-    },
-    {
-      "path": "results\\verification\\report_pages\\page-11.png",
-      "sha256": "a09a2e6d04fa3a22795cca06c142bcbb42e9aa30ee115cfefbecfed480284ef8"
+      "sha256": "014acf0e3b6131ecfa5d3ab3c21cef407672af03c6414f38bf572bb6e34ad5a5"
     }
   ],
   "checks": {
@@ -85,16 +80,20 @@
     "all_required_sections": true,
     "no_overfull_or_undefined_references": true,
     "no_unresolved_technical_placeholders": true,
-    "author_status_disclosed": true,
-    "original_authorship_requirement_preserved": true,
+    "no_author_placeholder_or_status_warning": true,
     "all_pages_rendered": true,
+    "fresh_robot_recording_figure_present": true,
     "all_pages_visually_reviewed": true,
     "github_link_present": true,
-    "publication_not_falsely_claimed": true,
-    "primary_robot_evidence_complete": true,
-    "hue_comparison_complete": true,
-    "all_retained_runs_counted": true,
-    "only_one_author_interpretation_slot": true
+    "historical_robot_evidence_complete": true,
+    "historical_hue_comparison_complete": true,
+    "historical_retained_runs_counted": true,
+    "corrected_data_and_18_fit_verification_passed": true,
+    "fresh_360_physics_rollouts_verified": true,
+    "deadline_amendment_before_test": true,
+    "partial_extension_excluded": true,
+    "no_provisional_physics_text": true,
+    "main_motion_overfit_diagnosis": true
   },
   "scope_review": [
     "Motion and image supervision distinguished",
@@ -102,13 +101,15 @@
     "Reused milestone test recordings distinguished from new robot scenes",
     "All-trial robot errors retained with shared-scene uncertainty",
     "Original milestone measurements separated from new experiments",
-    "Human author contribution not fabricated",
-    "Primary 600-run comparison separated from 120-run hue experiment on the same 60 scenes",
+    "Human contribution and AI implementation, analysis, and writing disclosed accurately",
+    "Fresh 360-rollout, 60-scene comparison separated from historical 720 and milestone 600 executions",
     "Same human training data and one-operator uncertainty disclosed",
     "Within-model prefix ablation distinguished from changed milestone architecture/training",
-    "Camera calibration pose defect and paired renderer diagnostic disclosed",
-    "Clean-accuracy cost and weaker desaturation result retained",
-    "Live perception demonstration separated from matched prediction replay and real-time control",
+    "Camera calibration pose defect, matched 1200-image correction, and 4800-image size contrast disclosed",
+    "Mild-model hue/desaturation failures retained; corrected broad augmentation improves selected appearance conditions only",
+    "Single-update matched prediction replay distinguished from continuous or real-time visual control",
+    "Triggered convergence gate and external-deadline cancellation before fresh-test access disclosed",
+    "Fixed optimization dose and corrected validation shared across all eighteen fits",
     "CPU physics, GPU rendering, observed memory sample and overlapping timings distinguished"
   ]
 }
