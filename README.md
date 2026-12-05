@@ -20,7 +20,6 @@ The bootstrap verifies the saved human data and model weights. It unpacks the ru
 The method compares two neural motion architectures with a straight path from the last observed hand position to the goal. It also compares learned bin localization with classical color segmentation. All derived human data retain the EgoVerse source license, Creative Commons Attribution-ShareAlike 4.0. The MIT license in this repository applies to the code. The NVIDIA simulator and robot asset are obtained from their respective official distributions.
 
 [EgoVerse dataset and paper](https://egoverse.ai/)
-
-The revised paper is in [egoverse_final/report/main.pdf](egoverse_final/report/main.pdf). Its main text uses five pages of the supplied CS230 template. The [Overleaf archive](egoverse_final_overleaf.zip) includes the exact style and the figures. The [supplementary video](egoverse_final/media/final_demo.mp4) begins with actual human training footage, then shows the final model's success and failure. The looping preview above preserves the full 28.5-second sequence at reduced resolution.
+with actual human training footage, then shows the final model's success and failure. The looping preview above preserves the full 28.5-second sequence at reduced resolution.
 
 Explore [motion learning](egoverse_final/src/learning), [camera estimation](egoverse_final/src/vision), and [Isaac simulation](egoverse_final/src/sim). The complete result comparisons are indexed in [the study guide](egoverse_final/README.md).
