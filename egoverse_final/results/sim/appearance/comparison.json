@@ -1,0 +1,31 @@
+{
+  "condition": "Same prespecified novel-hue transform applied offline to all 60 post-shift camera images.",
+  "methods": [
+    "standard_heatmap_seed0",
+    "broadly_augmented_heatmap_seed0"
+  ],
+  "physics_controller": "vision_smooth, unchanged smooth adjustment of the original EgoVerse transfer path",
+  "independent_paired_scenes": 60,
+  "standard_mean_error_mm": 824.8427730950377,
+  "augmented_mean_error_mm": 59.44200587258034,
+  "standard_successes": 0,
+  "augmented_successes": 50,
+  "standard_ik_failed_queries": 12870,
+  "augmented_ik_failed_queries": 0,
+  "standard_scenes_with_ik_failure": 60,
+  "augmented_scenes_with_ik_failure": 0,
+  "augmented_minus_standard_error_mm": -765.4007672224575,
+  "paired_95_percent_interval_error_mm": [
+    -954.2080475952922,
+    -599.8935406190351
+  ],
+  "augmented_minus_standard_success_rate": 0.8333333333333334,
+  "paired_95_percent_interval_success_rate": [
+    0.7333333333333333,
+    0.9166666666666666
+  ],
+  "augmented_only_success": 50,
+  "standard_only_success": 0,
+  "paired_exact_mcnemar_p": 1.7763568394002505e-15,
+  "paired_pre_event_traces_verified": true
+}

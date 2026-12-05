@@ -1,0 +1,75 @@
+{
+  "train": {
+    "count": 60,
+    "matched_bin_centers_and_pose_ids": true,
+    "upper_arm_crop_xyxy": [
+      60,
+      12,
+      116,
+      55
+    ],
+    "mean_pixel_std_across_poses_before": 1.038378498407216,
+    "mean_pixel_std_across_poses_after": 14.728805924621362,
+    "median_paired_pixel_absolute_difference": 28.33575581395349,
+    "maximum_realized_vs_requested_joint_delta": 0.3158749166534425
+  },
+  "val": {
+    "count": 60,
+    "matched_bin_centers_and_pose_ids": true,
+    "upper_arm_crop_xyxy": [
+      60,
+      12,
+      116,
+      55
+    ],
+    "mean_pixel_std_across_poses_before": 0.7686917746653384,
+    "mean_pixel_std_across_poses_after": 14.958106157238824,
+    "median_paired_pixel_absolute_difference": 28.32094407530454,
+    "maximum_realized_vs_requested_joint_delta": 0.45791465911865226,
+    "frozen_seed0_localization": {
+      "cyan": {
+        "before": {
+          "mean_mm": 2.7827914882052145,
+          "median_mm": 2.611342707456344,
+          "p90_mm": 4.560438913872464,
+          "max_mm": 9.42474767961906
+        },
+        "after": {
+          "mean_mm": 4.101081803542503,
+          "median_mm": 2.2538027728872976,
+          "p90_mm": 4.8713311505255925,
+          "max_mm": 55.60984983898663
+        }
+      },
+      "standard": {
+        "before": {
+          "mean_mm": 2.4911477754547198,
+          "median_mm": 2.119981526294553,
+          "p90_mm": 4.34297026071183,
+          "max_mm": 8.503267160412774
+        },
+        "after": {
+          "mean_mm": 12.624477715944156,
+          "median_mm": 8.247441964754621,
+          "p90_mm": 20.392733978298807,
+          "max_mm": 109.17427703604638
+        }
+      },
+      "augmented": {
+        "before": {
+          "mean_mm": 5.911746867899177,
+          "median_mm": 5.298300544417441,
+          "p90_mm": 10.058793832959559,
+          "max_mm": 17.757936812575537
+        },
+        "after": {
+          "mean_mm": 54.55558135486917,
+          "median_mm": 41.1963088587334,
+          "p90_mm": 110.43042146321984,
+          "max_mm": 277.7265807496241
+        }
+      }
+    }
+  },
+  "scope": "Post-hoc paired image diagnostic; the external test images were unchanged. Frozen models were evaluated only. Dynamics update can alter visible state of the arm; camera and bin centers stay fixed."
+}

@@ -1,0 +1,422 @@
+{
+  "scene_count": 60,
+  "training_seeds": 3,
+  "metrics": {
+    "neutral": {
+      "standard_heatmap": {
+        "mean_mm": 6.587821017691047,
+        "median_scene_mm": 6.000201837235371,
+        "p90_scene_mm": 10.529630379510602,
+        "per_seed_mean_mm": [
+          6.35410338375292,
+          6.859208663423884,
+          6.550151005896338
+        ]
+      },
+      "augmented_heatmap": {
+        "mean_mm": 85.58950015914297,
+        "median_scene_mm": 85.83689671763429,
+        "p90_scene_mm": 144.8101781339096,
+        "per_seed_mean_mm": [
+          45.38942905365991,
+          61.31554085425676,
+          150.06353056951224
+        ]
+      },
+      "cyan_quadratic": {
+        "mean_mm": 2.584845652358472,
+        "median_scene_mm": 2.671367740998311,
+        "p90_scene_mm": 3.8308464823095356,
+        "per_seed_mean_mm": [
+          2.584845652358472
+        ]
+      },
+      "saturation_geometry": {
+        "mean_mm": 28.608661744138946,
+        "median_scene_mm": 24.321185812661742,
+        "p90_scene_mm": 49.34827365368509,
+        "per_seed_mean_mm": [
+          28.608661744138946
+        ],
+        "components_found": 60
+      }
+    },
+    "warm_dim": {
+      "standard_heatmap": {
+        "mean_mm": 8.250400843484389,
+        "median_scene_mm": 7.4450238319588955,
+        "p90_scene_mm": 13.161707560148386,
+        "per_seed_mean_mm": [
+          8.513968685625096,
+          8.337372160503447,
+          7.8998616843246205
+        ]
+      },
+      "augmented_heatmap": {
+        "mean_mm": 57.929467750718466,
+        "median_scene_mm": 57.73967172929442,
+        "p90_scene_mm": 91.50007985975697,
+        "per_seed_mean_mm": [
+          33.01368859035804,
+          46.07819121483441,
+          94.69652344696291
+        ]
+      },
+      "cyan_quadratic": {
+        "mean_mm": 162.38363133641968,
+        "median_scene_mm": 156.28156902368625,
+        "p90_scene_mm": 251.29664736608325,
+        "per_seed_mean_mm": [
+          162.38363133641968
+        ]
+      },
+      "saturation_geometry": {
+        "mean_mm": 118.13567191553607,
+        "median_scene_mm": 107.24655483195443,
+        "p90_scene_mm": 173.91541389438692,
+        "per_seed_mean_mm": [
+          118.13567191553607
+        ],
+        "components_found": 60
+      }
+    },
+    "hue_shift": {
+      "standard_heatmap": {
+        "mean_mm": 2156.3742296105547,
+        "median_scene_mm": 2169.274495657973,
+        "p90_scene_mm": 2287.35981281494,
+        "per_seed_mean_mm": [
+          2175.547663833586,
+          2173.6453001260898,
+          2119.929724871989
+        ]
+      },
+      "augmented_heatmap": {
+        "mean_mm": 82.28294480055487,
+        "median_scene_mm": 81.31078827873337,
+        "p90_scene_mm": 138.02636252714942,
+        "per_seed_mean_mm": [
+          48.30841901932404,
+          73.32382397465717,
+          125.2165914076834
+        ]
+      },
+      "cyan_quadratic": {
+        "mean_mm": 167.24938951839488,
+        "median_scene_mm": 156.28156902368625,
+        "p90_scene_mm": 264.00722553877375,
+        "per_seed_mean_mm": [
+          167.24938951839488
+        ]
+      },
+      "saturation_geometry": {
+        "mean_mm": 28.608661744138946,
+        "median_scene_mm": 24.321185812661742,
+        "p90_scene_mm": 49.34827365368509,
+        "per_seed_mean_mm": [
+          28.608661744138946
+        ],
+        "components_found": 60
+      }
+    },
+    "desaturated": {
+      "standard_heatmap": {
+        "mean_mm": 152.36294384147357,
+        "median_scene_mm": 157.61928577808197,
+        "p90_scene_mm": 241.15237581164985,
+        "per_seed_mean_mm": [
+          205.98505899966324,
+          50.44734951606538,
+          200.65642300869214
+        ]
+      },
+      "augmented_heatmap": {
+        "mean_mm": 303.39890585800663,
+        "median_scene_mm": 336.5523016757613,
+        "p90_scene_mm": 420.46426650379726,
+        "per_seed_mean_mm": [
+          177.44960396224977,
+          314.6031960375889,
+          418.14391757418093
+        ]
+      },
+      "cyan_quadratic": {
+        "mean_mm": 162.38363133641968,
+        "median_scene_mm": 156.28156902368625,
+        "p90_scene_mm": 251.29664736608325,
+        "per_seed_mean_mm": [
+          162.38363133641968
+        ]
+      },
+      "saturation_geometry": {
+        "mean_mm": 28.39213425231749,
+        "median_scene_mm": 24.64127048963271,
+        "p90_scene_mm": 49.61532526738989,
+        "per_seed_mean_mm": [
+          28.39213425231749
+        ],
+        "components_found": 60
+      }
+    }
+  },
+  "paired_statistics": {
+    "neutral": {
+      "standard_heatmap": {
+        "mean_mm": 6.587821017691048,
+        "scene_bootstrap_ci_mm": [
+          5.88511086451186,
+          7.332890751944891
+        ]
+      },
+      "augmented_heatmap": {
+        "mean_mm": 85.58950015914297,
+        "scene_bootstrap_ci_mm": [
+          74.61570562972966,
+          96.9401981700766
+        ]
+      },
+      "cyan_quadratic": {
+        "mean_mm": 2.584845652358472,
+        "scene_bootstrap_ci_mm": [
+          2.2938300491220835,
+          2.870805644643473
+        ]
+      },
+      "saturation_geometry": {
+        "mean_mm": 28.608661744138946,
+        "scene_bootstrap_ci_mm": [
+          23.793374744745435,
+          33.853388480132836
+        ]
+      },
+      "augmented_minus_standard_heatmap": {
+        "mean_difference_mm": 79.0016791414519,
+        "paired_scene_bootstrap_ci_mm": [
+          68.06545701498557,
+          90.32340184129117
+        ]
+      },
+      "augmented_minus_cyan_quadratic": {
+        "mean_difference_mm": 83.00465450678449,
+        "paired_scene_bootstrap_ci_mm": [
+          72.18116852907382,
+          94.21884157468138
+        ]
+      },
+      "augmented_minus_saturation_geometry": {
+        "mean_difference_mm": 56.980838415004015,
+        "paired_scene_bootstrap_ci_mm": [
+          45.14529988821006,
+          68.97986700386873
+        ]
+      }
+    },
+    "warm_dim": {
+      "standard_heatmap": {
+        "mean_mm": 8.250400843484389,
+        "scene_bootstrap_ci_mm": [
+          7.50303358800262,
+          9.048877734790906
+        ]
+      },
+      "augmented_heatmap": {
+        "mean_mm": 57.92946775071846,
+        "scene_bootstrap_ci_mm": [
+          51.013882423903084,
+          64.97747945763572
+        ]
+      },
+      "cyan_quadratic": {
+        "mean_mm": 162.38363133641968,
+        "scene_bootstrap_ci_mm": [
+          147.1521293439056,
+          178.04517274562073
+        ]
+      },
+      "saturation_geometry": {
+        "mean_mm": 118.13567191553607,
+        "scene_bootstrap_ci_mm": [
+          106.56813864580535,
+          129.40461892887257
+        ]
+      },
+      "augmented_minus_standard_heatmap": {
+        "mean_difference_mm": 49.67906690723408,
+        "paired_scene_bootstrap_ci_mm": [
+          43.07846312619154,
+          56.43355866375224
+        ]
+      },
+      "augmented_minus_cyan_quadratic": {
+        "mean_difference_mm": -104.45416358570124,
+        "paired_scene_bootstrap_ci_mm": [
+          -123.80715779568673,
+          -85.18131429709727
+        ]
+      },
+      "augmented_minus_saturation_geometry": {
+        "mean_difference_mm": -60.20620416481763,
+        "paired_scene_bootstrap_ci_mm": [
+          -70.81214604866119,
+          -49.20837753047683
+        ]
+      }
+    },
+    "hue_shift": {
+      "standard_heatmap": {
+        "mean_mm": 2156.3742296105547,
+        "scene_bootstrap_ci_mm": [
+          2121.795335464744,
+          2186.7203210670386
+        ]
+      },
+      "augmented_heatmap": {
+        "mean_mm": 82.28294480055486,
+        "scene_bootstrap_ci_mm": [
+          71.51084762585631,
+          93.61550874918115
+        ]
+      },
+      "cyan_quadratic": {
+        "mean_mm": 167.24938951839488,
+        "scene_bootstrap_ci_mm": [
+          150.04581475059004,
+          185.36750455799205
+        ]
+      },
+      "saturation_geometry": {
+        "mean_mm": 28.608661744138946,
+        "scene_bootstrap_ci_mm": [
+          23.793374744745435,
+          33.853388480132836
+        ]
+      },
+      "augmented_minus_standard_heatmap": {
+        "mean_difference_mm": -2074.09128481,
+        "paired_scene_bootstrap_ci_mm": [
+          -2105.6932289541805,
+          -2038.0717974989984
+        ]
+      },
+      "augmented_minus_cyan_quadratic": {
+        "mean_difference_mm": -84.96644471784003,
+        "paired_scene_bootstrap_ci_mm": [
+          -107.05289871448244,
+          -62.869378071994355
+        ]
+      },
+      "augmented_minus_saturation_geometry": {
+        "mean_difference_mm": 53.67428305641592,
+        "paired_scene_bootstrap_ci_mm": [
+          41.95990929681314,
+          65.68876966041464
+        ]
+      }
+    },
+    "desaturated": {
+      "standard_heatmap": {
+        "mean_mm": 152.36294384147357,
+        "scene_bootstrap_ci_mm": [
+          135.09602835113895,
+          169.70932373380106
+        ]
+      },
+      "augmented_heatmap": {
+        "mean_mm": 303.3989058580066,
+        "scene_bootstrap_ci_mm": [
+          275.12509182500054,
+          331.12700160950646
+        ]
+      },
+      "cyan_quadratic": {
+        "mean_mm": 162.38363133641968,
+        "scene_bootstrap_ci_mm": [
+          147.1521293439056,
+          178.04517274562073
+        ]
+      },
+      "saturation_geometry": {
+        "mean_mm": 28.39213425231749,
+        "scene_bootstrap_ci_mm": [
+          23.576956789714554,
+          33.68355990703592
+        ]
+      },
+      "augmented_minus_standard_heatmap": {
+        "mean_difference_mm": 151.03596201653298,
+        "paired_scene_bootstrap_ci_mm": [
+          119.94402774986258,
+          181.7141516462971
+        ]
+      },
+      "augmented_minus_cyan_quadratic": {
+        "mean_difference_mm": 141.01527452158683,
+        "paired_scene_bootstrap_ci_mm": [
+          107.94516882469635,
+          172.96813384558996
+        ]
+      },
+      "augmented_minus_saturation_geometry": {
+        "mean_difference_mm": 275.0067716056891,
+        "paired_scene_bootstrap_ci_mm": [
+          246.3612940827502,
+          302.9580208677675
+        ]
+      }
+    },
+    "transformed_macro": {
+      "standard_heatmap": {
+        "mean_mm": 772.3291914318376,
+        "scene_bootstrap_ci_mm": [
+          762.3339799445828,
+          779.6220003413608
+        ]
+      },
+      "augmented_heatmap": {
+        "mean_mm": 147.87043946976,
+        "scene_bootstrap_ci_mm": [
+          133.22137575912598,
+          162.3386046329423
+        ]
+      },
+      "cyan_quadratic": {
+        "mean_mm": 164.00555073041141,
+        "scene_bootstrap_ci_mm": [
+          148.308643851932,
+          180.263428398671
+        ]
+      },
+      "saturation_geometry": {
+        "mean_mm": 58.37882263733084,
+        "scene_bootstrap_ci_mm": [
+          54.24808871493526,
+          62.39463693808474
+        ]
+      },
+      "augmented_minus_standard_heatmap": {
+        "mean_difference_mm": -624.4587519620776,
+        "paired_scene_bootstrap_ci_mm": [
+          -638.7352052415343,
+          -610.1822655341898
+        ]
+      },
+      "augmented_minus_cyan_quadratic": {
+        "mean_difference_mm": -16.13511126065147,
+        "paired_scene_bootstrap_ci_mm": [
+          -38.97732442515297,
+          6.449919864231884
+        ]
+      },
+      "augmented_minus_saturation_geometry": {
+        "mean_difference_mm": 89.49161683242912,
+        "paired_scene_bootstrap_ci_mm": [
+          75.05037561121185,
+          103.74751831387027
+        ]
+      }
+    }
+  },
+  "unit": "mm",
+  "uncertainty_unit": "scene; seeds averaged within scene, transforms paired within scene",
+  "causal_scope": "Offline image localization, not transformed-image robot success."
+}

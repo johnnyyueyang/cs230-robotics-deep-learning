@@ -1,0 +1,95 @@
+{
+  "unit": "60 new paired physics scenes",
+  "methods": {
+    "color": {
+      "mean_mm": 2.584845652358472,
+      "median_mm": 2.671367740998311,
+      "p90_mm": 3.8308464823095356,
+      "paired_difference_from_old_goal_mm": -117.41515701792963,
+      "paired_interval_mm": [
+        -125.46584132217144,
+        -109.21159282829824
+      ]
+    },
+    "mean": {
+      "mean_mm": 113.37571326480378,
+      "median_mm": 114.36685558906696,
+      "p90_mm": 171.32430125121388,
+      "paired_difference_from_old_goal_mm": -6.624289405484309,
+      "paired_interval_mm": [
+        -13.739401776119367,
+        0.5434643241787999
+      ]
+    },
+    "cnn_0": {
+      "mean_mm": 8.442762747442918,
+      "median_mm": 7.651488788847296,
+      "p90_mm": 14.587074925534084,
+      "paired_difference_from_old_goal_mm": -111.55723992284517,
+      "paired_interval_mm": [
+        -119.97636900180561,
+        -103.03665710220939
+      ]
+    },
+    "cnn_1": {
+      "mean_mm": 110.67121983329801,
+      "median_mm": 104.03021869543139,
+      "p90_mm": 169.1924990908434,
+      "paired_difference_from_old_goal_mm": -9.328782836990056,
+      "paired_interval_mm": [
+        -16.802582615261528,
+        -1.9073748668032016
+      ]
+    },
+    "cnn_2": {
+      "mean_mm": 7.633296691400474,
+      "median_mm": 7.33490301944698,
+      "p90_mm": 13.353082713129087,
+      "paired_difference_from_old_goal_mm": -112.36670597888762,
+      "paired_interval_mm": [
+        -120.82688089183331,
+        -103.78018094692845
+      ]
+    },
+    "heatmap_0": {
+      "mean_mm": 6.367760662354175,
+      "median_mm": 5.874742002399527,
+      "p90_mm": 10.912900475403312,
+      "paired_difference_from_old_goal_mm": -113.6322420079339,
+      "paired_interval_mm": [
+        -121.64170997037516,
+        -105.42311869438853
+      ]
+    },
+    "heatmap_1": {
+      "mean_mm": 6.88675679850782,
+      "median_mm": 5.780297181823071,
+      "p90_mm": 12.15205998190641,
+      "paired_difference_from_old_goal_mm": -113.11324587178026,
+      "paired_interval_mm": [
+        -121.05840332522047,
+        -105.09265364648186
+      ]
+    },
+    "heatmap_2": {
+      "mean_mm": 6.558980235619946,
+      "median_mm": 6.135683099692216,
+      "p90_mm": 9.79810097645548,
+      "paired_difference_from_old_goal_mm": -113.44102243466816,
+      "paired_interval_mm": [
+        -121.24169755190427,
+        -105.44411668364847
+      ]
+    },
+    "original_goal": {
+      "mean_mm": 120.0,
+      "median_mm": 120.0,
+      "p90_mm": 160.00001525878906,
+      "paired_difference_from_old_goal_mm": 0.0,
+      "paired_interval_mm": [
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

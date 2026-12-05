@@ -1,0 +1,29 @@
+{
+  "test": "Rebuilt Wang fold with both model families and each of three seeds, using source + data reconstructed independently from release files.",
+  "checks": {
+    "connected_line_predictions.npz": true,
+    "last_point_ridge_predictions.npz": true,
+    "milestone_direct_bc_seed0_predictions.npz": true,
+    "milestone_direct_bc_seed1_predictions.npz": true,
+    "milestone_direct_bc_seed2_predictions.npz": true,
+    "milestone_endpoint_bc_seed0_predictions.npz": true,
+    "milestone_endpoint_bc_seed1_predictions.npz": true,
+    "milestone_endpoint_bc_seed2_predictions.npz": true,
+    "prefix_gru_seed0_predictions.npz": true,
+    "prefix_gru_seed1_predictions.npz": true,
+    "prefix_gru_seed2_predictions.npz": true,
+    "prefix_knn_predictions.npz": true,
+    "prefix_mean_predictions.npz": true,
+    "prefix_mlp_seed0_predictions.npz": true,
+    "prefix_mlp_seed1_predictions.npz": true,
+    "prefix_mlp_seed2_predictions.npz": true,
+    "prefix_ridge_predictions.npz": true,
+    "recording_errors.csv": true,
+    "training_history.csv": true,
+    "selected_numpy_checkpoint_same_sha256": true,
+    "independent_run_internal_verification_passed": true
+  },
+  "optimization_steps": 15000,
+  "seconds": 66.2717659000773,
+  "note": "Reproduction repeats the same data and seeds. It adds no independent evidence to comparative metrics."
+}

@@ -19,6 +19,8 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--split',default='test',choices=['test','development'])
     parser.add_argument('--folder',type=Path)
+    parser.add_argument('--methods',nargs='+',help='Optional explicit completed subset; unlisted methods are not analyzed')
+    parser.add_argument('--output',type=Path)
     args=parser.parse_args()
     folder=args.folder or ROOT/'results/sim'/args.split
     inpfile=ROOT/'results/sim/inputs'/f'{args.split}.npz'
@@ -26,6 +28,7 @@ def main():
     groups={};checks=[]
     for method in sorted(folder.iterdir()):
         if not method.is_dir():continue
+        if args.methods is not None and method.name not in args.methods:continue
         trials=[json.loads(f.read_text()) for f in sorted(method.glob('trial_*_result.json'))]
         if not trials:continue
         ids=[r['trial_id'] for r in trials]
@@ -37,6 +40,10 @@ def main():
             assert success==r['success']
             assert np.array_equal(r['start_xyz'],inp['starts'][idx])
             assert np.array_equal(r['initial_goal_xyz'],inp['goals'][idx])
+            expected_shift=np.zeros(3) if method.name=='nominal_reference' else inp['shifts'][idx].astype(float)
+            expected_goal=inp['goals'][idx].astype(float)+expected_shift
+            assert np.array_equal(goal,expected_goal)
+            assert abs(r['destination_error_m']-float(np.linalg.norm(pos[:2]-expected_goal[:2])))<1e-12
             assert r['input_sha256']==hashlib.sha256(inpfile.read_bytes()).hexdigest()
             assert r['perturbation']['cube_bin_aabb_clearance_m']>0
             assert r['perturbation']['event_transport_time_s']==2
@@ -48,6 +55,8 @@ def main():
     numeric_columns=None
     for idx in range(n):
         reference=None
+        observed_reference=None
+        event_reference=None
         for method in groups:
             rows=list(csv.DictReader((folder/method/f'trial_{idx:03d}_states.csv').open()))
             before=[r for r in rows if float(r['time_s'])<=5.8]
@@ -56,6 +65,14 @@ def main():
             phases=[r['phase'] for r in before]
             if reference is None:reference=(states,phases)
             else:assert np.array_equal(states,reference[0]) and phases==reference[1],(idx,method,'prefix differs')
+            transport=np.load(folder/method/f'trial_{idx:03d}_transport.npz',allow_pickle=False)
+            observed=(transport['observed_xyz'],transport['observed_phase'])
+            event=groups[method][idx]['perturbation']
+            event_state=np.r_[event['cube_xyz_at_event'],event['tcp_xyz_at_event']]
+            if observed_reference is None:observed_reference=observed;event_reference=event_state
+            else:
+                assert np.array_equal(observed[0],observed_reference[0]) and np.array_equal(observed[1],observed_reference[1]),(idx,method,'causal samples differ')
+                assert np.array_equal(event_state,event_reference),(idx,method,'event state differs')
     rng=np.random.default_rng(20261204);draws=rng.integers(0,n,(10000,n));summaries={}
     for method,trials in groups.items():
         error=np.array([r['destination_error_m'] for r in trials]);success=np.array([r['success'] for r in trials],float)
@@ -97,9 +114,10 @@ def main():
                 'left_only_success':wins,'right_only_success':loss,'exact_mcnemar_two_sided_p':p}
     report={'split':args.split,'independent_scenes':n,'methods':summaries,'paired_contrasts':contrasts,
       'total_physics_rollouts':sum(len(v) for v in groups.values()),'checks_passed':True,
-      'verification':'All pre-event physical trace rows exactly paired; input SHA, scene geometry, success definition, causal event, bin-clearance and CPU physics assertions passed.',
+      'verification':'All pre-event physical trace rows, all481causal TCP samples and exact cube/TCP event states paired; input SHA, actual shifted goal, final error, success definition, causal event, bin-clearance and CPU physics assertions passed.',
       'bootstrap_seed':20261204,'bootstrap_resamples':10000,
-      'interpretation':'All-trial errors include failed grasps and failed placements. Conditional-grasp rates are secondary. Nominal reference has no displacement and is not a feedback competitor. Selected videos are repeats, not additional independent trials.'}
-    (folder/'analysis.json').write_text(json.dumps(report,indent=2));print(json.dumps(report,indent=2))
+      'interpretation':'All-trial errors include failed grasps and failed placements. Conditional-grasp rates are secondary. Nominal reference has no displacement and is not a feedback competitor. Selected videos are repeats, not additional independent trials.',
+      'metadata_clarification':'The inherited per-trial ik string describes the nominal source path and is overbroad for feedback methods. Remaining targets are explicitly modified by the declared controllers; transport NPZ contains every actual target. Updated goal is camera estimated in vision_smooth, vision_color and vision_prefix; it is oracle in other shifted arms.'}
+    (args.output or folder/'analysis.json').write_text(json.dumps(report,indent=2));print(json.dumps(report,indent=2))
 
 if __name__=='__main__':main()

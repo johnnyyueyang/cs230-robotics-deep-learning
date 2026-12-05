@@ -1,0 +1,59 @@
+{
+  "archive": "egoverse_final_overleaf.zip",
+  "sha256": "ac3b14ad9cf8a9dc446b02bc80bf076eac679231cf948c82b5e9c9d5f56769fc",
+  "bytes": 463832,
+  "compiler": "XeLaTeX recommended; local verification uses Tectonic 0.17.0",
+  "relative_references_only": true,
+  "style_matches_verified_source": true,
+  "report_submission_ready": false,
+  "files": [
+    {
+      "path": "README.txt",
+      "sha256": "3ce66802c32deea2b732ac72110fea6f54d7aa890fc0677779bbc3499e39fa5b"
+    },
+    {
+      "path": "build_report.ps1",
+      "sha256": "9f1d6bf036c6d575376bd48c8011ec5b34ad2d54dc56187d84bc421ba4a462a4"
+    },
+    {
+      "path": "continuity_table.tex",
+      "sha256": "e5e5614b109c795f0c1dbb422f75fabd72b56868ce0fc2df8dcd87591c5df3f6"
+    },
+    {
+      "path": "figures/appearance_robustness.pdf",
+      "sha256": "58f1ef9e48bb6a569eafe2b9cb204a4524a759ca1cc1331cf8e931914c01b445"
+    },
+    {
+      "path": "figures/main_learning_figure.pdf",
+      "sha256": "8f5fe480b81f54335a92ec376bd420b12f0c1bcff5efc841e0c7a4d4d2a8185c"
+    },
+    {
+      "path": "figures/paired_robot_execution.jpg",
+      "sha256": "2aeda9aaa031e166665302a5f592ad374a71b8005155ecb031118eb19f858294"
+    },
+    {
+      "path": "figures/scene0_localization.png",
+      "sha256": "ded26638d398eb4c32c0faf519e3883142589a62877c0b6b21f4976c87b1ca9d"
+    },
+    {
+      "path": "learning_table.tex",
+      "sha256": "b26f9ddcf7b1f1203b7cf8c707025a2b89f8561cff38b7b9fdf3d5cb7d0a0b0b"
+    },
+    {
+      "path": "main.tex",
+      "sha256": "65d6737afb112775ca39c251057ef00bff0632400703499eb609b0c74396eabd"
+    },
+    {
+      "path": "neurips_2026.sty",
+      "sha256": "852f1f4b28ca2d2d46a48318957ac96062fa82f7d6506f6caab16e6cf16b495c"
+    },
+    {
+      "path": "references.bib",
+      "sha256": "5a415347770d03f2cd36c535ddb05bc0da29e5e30c77b391fd69a6126f22459b"
+    },
+    {
+      "path": "robot_table.tex",
+      "sha256": "72f176270f01ab6f1f6c64877d9f1af444ac3258610ff2d2ca49b04a59614c2b"
+    }
+  ]
+}

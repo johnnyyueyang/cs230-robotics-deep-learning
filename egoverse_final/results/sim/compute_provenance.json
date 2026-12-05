@@ -1,0 +1,575 @@
+{
+  "collected_at_local": "2026-12-04T22:35:43.872207-08:00",
+  "scope": "Final-project simulation only. Learning, calibration rendering, document preparation and milestone experiments are excluded from these timings.",
+  "cohorts": [
+    {
+      "folder": "results/sim/test",
+      "source": "results/sim/test/orchestration_smooth_correction_frozen_line_replan_abrupt_switch_nominal_reference_mean_replan_prefix_replan.json",
+      "num_rollouts": 420,
+      "methods": [
+        "smooth_correction",
+        "frozen",
+        "line_replan",
+        "abrupt_switch",
+        "nominal_reference",
+        "mean_replan",
+        "prefix_replan"
+      ],
+      "workers": 2,
+      "started_at_local": "2026-12-04T21:51:16.049614-08:00",
+      "worker_results": [
+        {
+          "methods": [
+            "frozen",
+            "abrupt_switch",
+            "mean_replan"
+          ],
+          "exit_code": 0,
+          "wall_seconds": 1190.087387500098,
+          "start_offset_seconds": 0.000852599972859025,
+          "end_offset_seconds": 1190.0882431000937
+        },
+        {
+          "methods": [
+            "smooth_correction",
+            "line_replan",
+            "nominal_reference",
+            "prefix_replan"
+          ],
+          "exit_code": 0,
+          "wall_seconds": 1623.3846619999968,
+          "start_offset_seconds": 0.0006120998878031969,
+          "end_offset_seconds": 1623.3852766999044
+        }
+      ],
+      "status": "complete",
+      "experiment_wall_seconds": 1623.386204399867,
+      "finished_at_local": "2026-12-04T22:18:19.435902-08:00"
+    },
+    {
+      "folder": "results/sim/test",
+      "source": "results/sim/test/orchestration_vision_color.json",
+      "num_rollouts": 60,
+      "methods": [
+        "vision_color"
+      ],
+      "workers": 1,
+      "started_at_local": "2026-12-04T22:21:53.116294-08:00",
+      "worker_results": [
+        {
+          "methods": [
+            "vision_color"
+          ],
+          "exit_code": 0,
+          "wall_seconds": 383.95346009987406,
+          "start_offset_seconds": 0.000771000050008297,
+          "end_offset_seconds": 383.9542340999469
+        }
+      ],
+      "status": "complete",
+      "experiment_wall_seconds": 383.9550109000411,
+      "finished_at_local": "2026-12-04T22:28:17.071310-08:00"
+    },
+    {
+      "folder": "results/sim/test",
+      "source": "results/sim/test/orchestration_vision_prefix_vision_smooth.json",
+      "num_rollouts": 120,
+      "methods": [
+        "vision_prefix",
+        "vision_smooth"
+      ],
+      "workers": 1,
+      "started_at_local": "2026-12-04T22:12:23.055806-08:00",
+      "worker_results": [
+        {
+          "methods": [
+            "vision_prefix",
+            "vision_smooth"
+          ],
+          "exit_code": 0,
+          "wall_seconds": 761.7735450000037,
+          "start_offset_seconds": 0.000847900053486228,
+          "end_offset_seconds": 761.7743962001987
+        }
+      ],
+      "status": "complete",
+      "experiment_wall_seconds": 761.7754755001515,
+      "finished_at_local": "2026-12-04T22:25:04.831023-08:00"
+    },
+    {
+      "folder": "results/sim/appearance_standard",
+      "source": "results/sim/appearance_standard/orchestration_vision_smooth.json",
+      "num_rollouts": 60,
+      "methods": [
+        "vision_smooth"
+      ],
+      "workers": 1,
+      "started_at_local": "2026-12-04T22:26:11.973385-08:00",
+      "worker_results": [
+        {
+          "methods": [
+            "vision_smooth"
+          ],
+          "exit_code": 0,
+          "wall_seconds": 442.9890924000647,
+          "start_offset_seconds": 0.0010656998492777348,
+          "end_offset_seconds": 442.99016129993834
+        }
+      ],
+      "status": "complete",
+      "experiment_wall_seconds": 442.9910136999097,
+      "finished_at_local": "2026-12-04T22:33:34.964735-08:00"
+    },
+    {
+      "folder": "results/sim/appearance_augmented",
+      "source": "results/sim/appearance_augmented/orchestration_vision_smooth.json",
+      "num_rollouts": 60,
+      "methods": [
+        "vision_smooth"
+      ],
+      "workers": 1,
+      "started_at_local": "2026-12-04T22:29:21.126104-08:00",
+      "worker_results": [
+        {
+          "methods": [
+            "vision_smooth"
+          ],
+          "exit_code": 0,
+          "wall_seconds": 369.2845733000431,
+          "start_offset_seconds": 0.000803499948233366,
+          "end_offset_seconds": 369.28539179987274
+        }
+      ],
+      "status": "complete",
+      "experiment_wall_seconds": 369.2862084999215,
+      "finished_at_local": "2026-12-04T22:35:30.411570-08:00"
+    }
+  ],
+  "retained_benchmark_rollouts": 720,
+  "retained_benchmark_scenes": 60,
+  "observed_span_first_retained_start_to_last_finish_seconds": 2654.361956,
+  "observed_span_start": "2026-12-04T21:51:16.049614-08:00",
+  "observed_span_finish": "2026-12-04T22:35:30.411570-08:00",
+  "sum_worker_process_wall_seconds": 4771.47272030008,
+  "timing_interpretation": "Cohorts overlap. The interval from first retained start to last retained finish includes scheduling gaps and intervening work. The sum of worker process wall seconds is cumulative process occupancy, NOT elapsed time or GPU kernel time. Internal application summaries omit some process startup/shutdown overhead; orchestration wall times include it.",
+  "development_experiments": [
+    {
+      "folder": "development",
+      "summaries": [
+        {
+          "backend": "Isaac Sim4.5 / CPU PhysX dynamics and D3D12 RTX rendering",
+          "scene_seed": 2026120401,
+          "split": "development",
+          "num_rollouts": 56,
+          "wall_seconds_including_one_startup": 518.6792381000705,
+          "methods": [
+            {
+              "method": "smooth_correction",
+              "num_trials": 8,
+              "num_success": 8,
+              "num_inside_bin": 8,
+              "success_rate": 1.0,
+              "mean_destination_error_m": 0.006179559007432771,
+              "mean_transport_tcp_rmse_m": 0.015609225498509283,
+              "rollout_wall_seconds": 108.5442469001282
+            },
+            {
+              "method": "frozen",
+              "num_trials": 8,
+              "num_success": 3,
+              "num_inside_bin": 3,
+              "success_rate": 0.375,
+              "mean_destination_error_m": 0.11130700212570713,
+              "mean_transport_tcp_rmse_m": 0.014487290802758887,
+              "rollout_wall_seconds": 86.00229649944231
+            },
+            {
+              "method": "abrupt_switch",
+              "num_trials": 8,
+              "num_success": 8,
+              "num_inside_bin": 8,
+              "success_rate": 1.0,
+              "mean_destination_error_m": 0.006701892087230187,
+              "mean_transport_tcp_rmse_m": 0.019795090241696248,
+              "rollout_wall_seconds": 72.40034129959531
+            },
+            {
+              "method": "line_replan",
+              "num_trials": 8,
+              "num_success": 8,
+              "num_inside_bin": 8,
+              "success_rate": 1.0,
+              "mean_destination_error_m": 0.006795944838868955,
+              "mean_transport_tcp_rmse_m": 0.01460655949792138,
+              "rollout_wall_seconds": 60.815059000393376
+            },
+            {
+              "method": "mean_replan",
+              "num_trials": 8,
+              "num_success": 8,
+              "num_inside_bin": 8,
+              "success_rate": 1.0,
+              "mean_destination_error_m": 0.005831863267074963,
+              "mean_transport_tcp_rmse_m": 0.015749302755780382,
+              "rollout_wall_seconds": 51.479563399683684
+            },
+            {
+              "method": "nominal_reference",
+              "num_trials": 8,
+              "num_success": 8,
+              "num_inside_bin": 8,
+              "success_rate": 1.0,
+              "mean_destination_error_m": 0.006036997846646946,
+              "mean_transport_tcp_rmse_m": 0.014487290802758887,
+              "rollout_wall_seconds": 53.47388710011728
+            },
+            {
+              "method": "prefix_replan",
+              "num_trials": 8,
+              "num_success": 8,
+              "num_inside_bin": 8,
+              "success_rate": 1.0,
+              "mean_destination_error_m": 0.012459035140222058,
+              "mean_transport_tcp_rmse_m": 0.015935857722893132,
+              "rollout_wall_seconds": 57.347964299842715
+            }
+          ],
+          "note": "New fixed paired scenes. Bin is externally shifted at2s transport; cube evolves by contact physics. All methods share original endpointBC path until the event. No test-driven tuning.",
+          "selected_trial_ids": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "purpose": "Dynamic-goal feedback comparison; videos, if requested, are caption-free."
+        }
+      ],
+      "orchestration": [
+        {
+          "methods": [
+            "smooth_correction",
+            "frozen",
+            "abrupt_switch",
+            "line_replan",
+            "mean_replan",
+            "nominal_reference",
+            "prefix_replan"
+          ],
+          "workers": 1,
+          "started_at_local": "2026-12-04T21:41:10.709526-08:00",
+          "worker_results": [
+            {
+              "methods": [
+                "smooth_correction",
+                "frozen",
+                "abrupt_switch",
+                "line_replan",
+                "mean_replan",
+                "nominal_reference",
+                "prefix_replan"
+              ],
+              "exit_code": 0,
+              "wall_seconds": 521.4991073999554,
+              "start_offset_seconds": 0.0015195999294519424,
+              "end_offset_seconds": 521.5006309999153
+            }
+          ],
+          "status": "complete",
+          "experiment_wall_seconds": 521.501809899928,
+          "finished_at_local": "2026-12-04T21:49:52.211673-08:00"
+        }
+      ]
+    },
+    {
+      "folder": "development_pilot",
+      "summaries": [
+        {
+          "backend": "Isaac Sim4.5 / CPU PhysX dynamics and D3D12 RTX rendering",
+          "scene_seed": 2026120401,
+          "split": "development",
+          "num_rollouts": 12,
+          "wall_seconds_including_one_startup": 152.54974699998274,
+          "methods": [
+            {
+              "method": "frozen",
+              "num_trials": 2,
+              "num_success": 0,
+              "num_inside_bin": 0,
+              "success_rate": 0.0,
+              "mean_destination_error_m": 0.14552687386704483,
+              "mean_transport_tcp_rmse_m": 0.015346737685464764,
+              "rollout_wall_seconds": 20.58317180001177
+            },
+            {
+              "method": "smooth_correction",
+              "num_trials": 2,
+              "num_success": 2,
+              "num_inside_bin": 2,
+              "success_rate": 1.0,
+              "mean_destination_error_m": 0.00530944512324702,
+              "mean_transport_tcp_rmse_m": 0.01625802416710626,
+              "rollout_wall_seconds": 19.3858402997721
+            },
+            {
+              "method": "abrupt_switch",
+              "num_trials": 2,
+              "num_success": 2,
+              "num_inside_bin": 2,
+              "success_rate": 1.0,
+              "mean_destination_error_m": 0.0033814137484675984,
+              "mean_transport_tcp_rmse_m": 0.021455533251147216,
+              "rollout_wall_seconds": 18.034309800015762
+            },
+            {
+              "method": "line_replan",
+              "num_trials": 2,
+              "num_success": 2,
+              "num_inside_bin": 2,
+              "success_rate": 1.0,
+              "mean_destination_error_m": 0.006705019939137117,
+              "mean_transport_tcp_rmse_m": 0.015567266609987512,
+              "rollout_wall_seconds": 16.274757800158113
+            },
+            {
+              "method": "mean_replan",
+              "num_trials": 2,
+              "num_success": 2,
+              "num_inside_bin": 2,
+              "success_rate": 1.0,
+              "mean_destination_error_m": 0.0032457899484925764,
+              "mean_transport_tcp_rmse_m": 0.016532186623340862,
+              "rollout_wall_seconds": 13.65529470006004
+            },
+            {
+              "method": "nominal_reference",
+              "num_trials": 2,
+              "num_success": 2,
+              "num_inside_bin": 2,
+              "success_rate": 1.0,
+              "mean_destination_error_m": 0.005297299878095449,
+              "mean_transport_tcp_rmse_m": 0.015346737685464764,
+              "rollout_wall_seconds": 12.108439899981022
+            }
+          ],
+          "note": "New fixed paired scenes. Bin is externally shifted at2s transport; cube evolves by contact physics. All methods share original endpointBC path until the event. No test-driven tuning.",
+          "selected_trial_ids": [
+            0,
+            1
+          ],
+          "purpose": "Dynamic-goal feedback comparison; videos, if requested, are caption-free."
+        }
+      ],
+      "orchestration": []
+    }
+  ],
+  "selected_supplemental_repeats_excluded_from_benchmark": [
+    {
+      "folder": "results/sim/live_demo",
+      "source": "results/sim/live_demo/worker_vision_prefix_summary.json",
+      "summary": {
+        "backend": "Isaac Sim4.5 / CPU PhysX dynamics and D3D12 RTX rendering",
+        "scene_seed": 2026120402,
+        "split": "test",
+        "num_rollouts": 1,
+        "wall_seconds_including_one_startup": 36.301188100129366,
+        "methods": [
+          {
+            "method": "vision_prefix",
+            "num_trials": 1,
+            "num_success": 1,
+            "num_inside_bin": 1,
+            "success_rate": 1.0,
+            "mean_destination_error_m": 0.0034592024632167455,
+            "mean_transport_tcp_rmse_m": 0.014166478188808543,
+            "rollout_wall_seconds": 15.92272219993174
+          }
+        ],
+        "note": "New fixed paired scenes. Bin is externally shifted at2s transport; cube evolves by contact physics. All methods share original endpointBC path until the event. No test-driven tuning.",
+        "selected_trial_ids": [
+          0
+        ],
+        "purpose": "Separate live perception-to-actuation demonstration; selected repeat is not counted in benchmark statistics."
+      },
+      "verification": {
+        "passed": true,
+        "live_inference": true,
+        "results": [
+          {
+            "method": "vision_prefix",
+            "trial_id": 0,
+            "checks": {
+              "all_pre_event_trace_rows_exact": true,
+              "all481_causal_positions_exact": true,
+              "causal_phases_exact": true,
+              "scene_input_hash_same": true,
+              "actual_goal_same": true,
+              "zero_physics_time_during_render": true,
+              "success_recomputed": true,
+              "correct_video_frames": true,
+              "helper_image_hash_matches": true,
+              "helper_weight_hash_matches": true,
+              "actual_live_prediction_drives_goal": true,
+              "no_cached_prediction_loaded": true,
+              "zero_physics_time_during_inference": true,
+              "live_demo_excluded_from_benchmark": true,
+              "source_hash_matches": true
+            },
+            "success": true,
+            "benchmark_success": true,
+            "destination_error_m": 0.0034592024632167455,
+            "maximum_cube_trace_difference_m": 0.003920684685577889,
+            "maximum_tcp_trace_difference_m": 0.003949575894683104,
+            "video_sha256": "c7753fbd83b9a6395181814f51453ed95e332e2d387b8723e28d0b115e258c52",
+            "video_frames": 250,
+            "cold_inference_wall_seconds": 2.3594329999759793,
+            "helper_elapsed_seconds_after_import": 0.054609900107607245,
+            "live_vs_cached_prediction_l2_m": 0.0006279060019758759,
+            "post_event_exact_trace": false,
+            "tolerance_policy": "Pre-event physics must match exactly. Post-event differences are reported without an acceptance cutoff because live renders and cached renders can differ; no model or target is tuned to force agreement."
+          }
+        ],
+        "scope": "Selected repeats, not additional benchmark observations. Live processing pauses physics; no real-time claim."
+      }
+    },
+    {
+      "folder": "results/sim/video_replays",
+      "source": "results/sim/video_replays/worker_frozen_summary.json",
+      "summary": {
+        "backend": "Isaac Sim4.5 / CPU PhysX dynamics and D3D12 RTX rendering",
+        "scene_seed": 2026120402,
+        "split": "test",
+        "num_rollouts": 1,
+        "wall_seconds_including_one_startup": 31.18622299982235,
+        "methods": [
+          {
+            "method": "frozen",
+            "num_trials": 1,
+            "num_success": 0,
+            "num_inside_bin": 0,
+            "success_rate": 0.0,
+            "mean_destination_error_m": 0.1573490614756377,
+            "mean_transport_tcp_rmse_m": 0.010588699865507513,
+            "rollout_wall_seconds": 11.572883900022134
+          }
+        ],
+        "note": "New fixed paired scenes. Bin is externally shifted at2s transport; cube evolves by contact physics. All methods share original endpointBC path until the event. No test-driven tuning.",
+        "selected_trial_ids": [
+          0
+        ],
+        "purpose": "Dynamic-goal feedback comparison; videos, if requested, are caption-free."
+      },
+      "verification": {
+        "passed": true,
+        "live_inference": false,
+        "results": [
+          {
+            "method": "frozen",
+            "trial_id": 0,
+            "checks": {
+              "all_pre_event_trace_rows_exact": true,
+              "all481_causal_positions_exact": true,
+              "causal_phases_exact": true,
+              "scene_input_hash_same": true,
+              "actual_goal_same": true,
+              "zero_physics_time_during_render": true,
+              "success_recomputed": true,
+              "correct_video_frames": true,
+              "all250_physical_trace_rows_exact": true,
+              "source_hash_matches": true
+            },
+            "success": false,
+            "benchmark_success": false,
+            "destination_error_m": 0.1573490614756377,
+            "maximum_cube_trace_difference_m": 0.0,
+            "maximum_tcp_trace_difference_m": 0.0,
+            "video_sha256": "b52b69d11e5b2e9968d9618879199918cb85ff9ed9e17354f9ef3a17f668835d",
+            "video_frames": 250
+          }
+        ],
+        "scope": "Selected repeats, not additional benchmark observations. Live processing pauses physics; no real-time claim."
+      }
+    }
+  ],
+  "excluded_attempts": [
+    {
+      "folder": "results/sim/development_capture_stale_interrupted",
+      "reason": "Interrupted development capture used insufficient renderer flush; excluded from retained images and metrics."
+    },
+    {
+      "folder": "results/sim/interrupted_test_orchestration_not_analyzed",
+      "reason": "Interrupted orchestration during addition of prespecified vision-prefix arm; complete fixed scene list rerun from a clean output directory with frozen source. Archived attempts excluded from metrics and model/controller selection."
+    },
+    {
+      "file": "results/sim/initial_missing_cache.log",
+      "reason": "Initial extension-cache startup attempt, no retained physics results."
+    }
+  ],
+  "hardware_at_collection": {
+    "os": "Microsoft Windows 11 Home",
+    "ram_total_kib": 33248276,
+    "ram_free_kib": 18900088,
+    "cpu": "13th Gen Intel(R) Core(TM) i9-13950HX",
+    "cpu_cores": 24,
+    "cpu_logical_processors": 32,
+    "drives": [
+      {
+        "Name": "C",
+        "Free": 57633239040,
+        "Used": 414630707200
+      },
+      {
+        "Name": "D",
+        "Free": 108671979520,
+        "Used": 310757367808
+      }
+    ]
+  },
+  "nvidia_smi_csv_fields": [
+    "name",
+    "driver_version",
+    "memory_total_MiB",
+    "memory_used_MiB",
+    "utilization_percent"
+  ],
+  "nvidia_smi_csv_at_collection": "NVIDIA GeForce RTX 4060 Laptop GPU, 595.79, 8188, 28, 0",
+  "documented_concurrent_device_memory_sample_MiB": 4445,
+  "memory_sample_note": "One nvidia-smi sample during two concurrent Isaac processes; device-wide usage includes display/other consumers. No continuous peak-memory instrument was installed, so this is not a measured peak.",
+  "backend": {
+    "version": "Isaac Sim 4.5",
+    "physics": "CPU PhysX; GPU dynamics explicitly false in every retained result",
+    "rendering": "RTX rendering through D3D12 on RTX 4060 Laptop GPU",
+    "training": "CUDA training handled separately; no CPU-vs-GPU training timing comparison is inferred"
+  },
+  "environment": {
+    "isaac_python": "D:/CodexEgoVerseWork/i/python.exe",
+    "isaac_python_version": "3.10.22",
+    "interpreter_target": "workspace work/isaac310",
+    "extension_cache": "D:/CodexEgoVerseWork/isaac45_downloaded_extensions",
+    "temporary_directory": "D:/CodexEgoVerseWork/temp",
+    "cache_note": "Task-owned D cache reused through verified Windows directory junctions. Missing C cache child junctions were restored without overwriting existing C contents. No driver, registry, or system GPU changes.",
+    "launch_flags": [
+      "--/app/vulkan=false",
+      "--/renderer/multiGpu/enabled=false",
+      "--/renderer/activeGpu=0"
+    ]
+  },
+  "cloud": {
+    "attempted": false,
+    "cost_usd": 0,
+    "reason": "Scoped training and all retained physics experiments completed locally; no cloud instances provisioned."
+  },
+  "owned_simulation_processes_at_collection": [],
+  "all_owned_simulation_processes_closed": true,
+  "source_and_input_sha256": {
+    "src/sim/run_dynamic_final.py": "7dbe8fb50152b09bee3610dac661773bc06fdf8e68818def6ed6e2002460253c",
+    "src/sim/controllers_final.py": "bf14ecf9e5964e2296b883784432645f8ab1725d54179d4a8d0c7ed09da8d6e4",
+    "src/sim/run_live_demo.py": "77b611e9c9b4508d06466ff9d84ee430bb157d622e802b5ca4dec316ce06742b",
+    "src/learning/predict.py": "baceaf1689b79c55b5ab03f23c6154d16d3b3650758ce1c753965668e88a64aa",
+    "results/sim/inputs/test.npz": "0a77b8e06eea531f4dd85221846a76ed458cfb4159481bd8cb1ab005654b30b1",
+    "results/sim/inputs/development.npz": "2d075a6b7e16e202d5874a6c1d70413a965ce45b302fc7af4f7d6a4fb2c1b631"
+  }
+}

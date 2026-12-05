@@ -1,0 +1,214 @@
+{
+  "diagnostic_only": true,
+  "model_data_transform_and_goals_unchanged": true,
+  "subset_definition": "Validation metadata phase in [.4,.6] and XY within axis-aligned min/max of 60 physical test goals; post-hoc diagnostic, not model selection",
+  "test_xy_bounds_m": [
+    [
+      0.28175684809684753,
+      0.14326706528663635
+    ],
+    [
+      0.6767839789390564,
+      0.30694064497947693
+    ]
+  ],
+  "subset_metrics": {
+    "all_validation": {
+      "n": 240,
+      "standard_per_seed_mean_mm": [
+        2.5170068910769348,
+        2.2316639093601767,
+        1.8489432048477226
+      ],
+      "augmented_per_seed_mean_mm": [
+        5.3789734635664015,
+        4.8554163977254055,
+        4.478119575662153
+      ]
+    },
+    "in_test_xy_bounds": {
+      "n": 125,
+      "standard_per_seed_mean_mm": [
+        2.432764205598555,
+        2.0906939921386156,
+        1.8625841958507872
+      ],
+      "augmented_per_seed_mean_mm": [
+        5.028743676166362,
+        4.657050785326833,
+        4.125287265699382
+      ]
+    },
+    "metadata_mid_carry_40_to_60_percent": {
+      "n": 56,
+      "standard_per_seed_mean_mm": [
+        1.9368906918242768,
+        2.1211222857676524,
+        1.6796282644921068
+      ],
+      "augmented_per_seed_mean_mm": [
+        4.419813624184894,
+        4.599561126994246,
+        3.99548172989541
+      ]
+    },
+    "matched_metadata_mid_carry_and_xy": {
+      "n": 31,
+      "standard_per_seed_mean_mm": [
+        1.8066357034616924,
+        1.831749061630415,
+        1.3914289333806695
+      ],
+      "augmented_per_seed_mean_mm": [
+        4.09955789001507,
+        4.3986619331396,
+        3.9626569012783257
+      ]
+    },
+    "metadata_phase_quartile_0": {
+      "n": 31,
+      "standard_per_seed_mean_mm": [
+        2.5489878275774585,
+        2.095561685654309,
+        1.9035413116163677
+      ],
+      "augmented_per_seed_mean_mm": [
+        5.633195929550188,
+        4.877664197327926,
+        4.592225880317458
+      ]
+    },
+    "metadata_phase_quartile_1": {
+      "n": 85,
+      "standard_per_seed_mean_mm": [
+        2.0717054351351387,
+        2.110546941751631,
+        1.5654654019319079
+      ],
+      "augmented_per_seed_mean_mm": [
+        4.716675903928971,
+        4.477184277471791,
+        4.2434902506249745
+      ]
+    },
+    "metadata_phase_quartile_2": {
+      "n": 68,
+      "standard_per_seed_mean_mm": [
+        2.5897084065518707,
+        2.494144599441219,
+        2.0395665452203624
+      ],
+      "augmented_per_seed_mean_mm": [
+        5.189352499269728,
+        4.802556110118992,
+        4.156222954410346
+      ]
+    },
+    "metadata_phase_quartile_3": {
+      "n": 56,
+      "standard_per_seed_mean_mm": [
+        3.086926742349089,
+        2.1721179139333437,
+        2.0175268618598095
+      ],
+      "augmented_per_seed_mean_mm": [
+        6.473770279563874,
+        5.481390468995324,
+        5.161961851179451
+      ]
+    }
+  },
+  "physical_clean_test": {
+    "standard": {
+      "per_seed_mean_mm": [
+        6.35410338375292,
+        6.859208663423884,
+        6.550151005896338
+      ],
+      "per_seed_median_mm": [
+        5.811642983449653,
+        5.733565488626785,
+        6.140812551914538
+      ]
+    },
+    "augmented": {
+      "per_seed_mean_mm": [
+        45.38942905365991,
+        61.31554085425676,
+        150.06353056951224
+      ],
+      "per_seed_median_mm": [
+        41.791015693349166,
+        60.210362551635974,
+        145.14195585667554
+      ]
+    }
+  },
+  "calibration_robot_crop_variation": {
+    "train": {
+      "crop_yx": [
+        12,
+        55,
+        60,
+        116
+      ],
+      "mean_pixel_std_0_255": 0.8590288644344911,
+      "median_pixel_std_0_255": 0.6683403431388445
+    },
+    "val": {
+      "crop_yx": [
+        12,
+        55,
+        60,
+        116
+      ],
+      "mean_pixel_std_0_255": 0.7966188654436405,
+      "median_pixel_std_0_255": 0.6514407110397686
+    }
+  },
+  "intended_joint_pose_variation_from_source_traces": {
+    "train": {
+      "joint_range_degrees": [
+        81.43236689443955,
+        38.19805456410044,
+        77.95207055891483,
+        37.97377481885883,
+        60.386118939776075,
+        33.47559203126784,
+        84.40550677281529
+      ],
+      "joint_std_degrees": [
+        15.207475815777142,
+        6.987338056665942,
+        17.542965549527622,
+        7.177558085700191,
+        11.59526881500178,
+        6.0511209538738715,
+        17.780402951083612
+      ]
+    },
+    "val": {
+      "joint_range_degrees": [
+        72.34416993568514,
+        34.68305302900904,
+        82.40053321495999,
+        26.580188206317143,
+        71.11151655664982,
+        30.291837451064367,
+        92.36948834484085
+      ],
+      "joint_std_degrees": [
+        16.663402492546787,
+        7.32784417769404,
+        18.74970344109165,
+        6.59906279550046,
+        13.410106765493362,
+        6.1491972083107,
+        17.830060189197866
+      ]
+    }
+  },
+  "interpretation": "Calibration images show a nearly fixed upper-arm pose despite substantial intended joint variation in metadata. Overlay red crosses are the projected source-trace TCP, visibly displaced from the calibration arm gripper. This is consistent with articulation pose changes not reaching rendered geometry during render-only calibration; no simulator experiment is performed here to establish the exact API cause. Thus metadata-grouped train/val IDs do not establish rendered robot-pose diversity. Matched metadata phase/XY strata cannot remove this visual-context mismatch. This confounds a causal attribution of the deployment gap to color augmentation alone.",
+  "no_retuning": "All fixed appearance models, conditions, and seed0 robot goal files remain unchanged; this diagnoses a limitation of the acquired calibration images.",
+  "source_sha256": "8855ff6719a990a19a9a2098ddac451bc3666d6b0cb8767221fb75c1282ee38d"
+}

@@ -14,8 +14,12 @@ def make(args):
     manifest=json.loads((MILESTONE/"results/video_showcase/edit_manifest.json").read_text())
     source=MILESTONE/manifest["output"]
     cliplist=[(source,0,148,None,"EgoVerse  ½×")]
-    cliplist.extend((f,0,None,18,label) for f,label in [(args.recovery,"Visual update"),(args.failure,"Frozen goal")])
-    font=ImageFont.truetype("C:/Windows/Fonts/segoeui.ttf",27)
+    cliplist.extend((f,0,None,18,label) for f,label in [(args.recovery,"Success"),(args.failure,"Failure")])
+    font=ImageFont.load_default(size=27)
+    for font_file in ("C:/Windows/Fonts/segoeui.ttf","/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"):
+        if Path(font_file).exists():
+            font=ImageFont.truetype(font_file,27)
+            break
     total=0
     provenance=[]
     with imageio.get_writer(str(args.output),fps=24,codec="libx264",quality=8,macro_block_size=16,ffmpeg_params=["-movflags","+faststart","-metadata","comment=Human footage: EgoVerse consortium, CC BY-SA 4.0. Excerpts and playback edits. See accompanying CREDITS.txt."]) as writer:

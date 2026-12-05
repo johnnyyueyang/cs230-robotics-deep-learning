@@ -1,0 +1,20 @@
+{
+  "trial": 0,
+  "sources": [
+    "trial_000_preshift.png",
+    "trial_000_postshift.png",
+    "trial_000.mp4",
+    "trial_000.mp4"
+  ],
+  "replay_frame_fractions": [
+    0.94,
+    0.94
+  ],
+  "crop_fraction_xyxy": [
+    0.2,
+    0.26,
+    0.88,
+    0.98
+  ],
+  "geometry": "Same scene and camera across columns."
+}

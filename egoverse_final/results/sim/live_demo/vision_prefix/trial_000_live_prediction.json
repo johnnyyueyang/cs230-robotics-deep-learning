@@ -1,0 +1,10 @@
+{
+  "predicted_goal_xy": [
+    0.5866139470142148,
+    0.22023387179418097
+  ],
+  "unit": "m",
+  "elapsed_seconds_after_import": 0.054609900107607245,
+  "image_sha256": "acb3d9417a2051be1c72b4a9f4d648b2c963af19a532560bd07995cda03be501",
+  "checkpoint_sha256": "06f8614ca2c016d4a20d33549b04ed54085bd15778fc4a186a332968516b9fd2"
+}

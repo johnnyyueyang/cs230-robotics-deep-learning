@@ -1,0 +1,12 @@
+{
+  "physics_protocol_sha256": "30d85ef199f333003f4c27942f88d7903594958a35960d402b47d258c794fda0",
+  "source_predictions_sha256": "12b37baa630f182c172d8d8b03299d79356db4856e789b79a62f7530338a67f4",
+  "same_transformed_views": true,
+  "seed": 0,
+  "scene_count": 60,
+  "outputs": {
+    "novel_hue_standard_goals.npz": "73d4e0189683f55a5cbb483afed5344bac28716d2d613ac15be856eb6594d074",
+    "novel_hue_augmented_goals.npz": "7be7b374c0174c1863a1c3e41eb5306430771b6060ac2f35671d795ef6332d8a"
+  },
+  "exported_utc": "2026-12-05T05:59:31.020255+00:00"
+}

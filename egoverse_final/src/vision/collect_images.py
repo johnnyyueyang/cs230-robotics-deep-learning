@@ -21,6 +21,7 @@ def collect(args):
     from isaacsim.core.api.objects import FixedCuboid
     from isaacsim.robot.manipulators.examples.franka import Franka
     from isaacsim.sensors.camera import Camera
+    from isaacsim.core.utils.types import ArticulationAction
     from pxr import UsdLux
     from scipy.spatial.transform import Rotation
     from PIL import Image
@@ -68,6 +69,10 @@ def collect(args):
             k=int(rng.integers(10,len(poses[trial])-10))
             p=poses[trial][k]
             arm.set_joint_positions(p[:9]); arm.set_joint_velocities(np.zeros(9))
+            if args.pose_steps:
+                arm.get_articulation_controller().apply_action(ArticulationAction(joint_positions=p[:9]))
+                for _ in range(args.pose_steps):
+                    world.step(render=False)
             cube.set_world_pose(position=p[9:])
             for obj,(dx,dy,z,*_) in zip(pieces,offsets):
                 obj.set_world_pose(position=np.array([center[0]+dx,center[1]+dy,z]))
@@ -76,14 +81,17 @@ def collect(args):
             arr=cam.get_rgba()[:,:,:3].astype(np.uint8)
             thumb=Image.fromarray(arr).resize((160,120),Image.Resampling.LANCZOS)
             images.append(np.asarray(thumb));xy.append(center)
-            scenes.append(dict(split=partition,index=i,x=center[0],y=center[1],pose_trial=trial,pose_row=k))
+            row=dict(split=partition,index=i,x=center[0],y=center[1],pose_trial=trial,pose_row=k)
+            if args.pose_steps:
+                row['render_pose_max_joint_delta']=float(np.max(np.abs(p[:9]-arm.get_joint_positions())))
+            scenes.append(row)
             if i in (0,1,2,3,4,5):
                 Image.fromarray(arr).save(dest/f"{partition}_{i:04d}.jpg")
             if (i+1)%100==0:
                 print(partition,i+1,"elapsed",time.perf_counter()-started,flush=True)
         np.savez_compressed(dest/f"{partition}.npz",rgb=np.stack(images),xy_m=np.stack(xy))
     (dest/"scenes.json").write_text(json.dumps(scenes))
-    (dest/"collection.json").write_text(json.dumps(dict(train=args.train,validation=args.val,seconds=time.perf_counter()-started,bin_range=[[.23,.71],[.10,.345]],image_size=[160,120],renderer="Isaac Sim 4.5 RTX",independent_robot_pose_ids=True),indent=2))
+    (dest/"collection.json").write_text(json.dumps(dict(train=args.train,validation=args.val,seconds=time.perf_counter()-started,bin_range=[[.23,.71],[.10,.345]],image_size=[160,120],renderer="Isaac Sim 4.5 RTX",independent_robot_pose_ids=True,render_updates_per_pose=12,physics_steps_to_propagate_pose=args.pose_steps),indent=2))
     app.close()
 
 if __name__ == "__main__":
@@ -92,4 +100,6 @@ if __name__ == "__main__":
     parser.add_argument("--output",type=Path,default=ROOT/"data/vision")
     parser.add_argument("--train",type=int,default=1200)
     parser.add_argument("--val",type=int,default=240)
+    parser.add_argument("--pose-steps",type=int,choices=[0,2],default=0,
+                        help="Advance two controlled physics steps for the separate articulation diagnostic.")
     collect(parser.parse_args())

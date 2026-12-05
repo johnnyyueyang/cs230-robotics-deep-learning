@@ -1,0 +1,7 @@
+{
+  "same_60_image_sha256": true,
+  "checkpoint_sha256": "06f8614ca2c016d4a20d33549b04ed54085bd15778fc4a186a332968516b9fd2",
+  "paths": "CPU predictions used in the robot deployment vs CUDA predictions in the offline color study, neutral image, seed zero.",
+  "mean_xy_discrepancy_mm": 0.0629564854992518,
+  "max_xy_discrepancy_mm": 0.14638759380019756
+}

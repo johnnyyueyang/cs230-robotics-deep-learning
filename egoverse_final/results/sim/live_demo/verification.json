@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "live_inference": true,
+  "results": [
+    {
+      "method": "vision_prefix",
+      "trial_id": 0,
+      "checks": {
+        "all_pre_event_trace_rows_exact": true,
+        "all481_causal_positions_exact": true,
+        "causal_phases_exact": true,
+        "scene_input_hash_same": true,
+        "actual_goal_same": true,
+        "zero_physics_time_during_render": true,
+        "success_recomputed": true,
+        "correct_video_frames": true,
+        "helper_image_hash_matches": true,
+        "helper_weight_hash_matches": true,
+        "actual_live_prediction_drives_goal": true,
+        "no_cached_prediction_loaded": true,
+        "zero_physics_time_during_inference": true,
+        "live_demo_excluded_from_benchmark": true,
+        "source_hash_matches": true
+      },
+      "success": true,
+      "benchmark_success": true,
+      "destination_error_m": 0.0034592024632167455,
+      "maximum_cube_trace_difference_m": 0.003920684685577889,
+      "maximum_tcp_trace_difference_m": 0.003949575894683104,
+      "video_sha256": "c7753fbd83b9a6395181814f51453ed95e332e2d387b8723e28d0b115e258c52",
+      "video_frames": 250,
+      "cold_inference_wall_seconds": 2.3594329999759793,
+      "helper_elapsed_seconds_after_import": 0.054609900107607245,
+      "live_vs_cached_prediction_l2_m": 0.0006279060019758759,
+      "post_event_exact_trace": false,
+      "tolerance_policy": "Pre-event physics must match exactly. Post-event differences are reported without an acceptance cutoff because live renders and cached renders can differ; no model or target is tuned to force agreement."
+    }
+  ],
+  "scope": "Selected repeats, not additional benchmark observations. Live processing pauses physics; no real-time claim."
+}

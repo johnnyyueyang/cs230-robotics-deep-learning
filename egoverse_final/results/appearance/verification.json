@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "checks": {
+    "frozen_source": true,
+    "frozen_inputs": true,
+    "same_protocol_everywhere": true,
+    "protocol_before_test_evaluation": true,
+    "all_physical_images_unchanged": true,
+    "geometry_artifact_unchanged": true,
+    "three_seeds_same_40epoch_budget": true,
+    "finite_training_history": true,
+    "checkpoints_selected_on_clean_validation_only": true,
+    "geometry_ratio_chosen_on_clean_validation": true,
+    "all_60_scenes_no_exclusion": true,
+    "targets_match_frozen_shifted_goals": true,
+    "predictions_shapes_errors_and_means_recomputed": true,
+    "paired_scene_bootstrap_recomputed": true,
+    "neutral_transform_byte_identity": true,
+    "geometry_hue_invariance_three_first_scenes": true
+  },
+  "checkpoint_evidence": [
+    {
+      "seed": 0,
+      "selected_epoch": 34,
+      "correct_clean_validation_minimum_and_hash": true
+    },
+    {
+      "seed": 1,
+      "selected_epoch": 39,
+      "correct_clean_validation_minimum_and_hash": true
+    },
+    {
+      "seed": 2,
+      "selected_epoch": 38,
+      "correct_clean_validation_minimum_and_hash": true
+    }
+  ],
+  "source_sha256": "e6b8d7c5ff1b758316fa0983c6af238a0461ec65c377cc80878036fecb4f766a",
+  "analysis_sha256": "ad3e8228b776c38ca518a2abeabcaacd12c07a987793ffba03819bd383c3965e",
+  "scope": "Independent artifact/statistics audit; not a validation of robustness beyond fixed-view synthetic pixel transforms."
+}

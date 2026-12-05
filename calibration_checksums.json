@@ -1,7 +1,13 @@
 {
-  "vision_train_0.npz": "ded384f7acd022d621cb4c24c5e44a386b743e5df80bb9c107a16d5cf901ef15",
-  "vision_train_1.npz": "86661a78abee2a88e4680cf949c3b349ddee460f6fdf8ff43935f7592356d7a2",
-  "vision_train_2.npz": "b128e05dbcefeb62f4eec77953c826736c35b8059ef2df5700ca9cb6928827c7",
-  "vision_train_3.npz": "426c6f1246cf4adf15b7e6b2fb37ad7203f6ec0a39c461f461eba8d67807a97c",
-  "vision_val_0.npz": "7033973e54150dcaed2ffb6c19975bb54ca2176c3e974ffa70bbe644ce13aba1"
+  "shards": {
+    "vision_train.000": "d011fda4d1053ee5137f87b56713f6de0a92c4aa5eb10f1280975c3e868ad330",
+    "vision_train.001": "c3880a1c8d7d998754f02cc3b043e74f030edd340618493ca917c3b7b2da35f1",
+    "vision_train.002": "53d16e085f203af7d5e1baec64a90d4e31264fbb3ce42b6fe52a318900058c8e",
+    "vision_train.003": "7208d1efeb80dfaa3330b19ae3fae2b15e26bcd8f8f378931dd3672dec266d48",
+    "vision_val.000": "ff2bf24d4310b3016f5f81fff3f0d000a72f0c9ff6f21fed8cad7a6c7a047364"
+  },
+  "archives": {
+    "train": "8b9991dd8a197c69e53d6cbe0c8d1ed627fe55d314623de368457f965f923afd",
+    "val": "ff2bf24d4310b3016f5f81fff3f0d000a72f0c9ff6f21fed8cad7a6c7a047364"
+  }
 }

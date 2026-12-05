@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "live_inference": false,
+  "results": [
+    {
+      "method": "frozen",
+      "trial_id": 0,
+      "checks": {
+        "all_pre_event_trace_rows_exact": true,
+        "all481_causal_positions_exact": true,
+        "causal_phases_exact": true,
+        "scene_input_hash_same": true,
+        "actual_goal_same": true,
+        "zero_physics_time_during_render": true,
+        "success_recomputed": true,
+        "correct_video_frames": true,
+        "all250_physical_trace_rows_exact": true,
+        "source_hash_matches": true
+      },
+      "success": false,
+      "benchmark_success": false,
+      "destination_error_m": 0.1573490614756377,
+      "maximum_cube_trace_difference_m": 0.0,
+      "maximum_tcp_trace_difference_m": 0.0,
+      "video_sha256": "b52b69d11e5b2e9968d9618879199918cb85ff9ed9e17354f9ef3a17f668835d",
+      "video_frames": 250
+    }
+  ],
+  "scope": "Selected repeats, not additional benchmark observations. Live processing pauses physics; no real-time claim."
+}

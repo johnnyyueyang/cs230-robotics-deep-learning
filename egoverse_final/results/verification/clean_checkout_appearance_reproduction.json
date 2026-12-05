@@ -1,0 +1,24 @@
+{
+  "all_predictions_identical": true,
+  "arrays": {
+    "scene_ids": true,
+    "target_xy_m": true,
+    "neutral__standard_heatmap": true,
+    "neutral__augmented_heatmap": true,
+    "neutral__cyan_quadratic": true,
+    "neutral__saturation_geometry": true,
+    "warm_dim__standard_heatmap": true,
+    "warm_dim__augmented_heatmap": true,
+    "warm_dim__cyan_quadratic": true,
+    "warm_dim__saturation_geometry": true,
+    "hue_shift__standard_heatmap": true,
+    "hue_shift__augmented_heatmap": true,
+    "hue_shift__cyan_quadratic": true,
+    "hue_shift__saturation_geometry": true,
+    "desaturated__standard_heatmap": true,
+    "desaturated__augmented_heatmap": true,
+    "desaturated__cyan_quadratic": true,
+    "desaturated__saturation_geometry": true
+  },
+  "scope": "Independent evaluation using the exact reconstructed calibration archives, checkpoints and 60 original PNGs."
+}

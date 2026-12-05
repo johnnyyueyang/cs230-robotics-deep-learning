@@ -1,0 +1,106 @@
+{
+  "backend": "Isaac Sim 4.5.0.0 / PhysX, Direct3D12 RTX rendering",
+  "method": "nominal_reference",
+  "trial_id": 5,
+  "scene_seed": 2026120402,
+  "supplementary_single_trial": false,
+  "scene_set": "new paired dynamic-goal scenes",
+  "success": true,
+  "inside_bin": true,
+  "lift_success": true,
+  "start_xyz": [
+    0.44939565658569336,
+    -0.21440130472183228,
+    0.02500000037252903
+  ],
+  "goal_xyz": [
+    0.4484783709049225,
+    0.1979587972164154,
+    0.10000000149011612
+  ],
+  "final_cube_xyz": [
+    0.4524010419845581,
+    0.1974092274904251,
+    0.029999995604157448
+  ],
+  "pre_release_cube_xyz": [
+    0.45085862278938293,
+    0.19737371802330017,
+    0.10110615938901901
+  ],
+  "destination_error_m": 0.003960981605957635,
+  "max_cube_height_m": 0.1378202587366104,
+  "grasp_contact_sides_at_close": 2,
+  "max_grasp_contact_sides": 2,
+  "transport_tcp_rmse_m": 0.014091857174742236,
+  "final_speed_m_s": 1.2915359548060223e-05,
+  "ik_failed_queries": 0,
+  "video_frames": 0,
+  "simulated_seconds": 10.45,
+  "rollout_wall_seconds": 6.325077600078657,
+  "gpu_memory_and_utilization_observed": "4436 MiB, 0 %",
+  "input_sha256": "0a77b8e06eea531f4dd85221846a76ed458cfb4159481bd8cb1ab005654b30b1",
+  "simulator_sha256": "7dbe8fb50152b09bee3610dac661773bc06fdf8e68818def6ed6e2002460253c",
+  "robot_asset_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/4.5/Isaac/Robots/Franka/franka.usd",
+  "physics_timestep_s": 0.004166666666666667,
+  "ik": "NVIDIA Lula Franka right_gripper frame; positions from exact frozen policy path, no post-inference shaping",
+  "disclosure": "New paired dynamic-goal experiment. Bin is externally relocated at2s transport. Cube never moved/reset/attached within an episode. Common scripted approach/grasp/release/IK. Updated bin position is oracle except vision arm; prefix arm uses causal measured TCP prefix.",
+  "physics_gpu_dynamics_enabled": false,
+  "physics_stepping_matches_milestone": true,
+  "episode_start_simulator_time_s": 0.05000000260770321,
+  "episode_end_simulator_time_s": 10.500000547617674,
+  "measured_episode_simulator_seconds": 10.45000054500997,
+  "measured_step_delta_min_s": 0.004166666883975267,
+  "measured_step_delta_max_s": 0.004166666883975267,
+  "measured_render_delta_max_s": null,
+  "render_calls": 0,
+  "controller_source_sha256": "bf14ecf9e5964e2296b883784432645f8ab1725d54179d4a8d0c7ed09da8d6e4",
+  "selected_trial_id": 5,
+  "burned_in_captions": false,
+  "split": "test",
+  "initial_goal_xyz": [
+    0.4484783709049225,
+    0.1979587972164154,
+    0.10000000149011612
+  ],
+  "shift_xyz": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "perturbation": {
+    "event_global_time_s": 5.8,
+    "event_transport_time_s": 2.0,
+    "cube_xyz_at_event": [
+      0.4455263614654541,
+      0.04222007095813751,
+      0.13058266043663025
+    ],
+    "tcp_xyz_at_event": [
+      0.440765324789565,
+      0.04200546610430505,
+      0.12677897702105176
+    ],
+    "actual_goal_xyz": [
+      0.4484783709049225,
+      0.1979587972164154,
+      0.10000000149011612
+    ],
+    "perceived_goal_xyz": [
+      0.4484783709049225,
+      0.1979587972164154,
+      0.10000000149011612
+    ],
+    "cube_bin_aabb_clearance_m": 0.05524479658237811,
+    "command_jump_at_event_m": 0.0006829735451256452,
+    "target_velocity_jump_m_s": 0.0017341659808473684,
+    "replan_seconds": 0.009681700030341744,
+    "causal_observation_max_phase": 0.5,
+    "causal_observation_count": 481
+  },
+  "max_transport_tcp_speed_m_s": 0.3792407202375611,
+  "max_transport_tcp_acceleration_m_s2": 62.84617440857772,
+  "prefix_checkpoint_sha256": null,
+  "prefix_module_sha256": null,
+  "vision_predictions_sha256": null
+}

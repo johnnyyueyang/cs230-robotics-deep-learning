@@ -16,7 +16,7 @@ def digest(path):
 
 def unpack(repo, output):
     checksums = json.loads((repo / 'calibration_checksums.json').read_text())
-    for name, expected in checksums.items():
+    for name, expected in checksums['shards'].items():
         if digest(repo / name) != expected:
             raise ValueError(f'Damaged camera data shard: {name}')
     output.mkdir(exist_ok=True, parents=True)
@@ -32,12 +32,36 @@ def unpack(repo, output):
             archive.extractall(temp)
         camera = temp / 'egoverse_final/data/vision'
         for split, pieces in [('train',4), ('val',1)]:
-            images, labels = [], []
-            for part in range(pieces):
-                with np.load(repo / f'vision_{split}_{part}.npz', allow_pickle=False) as batch:
-                    images.append(batch['rgb'])
-                    labels.append(batch['xy_m'])
-            np.savez_compressed(camera / f'{split}.npz', rgb=np.concatenate(images), xy_m=np.concatenate(labels))
+            archive_path = camera / f'{split}.npz'
+            with archive_path.open('wb') as output_file:
+                for part in range(pieces):
+                    with (repo / f'vision_{split}.{part:03d}').open('rb') as shard:
+                        shutil.copyfileobj(shard,output_file)
+            if digest(archive_path) != checksums['archives'][split]:
+                raise ValueError(f'Camera archive hash does not match original for {split}')
+        # Large post-move PNGs are browsable files in the Git tree and are kept
+        # outside the smaller source archive. Copy and check every one before
+        # publishing an extracted evaluation checkout.
+        image_manifest = temp / 'egoverse_final/results/appearance/test_manifest.json'
+        if image_manifest.exists():
+            data = json.loads(image_manifest.read_text())['image_paths_and_hashes']
+            for name, expected_hash in data.items():
+                relative = Path('egoverse_final') / name.replace('\\', '/')
+                test_archive=repo/f'camera_test_{int(relative.name.split("_")[1])//30}.zip'
+                source = repo / relative
+                if not source.is_file():
+                    source = repo / 'camera_test' / relative.name
+                target = temp / relative
+                target.parent.mkdir(parents=True, exist_ok=True)
+                if source.is_file():
+                    shutil.copyfile(source, target)
+                elif test_archive.exists():
+                    with ZipFile(test_archive) as archive:
+                        target.write_bytes(archive.read(relative.name))
+                else:
+                    raise FileNotFoundError(f'Missing held-out camera image {relative.name} and {test_archive.name}')
+                if digest(target) != expected_hash:
+                    raise ValueError(f'Held-out camera input hash differs: {relative.name}')
         verify(temp)
         for target in targets:
             shutil.move(str(temp / target.name), target)
@@ -52,7 +76,7 @@ def verify(root):
     selected = json.loads((vision / 'deployment_choice.json').read_text())
     if digest(learning / 'causal_dataset.npz') != protocol['causal_dataset_sha256']:
         raise ValueError('Human motion archive hash mismatch')
-    if digest(final / deployment['checkpoint']) != deployment['sha256']:
+    if digest(final / deployment['checkpoint'].replace('\\', '/')) != deployment['sha256']:
         raise ValueError('Human model checkpoint hash mismatch')
     if digest(vision / selected['checkpoint']) != selected['sha256']:
         raise ValueError('Vision model checkpoint hash mismatch')

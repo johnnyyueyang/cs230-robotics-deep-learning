@@ -1,0 +1,114 @@
+{
+  "technical_and_visual_qa_passed": true,
+  "submission_ready": false,
+  "status": "author_original_analysis_required",
+  "main_pages": 5,
+  "total_pages": 11,
+  "supplement_starts_page": 6,
+  "pdf": "report/main.pdf",
+  "pdf_sha256": "a56178cf352ecbe6c52e2c41d04e1ecba8e186fb5f75cabd2f79816843a399c9",
+  "pdf_bytes": 503749,
+  "source_sha256": "65d6737afb112775ca39c251057ef00bff0632400703499eb609b0c74396eabd",
+  "template_archive_sha256": "9c44b15beadb58f229641bf31ab2b62656bcb46d60b29ef58e18c2973a2737a7",
+  "template_style_sha256": "852f1f4b28ca2d2d46a48318957ac96062fa82f7d6506f6caab16e6cf16b495c",
+  "rendering": "Poppler pdftoppm at 125 dpi",
+  "visual_review": {
+    "pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "clipping": false,
+    "overlap": false,
+    "readability": "passed",
+    "template_typography": "preserved"
+  },
+  "rendered_pages": [
+    {
+      "path": "results\\verification\\report_pages\\page-01.png",
+      "sha256": "d1a397cd0d9b38d8c79c4da4f0045184e005b98527a15adea1d9804e723a8a58"
+    },
+    {
+      "path": "results\\verification\\report_pages\\page-02.png",
+      "sha256": "3b1fb934410dfd1396f1229a6b425942d7a0d8a3b2fd715ab4ba8265977384f1"
+    },
+    {
+      "path": "results\\verification\\report_pages\\page-03.png",
+      "sha256": "91b564071dd864cb03ae79b4494f6b2930f1170fad3452bd1875c427210a66e0"
+    },
+    {
+      "path": "results\\verification\\report_pages\\page-04.png",
+      "sha256": "cdfe3075c15d48544f17dea6c7edcd3d0e6a5ab88a66b35278bb54b08e2382fa"
+    },
+    {
+      "path": "results\\verification\\report_pages\\page-05.png",
+      "sha256": "78c9b0675544b44bc6dfc9bc7e0a3a6fb6aed0833fe21b37a9992df2d9ff701b"
+    },
+    {
+      "path": "results\\verification\\report_pages\\page-06.png",
+      "sha256": "f943da1057d00c637d25e3416abe3653cdb94a3cb4f489ef8c76b1f32c99353e"
+    },
+    {
+      "path": "results\\verification\\report_pages\\page-07.png",
+      "sha256": "96f10042c142eea5ac486c0174011eca64e2f69f6dfd22b21e578c78ff5d01a8"
+    },
+    {
+      "path": "results\\verification\\report_pages\\page-08.png",
+      "sha256": "1aaf49008ee0c40a92b0fb9f03f851fffb3f3bddd56b7ed686cb1ec88c2f8e5a"
+    },
+    {
+      "path": "results\\verification\\report_pages\\page-09.png",
+      "sha256": "06482ec730df49c155b58c0dc7329b35b45464d0f706231e6d9c37d0be08b87c"
+    },
+    {
+      "path": "results\\verification\\report_pages\\page-10.png",
+      "sha256": "d2aaab69d6e6bec475354d6fa107f88f7c3f2e2a102bb3c8035561a59fa0b2b1"
+    },
+    {
+      "path": "results\\verification\\report_pages\\page-11.png",
+      "sha256": "a09a2e6d04fa3a22795cca06c142bcbb42e9aa30ee115cfefbecfed480284ef8"
+    }
+  ],
+  "checks": {
+    "official_style_unchanged": true,
+    "supplied_final_style_option": true,
+    "main_at_most_five_pages": true,
+    "main_fills_five_pages": true,
+    "all_required_sections": true,
+    "no_overfull_or_undefined_references": true,
+    "no_unresolved_technical_placeholders": true,
+    "author_status_disclosed": true,
+    "original_authorship_requirement_preserved": true,
+    "all_pages_rendered": true,
+    "all_pages_visually_reviewed": true,
+    "github_link_present": true,
+    "publication_not_falsely_claimed": true,
+    "primary_robot_evidence_complete": true,
+    "hue_comparison_complete": true,
+    "all_retained_runs_counted": true,
+    "only_one_author_interpretation_slot": true
+  },
+  "scope_review": [
+    "Motion and image supervision distinguished",
+    "Oracle geometry, known phase, retrospective segmentation disclosed",
+    "Reused milestone test recordings distinguished from new robot scenes",
+    "All-trial robot errors retained with shared-scene uncertainty",
+    "Original milestone measurements separated from new experiments",
+    "Human author contribution not fabricated",
+    "Primary 600-run comparison separated from 120-run hue experiment on the same 60 scenes",
+    "Same human training data and one-operator uncertainty disclosed",
+    "Within-model prefix ablation distinguished from changed milestone architecture/training",
+    "Camera calibration pose defect and paired renderer diagnostic disclosed",
+    "Clean-accuracy cost and weaker desaturation result retained",
+    "Live perception demonstration separated from matched prediction replay and real-time control",
+    "CPU physics, GPU rendering, observed memory sample and overlapping timings distinguished"
+  ]
+}

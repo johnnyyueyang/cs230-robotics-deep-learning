@@ -1,0 +1,23 @@
+{
+  "train": 60,
+  "validation": 60,
+  "seconds": 23.474194100126624,
+  "bin_range": [
+    [
+      0.23,
+      0.71
+    ],
+    [
+      0.1,
+      0.345
+    ]
+  ],
+  "image_size": [
+    160,
+    120
+  ],
+  "renderer": "Isaac Sim 4.5 RTX",
+  "independent_robot_pose_ids": true,
+  "render_updates_per_pose": 12,
+  "physics_steps_to_propagate_pose": 2
+}
